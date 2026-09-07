@@ -1,0 +1,18 @@
+{
+  "source_brep_sha256": "f5f2068f9d4e7c0fdc0c77cbb64870283502f3a6aeb5bf4434af65994c86ddf6",
+  "parameters": {
+    "outer_diameter_in": 0.7800000000000001,
+    "inner_diameter_in": 0.5,
+    "thickness_in": 0.04
+  },
+  "valid": true,
+  "closed": true,
+  "solids": 1,
+  "source_valid": true,
+  "source_closed": true,
+  "source_solids": 1,
+  "volume_mm3": 184.50962387667994,
+  "source_volume_mm3": 184.50962387668,
+  "symmetric_difference_mm3": 0.0,
+  "passed": true
+}

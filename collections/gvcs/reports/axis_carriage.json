@@ -1,0 +1,29 @@
+{
+  "id": "axis_carriage",
+  "layer": "part",
+  "status": "wip",
+  "tier": "output",
+  "checks": [
+    {
+      "name": "compiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "completeness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "overlap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fit",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true
+}

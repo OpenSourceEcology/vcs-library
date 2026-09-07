@@ -1,0 +1,158 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 48.99337223607834
+    y:
+    - 0
+    - 30.002161394331683
+    z:
+    - 0
+    - 43.5275093841921
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 70
+  roles:
+  - pattern: 01-115-00-0 L-F4
+    count: 1
+  - pattern: 01-107-00-0 L-F7
+    count: 1
+  - pattern: 01-120-00-0 L-F3
+    count: 1
+  - pattern: 01-120-00-0 L-F004
+    count: 1
+  - pattern: 01-229-00-0
+    count: 1
+  - pattern: 01-228-00-0
+    count: 1
+  - pattern: 01-103-00-0
+    count: 1
+  - pattern: 01-041-00-0 L-F2
+    count: 1
+  - pattern: 01-124-00-0 L-F6
+    count: 1
+  - pattern: 01-041-00-0 L-F003
+    count: 1
+  - pattern: 01-124-00-0 L-F007
+    count: 1
+  - pattern: 01-122-00-0 L-F9
+    count: 1
+  - pattern: 01-123-00-0 L-F10
+    count: 1
+  - pattern: 01-124-00-0 L-F008
+    count: 1
+  - pattern: 01-035-00-0
+    count: 1
+  - pattern: 01-161-00-0
+    count: 1
+  - pattern: 01-158-00-0
+    count: 1
+  - pattern: 200 - WASHER 0.7500-WIDE
+    count: 1
+  - pattern: 01-187-00-0 PMC-21012
+    count: 1
+  - pattern: 01-189-00-0
+    count: 1
+  - pattern: 01-122-00-0 L-F010
+    count: 1
+  - pattern: 01-123-00-0 L-F011
+    count: 1
+  - pattern: 01-124-00-0 L-F009
+    count: 1
+  - pattern: 01-171-00-0 L-Q2
+    count: 1
+  - pattern: 01-034-00-0 L-F12
+    count: 1
+  - pattern: 01-171-00-0 L-Q003
+    count: 1
+  - pattern: 01-172-00-0 L-Q1
+    count: 1
+  - pattern: 01-172-00-0 L-Q002
+    count: 1
+  - pattern: 01-171-00-0 L-Q004
+    count: 1
+  - pattern: 01-034-00-0 L-F013
+    count: 1
+  - pattern: 01-171-00-0 L-Q005
+    count: 1
+  - pattern: 01-172-00-0 L-Q003
+    count: 1
+  - pattern: 01-172-00-0 L-Q004
+    count: 1
+  - pattern: 01-162-00-0
+    count: 1
+  - pattern: 01-166-01-0
+    count: 1
+  - pattern: 01-166-01-001
+    count: 1
+  - pattern: 01-115-00-0 L-F005
+    count: 1
+  - pattern: 01-107-00-0 L-F008
+    count: 1
+  - pattern: 01-120-00-0 L-F005
+    count: 1
+  - pattern: 01-120-00-0 L-F006
+    count: 1
+  - pattern: 01-229-00-001
+    count: 1
+  - pattern: 01-228-00-001
+    count: 1
+  - pattern: 01-125-00-0 L-F11
+    count: 1
+  - pattern: 01-125-00-0 L-F012
+    count: 1
+  - pattern: 01-014-00-0 L-F1
+    count: 1
+  - pattern: 01-131-00-0 L-F5
+    count: 1
+  - pattern: 01-124-00-0 L-F010
+    count: 1
+  - pattern: 01-014-00-0 L-F002
+    count: 1
+  - pattern: 01-131-00-0 L-F006
+    count: 1
+  - pattern: 01-124-00-0 L-F011
+    count: 1
+  - pattern: 01-109-00-0
+    count: 1
+  - pattern: 01-109-00-001
+    count: 1
+  - pattern: 01-025-00-0 L-D5
+    count: 1
+  - pattern: 01-028-00-0 L-D7
+    count: 1
+  - pattern: 01-029-00-0 L-D3
+    count: 1
+  - pattern: 01-030-00-0 L-D2
+    count: 1
+  - pattern: 01-032-00-0 L-D1
+    count: 1
+  - pattern: 01-134-00-0 L-D6
+    count: 1
+  - pattern: 01-133-00-0 L-D8
+    count: 1
+  - pattern: 01-028-00-0 L-D008
+    count: 1
+  - pattern: 01-132-00-0 L-D4
+    count: 1
+  - pattern: 01-132-00-0 L-D005
+    count: 1
+  - pattern: 01-132-00-0 L-D006
+    count: 1
+  - pattern: 01-029-00-0 L-D004
+    count: 1
+  - pattern: 01-222-00-0
+    count: 1
+  - pattern: 01-222-00-001
+    count: 1
+  - pattern: 01-030-00-0 L-D003
+    count: 1
+  - pattern: 01-221-00-0
+    count: 1
+  - pattern: 01-230-00-0
+    count: 1
+  - pattern: 01-230-00-001
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

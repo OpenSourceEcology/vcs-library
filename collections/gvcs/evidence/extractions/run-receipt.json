@@ -1,0 +1,23 @@
+[
+  {
+    "bundle": "axis",
+    "snapshot": "6fe6ce9f86b44cb999dda255b900dae2",
+    "exit_code": 0,
+    "stdout": "completed=1 failed=0 deferred=0 calls=0 output=/home/cct/code/work/gvcs-2026-09-06/gvcs-library/evidence/extractions/axis.json\n",
+    "stderr": ""
+  },
+  {
+    "bundle": "power-cube-1708",
+    "snapshot": "54b1288dbbd34dddbb2cc0677e08edea",
+    "exit_code": 0,
+    "stdout": "completed=1 failed=0 deferred=0 calls=0 output=/home/cct/code/work/gvcs-2026-09-06/gvcs-library/evidence/extractions/power-cube-1708.json\n",
+    "stderr": ""
+  },
+  {
+    "bundle": "ceb-drawer",
+    "snapshot": "ea9464edceac40dbb5938ba89d8c8962",
+    "exit_code": 0,
+    "stdout": "completed=1 failed=0 deferred=0 calls=0 output=/home/cct/code/work/gvcs-2026-09-06/gvcs-library/evidence/extractions/ceb-drawer.json\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,745 @@
+{
+  "source_wiki": "nimo-blk-ose:wiki.opensourceecology.org",
+  "fetched_at": "2026-09-07T00:57:04Z",
+  "files": [
+    {
+      "requested_title": "File:Universal8mmaxis.zip",
+      "local_filename": "universal-8mm-axis.zip",
+      "page": {
+        "pageid": 27647,
+        "ns": 6,
+        "title": "File:Universal8mmaxis.zip",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2016-10-10T21:16:17Z",
+            "user": "Marcin",
+            "size": 869159,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/0/09/Universal8mmaxis.zip",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal8mmaxis.zip",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=27647",
+            "sha1": "ef2b99f5e2bd56240d0f7bacd79d63a54aac1ee5",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-10-10T21:16:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal8mmaxis",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 144797,
+            "parentid": 0,
+            "timestamp": "2016-10-10T21:16:17Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "b5659217a6a7c0e44a024811376ae4c794f2e73caca5b26a02f10846bb391e54",
+      "bytes": 869159
+    },
+    {
+      "requested_title": "File:Idlerspacer.fcstd",
+      "local_filename": "axis-idler-spacer.FCStd",
+      "page": {
+        "pageid": 28439,
+        "ns": 6,
+        "title": "File:Idlerspacer.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2017-03-03T01:34:52Z",
+            "user": "Marcin",
+            "size": 4744,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/9/9a/Idlerspacer.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Idlerspacer.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=28439",
+            "sha1": "29daa52d2ed72e5791d0067c18697980791dcb4e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-03T01:34:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Idlerspacer",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 148728,
+            "parentid": 0,
+            "timestamp": "2017-03-03T01:34:53Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "8e062d3f05a8aafa4011d776511eeacbeec98880381d17b21458ffe08f816dea",
+      "bytes": 4744
+    },
+    {
+      "requested_title": "File:Universal axis carriage side.fcstd",
+      "local_filename": "axis-carriage.FCStd",
+      "page": {
+        "pageid": 28294,
+        "ns": 6,
+        "title": "File:Universal axis carriage side.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-12-05T08:25:03Z",
+            "user": "Marcin",
+            "size": 61099,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/9/9b/Universal_axis_carriage_side.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_axis_carriage_side.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=28294",
+            "sha1": "b61a956dbd6c52149e0c5445a19c4275776a9ec6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-05T08:25:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal axis carriage side",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 205207,
+            "parentid": 205205,
+            "timestamp": "2019-12-12T05:31:37Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*Make sure belt hole is about 6.9 mm - that is the correct version to use:\n\n[[File:widebelthole.png|200px]]\n\n*Use '''22:09, 2 November 2019''' for printing. Latest file available.\n*Use '''14:46, 14 June 2017''' version for full part design.\n*09:41, 25 February 2017 version should be corrected so the X location of 2 horizontal mid holes  is equal to that of the top and bottom row. This allows 4 of 6 magnets to attach mount - lower or higher via 4 magnets rather than via all magnets.\n\n=Subparts=\nSubpart notes: clam has one side that needs to rotate 180 deg.\n[[File:ribs.png|100px]][[File:widnedcarriagebelthole.png|100px]][[File:carriageclam.png|100px]]\n\n<gallery perrow=6>\n\nFile:ribs.png|'''Ribs''' - FreeCAD -[[File:ribs.fcstd]]\n\nFile:widnedcarriagebelthole.png|'''Ribless''' - FreeCAD -[[File:widnedcarriagebelthole.fcstd]]\n\nFile:carriageclam.png|'''Ribless''' - FreeCAD -[[File:carriageclam.fcstd]]. Note this file is \n\n\n</gallery>"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26",
+      "bytes": 61099
+    },
+    {
+      "requested_title": "File:Universal axis idler side.fcstd",
+      "local_filename": "axis-idler-side.FCStd",
+      "page": {
+        "pageid": 28295,
+        "ns": 6,
+        "title": "File:Universal axis idler side.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2017-06-13T03:42:10Z",
+            "user": "Marcin",
+            "size": 4381,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1b/Universal_axis_idler_side.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_axis_idler_side.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=28295",
+            "sha1": "b03605d864506b5b7213e8bc745648536398cc9b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-13T03:42:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal axis idler side",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 153845,
+            "parentid": 153844,
+            "timestamp": "2017-06-13T03:42:11Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*This is the long idler piece. Since the short version works well, we are using the short version as the default because it's faster to print and allows for more axis travel."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "43821f127030b755fff52cdd080493ee90ca5fb780c40276ba21bbbe8369f307",
+      "bytes": 4381
+    },
+    {
+      "requested_title": "File:Drawerguideassy.FCStd",
+      "local_filename": "ceb-drawer-guide.FCStd",
+      "page": {
+        "pageid": 20887,
+        "ns": 6,
+        "title": "File:Drawerguideassy.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2013-12-20T04:42:32Z",
+            "user": "Marcin",
+            "size": 435046,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/b0/Drawerguideassy.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Drawerguideassy.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=20887",
+            "sha1": "fd4bff3f46e6aa9af87682f0b85ac62853542ac7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-12-20T04:42:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Drawerguideassy",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 112973,
+            "parentid": 0,
+            "timestamp": "2013-12-20T04:42:32Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a",
+      "bytes": 435046
+    },
+    {
+      "requested_title": "File:PC1708 Master.fcstd",
+      "local_filename": "power-cube-1708.FCStd",
+      "page": {
+        "pageid": 30187,
+        "ns": 6,
+        "title": "File:PC1708 Master.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2017-09-24T02:59:43Z",
+            "user": "AbeAnderson",
+            "size": 3445377,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/2/29/PC1708_Master.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:PC1708_Master.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=30187",
+            "sha1": "ed96241ddb5c2daeef46a8d9686128ed80d8dacb",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-24T02:59:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "PC1708 Master",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 159416,
+            "parentid": 159249,
+            "timestamp": "2017-09-24T02:59:44Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*Sep 9 to Sep 12 assumes that the Sep 9 was not positionally correct for MicroTrac 9/17/17 version. Was it?"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
+      "bytes": 3445377
+    },
+    {
+      "requested_title": "File:Power Cube v17.10.fcstd",
+      "local_filename": "power-cube-1710.FCStd",
+      "page": {
+        "ns": 6,
+        "title": "File:Power Cube v17.10.fcstd",
+        "missing": "",
+        "imagerepository": ""
+      },
+      "status": "missing"
+    },
+    {
+      "requested_title": "File:Powercubelibrary.fcstd",
+      "local_filename": "power-cube-library.FCStd",
+      "page": {
+        "pageid": 26557,
+        "ns": 6,
+        "title": "File:Powercubelibrary.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2016-05-12T01:56:10Z",
+            "user": "Marcin",
+            "size": 195878,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/7/72/Powercubelibrary.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Powercubelibrary.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=26557",
+            "sha1": "082945cc6319c1a0147a578ceaa2cfeb9d1943e1",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-05-12T01:56:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Powercubelibrary",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 140317,
+            "parentid": 0,
+            "timestamp": "2016-05-12T01:56:10Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Power cube with placeholder for exhaust pipe to provide orientation. No bolts, engine, or any other parts. Optimized for quick modeling."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
+      "bytes": 195878
+    },
+    {
+      "requested_title": "File:Power Cube VII BOM.pdf",
+      "local_filename": "power-cube-vii-bom.pdf",
+      "page": {
+        "pageid": 23039,
+        "ns": 6,
+        "title": "File:Power Cube VII BOM.pdf",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2014-12-26T12:38:08Z",
+            "user": "Tom Griffing",
+            "size": 82199,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/81/Power_Cube_VII_BOM.pdf",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Power_Cube_VII_BOM.pdf",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=23039",
+            "sha1": "19ff48a6c826b27464c3a0d3340a6a148c3b8f88",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-26T12:38:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Power Cube VII BOM",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 124708,
+            "parentid": 123761,
+            "timestamp": "2014-12-26T12:38:08Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "7b304a47113758aabc0887bc17e86d0dd097c58b962b4aa588abf04605a972d8",
+      "bytes": 82199
+    },
+    {
+      "requested_title": "File:Topholder.fcstd",
+      "local_filename": "axis-2007-top-holder.FCStd",
+      "page": {
+        "pageid": 42380,
+        "ns": 6,
+        "title": "File:Topholder.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-07-06T22:09:59Z",
+            "user": "Marcin",
+            "size": 17669,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1a/Topholder.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Topholder.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42380",
+            "sha1": "9d81c21251f59da1b5ade2954097192a0d8ead01",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-06T22:09:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Topholder",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 227086,
+            "parentid": 227085,
+            "timestamp": "2020-07-06T22:09:59Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Starting top holder with fit to motor piece"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
+      "bytes": 17669
+    },
+    {
+      "requested_title": "File:Newidler.fcstd",
+      "local_filename": "axis-2007-idler.FCStd",
+      "page": {
+        "pageid": 41477,
+        "ns": 6,
+        "title": "File:Newidler.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-24T23:33:18Z",
+            "user": "Marcin",
+            "size": 317890,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/a/a2/Newidler.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Newidler.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=41477",
+            "sha1": "700bcea64d47dd5b826bb065697b19dc24abfe0b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-24T23:33:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Newidler",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255584,
+            "parentid": 235109,
+            "timestamp": "2021-06-24T23:33:18Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507",
+      "bytes": 317890
+    },
+    {
+      "requested_title": "File:Simplified carriage side.fcstd",
+      "local_filename": "axis-2007-carriage.FCStd",
+      "page": {
+        "pageid": 41378,
+        "ns": 6,
+        "title": "File:Simplified carriage side.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T12:58:16Z",
+            "user": "Calligarov",
+            "size": 334909,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/d/d9/Simplified_carriage_side.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Simplified_carriage_side.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=41378",
+            "sha1": "960ee630d1cb63bde6dad6c2257208a401182f2b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T12:58:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Simplified carriage side",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266015,
+            "parentid": 229071,
+            "timestamp": "2022-02-01T12:58:16Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes (Newest on Top)=\n#For printing - version is '''23:21, 6 July 2020'''. This is the last of the belt peg version."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
+      "bytes": 334909
+    }
+  ],
+  "rightsinfo": {
+    "batchcomplete": "",
+    "query": {
+      "rightsinfo": {
+        "url": "https://wiki.opensourceecology.org/wiki/Copyright",
+        "text": "CreativeCommons by-sa4.0"
+      }
+    }
+  },
+  "pages": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "20821": {
+          "pageid": 20821,
+          "ns": 0,
+          "title": "CEB Press 6",
+          "revisions": [
+            {
+              "revid": 210486,
+              "parentid": 144525,
+              "user": "Marcin",
+              "timestamp": "2020-02-05T17:15:11Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "'''See also [[CEB Press Genealogy]]''' and Download here: '''[[CEB_Press/Current_Downloads]]'''\n\nSee latest build, 2014. You can click on each blue word, which indicates a hyperlink. A complete build procedure with pictures is shown for each module - according to our parallel, module-based design/build strategy.\n\n[https://docs.google.com/presentation/d/13NnAE6fGz_hntIUInrpmHCUiGL3b35i4mdiDerdIpeY edit]\n\n<html><iframe src=\"https://docs.google.com/presentation/d/13NnAE6fGz_hntIUInrpmHCUiGL3b35i4mdiDerdIpeY/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"960\" height=\"569\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n=Complete BOM=\nUsed in Wisconsin build - $5500 - https://docs.google.com/spreadsheets/d/1FuCn6S6GWl9n4EQAhmiQctUTnScLe2wggRekeCdKoFY/edit#gid=3\n\n=Complete CAM=\n[[CEB_Press/Current_Downloads]]\n\n=Instructional Files=\n#Overall Summary- 36 pages - [http://opensourceecology.org/wiki/File:2014_06_05_it4.pdf]. Overall - 66 pages - [https://docs.google.com/presentation/d/1dYW0PYnkjAhkADE9b7LPAYrCiWbwotyR3jZS1NvSkpc/edit#slide=id.p]\n#Frame - 36 pages - [https://docs.google.com/presentation/d/1n9-GRTjclrUSEljuYXpZqGnOABEeYL09N1yKtbpbICo/edit#slide=id.g3568762b3_1080]\n#Drawer - 40 pages - [https://docs.google.com/presentation/d/11ZlpOzMNlIssL34HmSo-Q4j0asGqrDSd10Xue7zYJZQ/edit#slide=id.g34cf01eaa_50]\n#Grate Deflectors - 7 pages - [https://docs.google.com/presentation/d/1fcz4_t0VDfm1RMY2C63SHj6NWFTicd-gledlzG05tok/edit#slide=id.g34ce8a48c_032]\n#Main Cylinder - 23 pages - [https://docs.google.com/presentation/d/1RR3dbYh4kDvfsaxBI6cWrtBDLxLtvE1-Tkj6P000J9o/edit#slide=id.g351b12a82_010]\n#Primary Arms - 27 pages - [https://docs.google.com/presentation/d/19tzOCJ0j3vOPbZJYpFbPA1MKGIpi4vwCn3I2PDnKAbI/edit#slide=id.g35471d4a5_0434]\n#Hopper - 26 pages - [https://docs.google.com/presentation/d/11kfD8zloDCcFXNNO8q2IzbWCDlGaxnkDWrt4zQDM6q8/edit#slide=id.g3504f1121_5242]\n#Grate Clamp - 20 pages - [https://docs.google.com/presentation/d/1PejuIhPLOuDu2RP3OuPsIatDXageyo2oiCOUXYDI4qc/edit#slide=id.p]\n#Hopper Supports - 29 pages - [https://docs.google.com/presentation/d/165Xw6OcD_096osVRVLtbk0lGLI3pmgroH1sfHKaFs0Q/edit]\n#Grate - 21 pages - [https://docs.google.com/presentation/d/1V5zQif5GMfydl2p3LVO-s_WBr8nLeWkq6JpC0VZq2HM/edit#slide=id.g34b07393c_031]\n#Legs and Feet - 10 pages - [https://docs.google.com/presentation/d/19PASQzWFjY1VOHAuYV5F6rx16KyT6Zrzvb1OOr64JJw/edit#slide=id.g34f0c9ab3_094]\n#Secondary Cylinder - 12 pages - [https://docs.google.com/presentation/d/1Ckd_mKM8rnVmgQFget9SvhTd-FyEm_2F_5MaJKQkn3U/edit#slide=id.g352e2bc22_021]\n#Solenoid Assembly - 43 pages - [https://docs.google.com/presentation/d/1SUUtXan2g-ZltK5WlgeAXnqHiHaWgqLzG8JlQRqrjkc/edit#slide=id.g35859013f_0701]\n#Sleeve Tubing - 7 pages - [https://docs.google.com/presentation/d/1P9iFGdQmSx1jIBJ8o0XFnSHxRXIk5nuamnh_Y3BUjt0/edit#slide=id.g359493b95_0200]\n#Controller Board - 32 pages - [https://docs.google.com/presentation/d/1vN1uXJlCtz368CLgloU-TIcn3BeV0T66vZcWeAM1Heg/edit#slide=id.g38c76485b_027]\n#Control System Integration - 22 Pages - [https://docs.google.com/presentation/d/1GYr_k1LuDko7IEmhBmv-KKkUmkE7KBAkfxWHr5kEk8E/edit#slide=id.g359e3c28a_40106] - contains latest code prior to 2016 build of [[CEB Press v16.09]]\n\n==Discontinued or Modified Heavily==\n#Hopper Shaker - 26 pages - [https://docs.google.com/presentation/d/1-GJYUszUPnTjSh0uiw3SZmJDgEU_Ehhm4QQxHiXnHH4/edit#slide=id.g351c0f749_2138]\n#Linear Guide Assembly - 17 pages - [https://docs.google.com/presentation/d/1y4OJj6uhvozVp8MH5PolXLvJt5JYrPxkvBCdeNqNk50/edit#slide=id.p]\n\n=Guides - 12/19/13=\n\n3D Printed guides and blocks for drawer?\n\n[[Image:guidesupdate.jpg|600px]]\n\nSee PDF with details of blocks -[[File:beddingfieldguides.pdf]]\n\n'''See source in FreeCAD - [[File:drawerguideassy.FCStd]]'''\n\n=Guides 12/12/13=\n\nNew drawer guides - moving away from roller guides to linear guide - bushing + rod\n\n[[Image:rollerguides.jpg|600px]]\n\n[[Image:rollerguides2.jpg|600px]]\n\n[[Image:rollerguides3.jpg|600px]]\n\n[[Image:rollerguides4.jpg|600px]]\n\n[[Image:rollerguides5.jpg|600px]]\n\n[[Image:rollerguides6.jpg|600px]]\n\n[[Image:rollerguides7.jpg|600px]]\n\n=Analysis of Industry Standards=\nCompare to the leading competitor - the $25k (in 2008), manually loaded, linear-guide Impact 2001A by AECT :\n\n*http://www.youtube.com/watch?v=70JzB586nN4\n\n<html><iframe width=\"560\" height=\"315\" src=\"//www.youtube.com/embed/70JzB586nN4\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n=Development Team=\n*Rob Beddingfield\n*Chris Reinhart\n*Marcin Jakubowski\n\n[[Category:CEB Press]]"
+                }
+              }
+            }
+          ]
+        },
+        "26553": {
+          "pageid": 26553,
+          "ns": 0,
+          "title": "Power Cube Library",
+          "revisions": [
+            {
+              "revid": 179830,
+              "parentid": 179829,
+              "user": "AbeAnderson",
+              "timestamp": "2018-10-17T04:54:21Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "\n=Final Assembly Gallery=\n<gallery perrow=6>\nFile:Power Cube v17.08.png|'''[[Power Cube v17.08]]''' - size:kb - FreeCAD -[[File:PC1708 Master.fcstd]].\n\nFile:Power Cube v17.10.png|'''[[Power Cube v17.10]]''' - size:kb - FreeCAD -[[File:Power Cube v17.10.fcstd]].\n\nFile:Solar_Power_Cube_v17.10.png|'''[[Solar_Power_Cube_v17.10]]''' - size:kb - FreeCAD -[[File:Solar_Power_Cube_v17.10.fcstd]].\n\n\n\nFile:Power Cube v17.11.png|'''Main [[Power Cube v17.11]]''' - size:kb - FreeCAD -[https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v17.11/powercube%20v17.11.fcstd git repo].\n\nFile:Power Cube v18.01.png|'''Auxiliary (small) [[Power Cube v18.01]]''' - size:kb - FreeCAD -[https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v18.01/Power%20Cube%20v18.01.fcstd git repo].\n</gallery>\n\n=Assembled Modules Gallery=\n<gallery perrow=6>\n\n\nFile:Power Cube v17.11 Frame.png|'''Main Power Cube Frame Assembly 17.11''' - size:kb - FreeCAD -[https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v17.11/PC%20v17.11%20Frame%20simple.fcstd git repo].\n\nFile:Power Cube V18.01 Frame.png|'''Auxiliary (small) Power Cube Frame Assembly v18.01''' - size:kb - FreeCAD -[https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v18.01/Power%20Cube%20v18.01%20Frame.fcstd git repo].\n\nFile:PC v17.11 engine pump module.png|'''Engine coupled to Pump PC v17.11''' - size:kb - FreeCAD -[https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v17.11/PC%20engine%20pump%20module%20simple.fcstd git repo].\n</gallery>\n\n=CAD=\n\n'''Download: FreeCAD format - [[File:powercubelibrary.fcstd]]'''\n\n=About=\n\n*Current version is [[Power Cube v15.6]]. See [[Power Cube Genealogy]] for all prior versions.\n*Critical point for using as a meaningful library file is to:\n:*observe the location of bolts to minimize bolt interference\n:*observe the location of the muffler so that the muffler is not blowing exhaust on the operator or on any other sensitive location\n:*observe the location of hydraulic reservoir interconnect so that power cubes can be connected in parallel (stacked)\n\n[[image:Power_Cube_7s.png|thumb| Power Cube 7s]]\n\n\n<html><iframe src=\"https://docs.google.com/presentation/d/1YYXg0bg4_PzyEnJTYZgS1-kWS6qnG3U6fdo-kIC85iI/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"960\" height=\"569\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n=Links=\n\n[[Category:Power_Cube]]"
+                }
+              }
+            }
+          ]
+        },
+        "14174": {
+          "pageid": 14174,
+          "ns": 0,
+          "title": "Power Cube VII",
+          "revisions": [
+            {
+              "revid": 157037,
+              "parentid": 157036,
+              "user": "Marcin",
+              "timestamp": "2017-08-05T16:25:42Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "Assembly Video: [http://vimeo.com/55341689 Power Cube Assembly]\n\n[[Image:pclight.jpg|500px]]\n\n[[File:OSE-infographic-powercube-v1-5.jpg|800px]]\n\n=Introduction=\n\nThe Power Cube, Version 7 is a powerful, portable hydraulic power supply that operates efficiently and with minimal noise.  The design combines a 28 HP Briggs & Stratton engine and a fixed-displacement hydraulic pump that has proven to work well with OSE machines and for other compatible hydraulic machines.\n\nThe Power Cube 7 marks the next level of quick connect modularity, making it easy to assemble, use and maintain.\n\nThe Power Cube is standard for all hydraulic equipment in the Global Village Construction Set.\n\n==Features==\n* Compact hydraulic power source for OSE and other compatible hydraulic tools\n* Electric start, 28 horsepower air-cooled engine\n* Briggs & Stratton muffler for low noise level\n* Controls easily accessible for safety and comfort\n* Standard quick connect hydraulic couplers\n* Modular design simplifies maintenance and parts replacement\n* Removable 7 gallon oil reservoir and fuel tank\n* Heavy duty 6-tube oil cooler with fan cool the hydraulic fluid\n* Sturdy frame protects unit from damage\n* Quick attach plates and hoist eyes simplify transportation\n\n==Specifications==\n* Model: OSE Power Cube, Version 7\n* Engine: Briggs & Stratton Professional Series, 28 HP\n* Fuel Capacity: 7 Gallons\n* Pressure (maximum): 3000 PSI\n* Flow (maximum): 15.2 GPM\n* Weight (approximate): 400 lbs\n\n=Development=\nThe Power Cube has gone through a series of updates and this page reflects the current designs of Version 7 of the Power Cube.\n\n[[File:PC7.png|Power Cube VII|600px]]\n\nThis design has proven to work well and has had few updates lately.  Here are the latest updates:\n\n Oct 2014: Added a pressure relief valve and associated plumbing - TLG.\n Oct 2014: Changed sight gauge to shorter model and moved above the suction strainer for greater visibility - TLG.\n\n=Files=\nThese are all the latest releases.  See file revision history for other versions.\n\n'''Sketchup''': [[File:Power_Cube_VII.skp]]\n\n'''Bill Of Materials''' (BOM): [[File:Power_Cube_VII_BOM.pdf]]\n\n'''Modules''' (Sketchup drawings):\n* Control Panel [[File:Control_Panel.skp]]\n* Control Panel Assembly [[File:Control_Panel_Assy.skp]]\n* Oil Cooler [[File:Oil_Cooler.skp]]\n* Frame [[File:Frame.skp]]\n* Fuel Tank [[File:Fuel_Tank_Assy.skp]]\n* Hydraulic Reservoir [[File:Hydraulic_Reservoir.skp]]\n* Wiring Harness  [[File:Frame.skp]]\n\n'''Power Cube Working Document''': [\"https://docs.google.com/presentation/d/1oJbd8zQPIdDcFlyZn8Gj6_swQh8RWOkQLQ6hae8pHZ0/embed?start=false&loop=false&delayms=3000\"]\n\n=Fabrication Steps=\n\nThe Power Cube is a modular design.  The modules are built separately, then combined for the complete Power Cube. The order of module fabrication is not important, but they are all necessary to complete a Power Cube.\n\nModule fabrication procedures are detailed below:\n\n==Fuel Tank Module==\n* Drawings: [[media:Fuel_tank.pdf]], [[media:Fuel_tank_assy.pdf]]\n\n* Cut Steel: 6\" x 12\" tube and 2 each: 1/4\" x 6\" x 12\", 1/4\" x 4\" x 4\" and 1/4\" x 1\" x 4\"\n* Cut holes in tube per drawing (drill small hole, torch large hole)\n* Test that fuel pickup fits in small hole - grind / file hole to fit\n* Grind ends of tube square if cut with torch\n* Weld end plate to tube end nearest fuel filler\n** See note below for welding: Hydraulic_Reservoir_and_Fuel_Tank\n* Weld fuel filler neck (use low setting for thin steel)\n* Assemble Fuel Pickup\n** Insert tube into compression fitting and tighten hand-tight, then wrench-tighten 1/2 turn. Loosen and set the tube part down. Wrap teflon tape on threads of hose barb and thread into top of compression fitting and tighten (don't overdo it: we're working with brass).\n:: [[File:Fuel_Pickup.png|600px]]\n\n* Let tank cool, apply gasket sealant to smaller hole and install fuel pickup\n** Reach inside the open end of the tank with tube, align with hole and screw top of compression fitting from above, then tighten.\n* Weld remaining end plate\n* Weld mounting brackets together, then to tank (do not weld inside edge of bracket)\n:: [[File:Tank_Bracket.png|300px]] [[File:Tank_Bracket_Weld.png|450px]]\n* Weld control panel bracket to tank\n* Weld bolts to tank, using upper pump plate for alignment\n* Put cap on fuel filler and rubber hose on hose barb.  Pressure test with compressed air and soapy water and re-weld as necessary until all leaks stopped.\n* Paint entire fuel tank except for hose barb, top of fuel filler and cap.\n:: [[File:Fuel_Tank.png|600px]]\n\n==Hydraulic Reservoir==\n* Drawings: [[media:hyd_reservoir.pdf]], [[media:reservoir.pdf]]\n* Drawings: [[media:reservoir.pdf]], [[media:reservoir_assy.pdf]]\n* Cut Steel: 6\" x 12\" tube and 2 each: 1/4\" x 6\" x 12\", 1/4\" x 4\" x 4\" and 1/4\" x 1\" x 4\" \n* Cut holes (drill small holes, torch large holes)\n** Check that the corresponding parts fit properly in the holes (they may need to be ground / filed a bit)\n* Grind tube ends square\n* Clean all edges for welding\n* Weld tank flanges and half coupling for suction port\n* Weld end plate to tank end nearest the sight gauge holes\n** See note below for welding end plates: \"Hydraulic Reservoir and Fuel Tank\"\n* Mount sight gauge\n* Weld remaining end plate (First check that sight gauge is installed!)\n* Plug all flange holes, drill a hole in the 1 1/2\" cap for the suction port and plug with a tire stem valve.  Pressure test with compressed air and soapy water and re-weld as necessary until all leaks have stopped.\n* Weld mounting brackets together (do not weld inside edge of brackets)\n* Weld brackets to tank (use 1/4\" x 2\" x 26\" steel as spacer under brackets)\n* Weld bolts to tank (use top pump plate to align bolts)\n* Paint entire tank except for threads and sight gauge.\n[[File:Hydraulic_Reservoir.png|600px]]\n\n==Engine Module==\n* Drawings: [[media:engine.pdf]]\n\n* Cut plate: 8\u201c x 15 1/2\u201c, grind edges\n* Torch and grind large holes\n* Drill small (5/16\u201c) holes, grind slots\n* Paint plate, let dry\n* Bolt plate to engine\n* Bolt muffler to engine with gaskets between muffler and engine ports\n* Bolt muffler extension to muffler with 1 1/2\" \"U\" bolt\n[[File:Engine_Module.png|600px]]\n\n* Shaft Coupler\n** Cut both shaft couplings in half, set aside one half of each coupling\n** Insert alignment plug, clamp end-to-end with C-clamp and weld couplers together\n*** Note: Touching coupling faces should be machined faces (not cut faces)\n** Remove plug (use hammer & blunt punch)\n** Let cool, then insert key into engine shaft slot, then secure coupling to engine shaft with set screw\n** Note that once engine is mated with pump, the shaft coupler should be checked to insure that it fully engages teeth of pump shaft.  This may require loosening the set screw and sliding the coupler down - but don't let it rest against pump casing.\n\n[[File:Shaft_Coupling.png|Shaft Coupling Detail]]\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//GDALEaHXt1g\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n* Note: The alignment of the shaft coupler must be precise.  The plug aligns the couplers while welding.  See the OSE order page for completed couplings.\n\n==Pump Module==\n* Drawings: [[media:pump.pdf]], [[media:pump_assy.pdf]]\n\n* Cut plates and angle iron\n* Torch large holes, drill small  (5/16\u201c) holes\n* Grind edges, test fit pump & bolts\n* Space angle iron evenly on 6\u201c plate as shown below, 1/4 from edges. Tackweld inside corner of angle iron, then outer corners\n* Weld outer and inner edges\n[[File:Pump_Module1.png|400px]]\n\n* Stack pump plates as shown in diagram below (pay attention to 3/4\" holes in larger plate)\n* Add 4 1/4\" spacers between plates as shown\n** Note: Spacers should provide 1/8\" standoff from other angle iron and have VERY perpendicular and smooth edges\n* Use two C-clamps to clamp plates securely to spacers - they should be directly inline with spacers\n** Precision note: Plates must be parallel else shaft may bind.  Before welding, check that plates are spaced evenly.\n* Tackweld inside corners (do not weld spacers)\n* Weld inside and out, remove clamps & spacers\n[[File:Pump_Module2.png|600px]]\n\n* Bolt pump to plate assembly\n* Install hosebarb on pump\n* Install elbow on pump loosely\n* Note: keep holes on pump plugged to prevent debris\n[[File:Pump_Module_Final.png|600px]]\n* Note: The alignment of the upper and lower pump plates are critical for proper shaft alignment.  Completed pump brackets are available from the OSE Store.\n\n==Oil Cooler Module==\n* Drawing: [[media:oil_cooler.pdf]]\n\n* Carefully unbox oil cooler\n* Wrap NPTM elbow threads with teflon tape\n* Screw NPTM ends of elbows into cooler, tighten so JIC elbow ends point as in illustration\n* Secure fan to cooler\n[[File:Oil_Cooler.png|600px]]\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//iwBNc46jN_M\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n==Control Panel Module==\n* Drawings: [[media:control_panel.pdf]], [[media:control_panel_assy.pdf]]\n\n* Torch large holes, drill small holes\n* File key hole to fit switch\n* Grind all edges\n* Weld bracket for throttle\n* Install throttle and keyswitch\n* Install quick connectors using teflon tape\n\n[[File:Control_Panel_front.png|600px]]\n\n[[File:Control_Panel_back.png|600px]]\n\n==Frame Module==\n* Drawing: [[media:PCVII_frame.pdf]]\n\n* Cut angle iron, flat bar, rebar and expanded steel\n* Grind ends of angle iron at 45 degrees\n* Align and weld 4 \u201cV\u201cs from angle iron\n* Align and weld \u201cV\u201cs to form two squares\n* Weld two more pieces to the squares\n* Weld the two haves to form a cube\n* Weld the battery box and tank supports\n* Weld the expanded steel in place\n* Bend the rebar segments into \"U\" shaped hoist hooks\n* Weld the the hoist hooks and QA plates\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//NiegHPp2ih4\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n[[File:PCVII_Frame.png|600px]]\n\n==Solenoid Module==\n* Drawing: [[media:Solenoid Module.png]]\n\n* Bend one cooler support to match holes on fuel tank\n* Mount solenoid on support braket (made above)\n\n[[File:Solenoid_Module.png|600px]]\n\n[[File:Solenoid_Photo.png|600px]]\n\n==Wiring Harness==\n\n* '''Drawing''' (click for larger view)\n[[File:wiringharness.png|600px]]\n\n* '''Photo'''\n[[File:wiringharnessphoto.png|600px]]\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//eLLylgc73sI\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n* '''Battery Terminals'''\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//pn9nxd9DBr0\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n* '''Engine Connections'''\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//v8aDXRBKHKw\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n==Final Assembly==\n* Install Fuel Tank module in frame (fuel tank goes beside battery box)\n[[File:Final_Fuel_Tank.png|600px]]\n* Install Hydraulic Reservoir module in frame\n[[File:Final_Hyd_Res.png|600px]]\n* Install Pump module and Solenoid module\n[[File:Final_Pump.png|600px]]\n* Install oil cooler and fan to expanded steel\n[[File:Final_Oil_Cooler.png|600px]]\n* Install hoses to connect hydraulics and tighten appropriately\n* Install Wiring Harness to key switch, connect to fan and solenoid (do not connect \"+\" battery connection yet)\n* Install Engine module:\n** Lower Engine Module gently until shaft coupling contacts pump shaft, rock/turn engine until shaft engages pump\n** Install 3/4\" bolts / washers / nuts, securing engine plate to pump plate\n** Remove nut from right rear engine bolt, place black battery on bolt, replace nut and tighten \n** Connect electrical connector from wiring harness to engine\n** Connect fuel hose from fuel tank to engine\n** Connect cable from solenoid to starter and tighten carefully\n* Install battery in battery box\n** Connect \"+\" battery cable to battery\n[[File:Final_Assembly.png|Final Assembly]]\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//R5LeUW0WXPk\" frameborder=\"0\" allowfullscreen></iframe></html>\n\nOverview: [[File:PCVII_Fabrication.pdf]]\n\n==Note: Welding Hydraulic Reservoir and Fuel Tank==\n\n'''Note on welding from [[Ben Horton]]''': \"The three \"C's\" of welding are clean, clean, clean. Tack the entire tank together, then after you clean the work pieces leave a gap between them about 1/6\" and fixture the joints so that it is very uniform then weld down hill with minimal torch manipulation (mig). The next thing is to listen you will be able to hear the arc in side the tank as it penetrates. Remember watch the puddle not the arc. With 1/4\" material you shouldn't have to stitch weld it but move from joint to joint opposite the one prior. Call me if you have questions.\" '''Results''': Using above procedure, Marcin welded the fuel tank (1/4\" steel, so easy on High-4, 70 wire speed, [[Millermatic 200]]) on first pass (except for filler cap, which is sheet metal)! That's a first, as I always had at least one pinhole leak, and about 8-10 at worst in prior production runs. For the end caps - grind edge + top and bottom around edge to 3/8\" away from edge, with no factory scale on metal - just clean shiny metal. Grind edges of 6\"x12\" tube also 3/8\" from edge. If cut by bandsaw (our case).\n\n=Fabrication= \n\n== Hydraulic Sight Gauge ==\n\n<html><iframe width=\"420\" height=\"315\" src=\"https://www.youtube.com/embed//vodsMYEjfPA\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n\n=Power Cube Assembly Video Script=\n==Steps for Instructional Assembly Video Script==\n<html><iframe width='100%' height='300' frameborder='0' src='https://docs.google.com/spreadsheet/pub?key=0Av4ZjQn4DHJHdFVVekI0NWxuMlBpS3VQRGU2UnFYeVE&output=html&widget=true'></iframe></html>\n\n=Research=\n*Mechanical shaft quick coupling patent - [http://www.google.com/patents?id=JOU1AAAAEBAJ&pg=PA2&source=gbs_selected_pages&cad=4#v=onepage&q&f=false]\n\n=July 2014 - Structural Power Cube=\n\nThe frame of the Structural Power Cube is designed for stacking of multiple power cubes.  This documents is about the angle iron frame Power Cube for applications where only one or two Power Cubes are required.  Here is the link to the Structural Power Cube:\n Link: [[Structural Power Cube]]\n\n\n[[Category:Power Cube]]"
+                }
+              }
+            }
+          ]
+        },
+        "28848": {
+          "pageid": 28848,
+          "ns": 0,
+          "title": "Power Cube v17.08",
+          "revisions": [
+            {
+              "revid": 172532,
+              "parentid": 172531,
+              "user": "Marcin",
+              "timestamp": "2018-05-26T18:51:29Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=Image=\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10212113959861414&width=500\" width=\"500\" height=\"582\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n=Development Template=\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vRwKVP-LpQoNqqB8L3F6H5JOZnOwYkKXXjSXzL671DPkGhJamz0_PNgbNsONMj6Y9DGBeN_vos9s6hT/pubhtml?widget=true&amp;headers=false\" height=500 width=500></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1QcCknOFmX6KMrJjAiLlcJDOaPHEohe9zzWp5ITba6UY/edit#gid=1 edit]\n\n=Visual BOM=\n<html><iframe src=\"https://docs.google.com/presentation/d/1_0upal4AxXcXTAwsGRlZ_-dmfgahoYbuk7uQ7T5mI3E/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1_0upal4AxXcXTAwsGRlZ_-dmfgahoYbuk7uQ7T5mI3E/edit#slide=id.g2445af3d00_2_11 edit]\n\n=Design Sprints=\n\n==August 19, 2017==\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/X3by_FqXBII\" frameborder=\"0\" allowfullscreen></iframe></html>\n\n<html><iframe src=\"https://docs.google.com/presentation/d/1qFTCY8NBRKJCVjVTwvB_5yZROeEpCg_LLxgLip-GoRI/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1qFTCY8NBRKJCVjVTwvB_5yZROeEpCg_LLxgLip-GoRI/edit#slide=id.g244eeabb5b_0_0]\n\n===Master CAD Checklist===\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1ahDoGZIcGmyn55SfkNl6-K5-XY9GRMlOjQpcNwZqJVM/pubhtml?widget=true&amp;headers=false\" height=500 width=1000></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1ahDoGZIcGmyn55SfkNl6-K5-XY9GRMlOjQpcNwZqJVM/edit#gid=0 edit]\n\n==August 5, 2017==\n<html><iframe src=\"https://docs.google.com/presentation/d/17sdF8ByUDI5o6Ivxao410x7GDtIX1-eMVDXT0SJHeqU/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/17sdF8ByUDI5o6Ivxao410x7GDtIX1-eMVDXT0SJHeqU/edit#slide=id.g2414dfd1e7_0_24 edit]\n\n=BOM=\n\nOther choices:\n*12 gpm hydraulic pump - [https://www.ebay.com/sch/i.html?_odkw=.77+cu+in+hydraulic+pump&_osacat=11773&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.X.77+cu+in+gear+hydraulic+pump.TRS0&_nkw=.77+cu+in+gear+hydraulic+pump&_sacat=11773]\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1gSEDpCuw396kT4vpgTbN5oE7AvCyfc5D_9iEDvg9U5c/pubhtml?widget=true&amp;headers=false\" height=500 width=900></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1gSEDpCuw396kT4vpgTbN5oE7AvCyfc5D_9iEDvg9U5c/edit#gid=0 edit]\n\n=Hydraulics=\n<html><iframe src=\"https://docs.google.com/presentation/d/14iQzih2qhDux-Jg7hpEas_uV-CUXFNVd8e6vqfEMcls/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/14iQzih2qhDux-Jg7hpEas_uV-CUXFNVd8e6vqfEMcls/edit#slide=id.g1861bf60d5_0_6 edit]\n\n=Part Library - CAD Modules=\n==Master File==\n<gallery perrow=6>\nFile:Power Cube v17.08.png|[[File:PC1708_Master.fcstd]]\n</gallery>\n\n==Frame module==\n\n<gallery perrow=6>\nFile:PC_1708_Frame_module.png|[[File:PC_1708_Frame_module.fcstd]]\nFile:PC_1708_Frame_right_side.png|[[File:PC_1708_Frame_right_side.fcstd]] - [[File:PC_1708_Frame_right_side.dxf]]\nFile:PC_1708_Frame_Tank_inner_side.png|[[File:PC_1708_Frame_Tank_inner_side.fcstd]] - [[File:PC_1708_Frame_Tank_inner_side.dxf]]\nFile:PC_1708_Frame_Tank_inner_side_single_hole.png|[[File:PC_1708_Frame_Tank_inner_side_single_hole.fcstd]] - [[File:PC_1708_Frame_Tank_inner_side_single_hole.dxf]]\nFile:PC_1708_Frame_Tank_side.png|[[File:PC_1708_Frame_Tank_side.fcstd]] - [[File:PC_1708_Frame_Tank_side.dxf]]\nFile:PC_1708_Frame_common_sides.png|[[File:PC_1708_Frame_common_sides.fcstd]] - [[File:PC_1708_Frame_common_sides.dxf]]\nFile:PC_1708_Frame_top_side.png|[[File:PC_1708_Frame_top_side.fcstd]] - [[File:PC_1708_Frame_top_side.dxf]]\nFile:PC_1708_Frame_bottom_side.png|[[File:PC_1708_Frame_bottom_side.fcstd]] - [[File:PC_1708_Frame_bottom_side.dxf]]\n</gallery>\n\n==Frame Fittings==\n\n===See the ISO 7241-1 A for hydraulic couplers [http://opensourceecology.org/wiki/ISO_7241-1_A]===\n\n'''Fittings for frame and pump are: 3/4\" for hex nip, 1\" for hose barb. The ones below are 1/2\" and 3/4\" barb.'''\n\n<gallery perrow=6>\nFile:hex_nipple_0.5in.png|[[File:hex_nipple_0.5in.stp]]\nFile:hex_nipple_0.25in.png|[[File:hex_nipple_0.25in.stp]]\nFile:barb_to_nptm.png|[[File:barb_to_nptm.stp]]\nFile:3Quarter NPT Hex Nipple.png|[[File:3Quarter NPT Hex Nipple.fcstd]]\nFile:1 2 to 3 4 Swivel.png|[[File:1 2 to 3 4 swivel.FCStd]]\nFile:1 2 to 3 4 NPT HexNipple.png|[[File:1 2 to 3 4 NPT HexNipple.FCStd]]\nFile:3 4 quick coupler female img.png|[[File:3 4 quick coupler female.FCStd]]\nFile:3 4 quick coupler male img.png |[[File:3 4 quick coupler Male.FCStd]]\n\n</gallery>\n\n==Other Parts==\n\n<gallery perrow=6>\nFile:PC_1708_engine.jpg|[[File:Xp16hp.FCStd]]\nFile:Hydraulic Pump.png|[[File:Hydraulic Pump.fcstd]]\nFile:Two stage hydraulic pump.png|[[File:2 Stage Hydraulic Pump.fcstd]]\nFile:PC_1708_coupler.png|[[File:PC_1708_coupler.fcstd]]\nFile:PC_1708_cooler.png|[[File:PC_1708_cooler.fcstd]]\nFile:PC_1708_fan.png|[[File:PC_1708_fan.fcstd]]\nFile:PC_fan_12inch.jpg|[[File:PC_fan_12inch.fcstd]]\nFile:PC_1708_oil_filter.png|[[File:PC_1708_oil_filter.fcstd]]\nFile:PC Cooler 1240.png|[[File:PC 1240 cooler.fcstd]]\n\n</gallery>\n\n\n*[[File:PC_1708_engine.fcstd]]\n*[[File:PC_1708_enginemount.fcstd]]\n*[[File:PC_1708_reservoir.fcstd]]\n*[[File:PC_1708_battery.fcstd]]\n\n=Concept=\n\nIn order to make the Power Cube much more accessible, we can use a smaller engine - 18 hp - which is approximately 1/3 the effective cost of a 27 HP engine. This would allow us to make smaller machines possible, such as an 18hp walk-behind tractor. The lower cost of the 18hp option allows for wider replicability, and may allow operation without a hydraulic cooler in some applications - reducing cost and complexity significantly. Several major improvements include:\n*Design for stable operation with biomass charcoal pellets to move in the direction of renewable energy biofuels that are 10x as efficient as liquid biofuels to produce\n*Design for modularity - allowing for interchangeable hydraulic pumps. To date, we have not been using design-for-interchange (completely modular hydraulic pumps) due to the complexity of pump-to-motor coupling. By creating a smart coupling interface, hydraulic pump modularity is feasible, and is the next logical step. This would allow use of the Power Cube\n*Simplified frame CNC cut from metal sheet, as opposed to angle, as developed for [[D3D]] and as was discovered is easier to fabricate. With 13 IPM [[Welding Travel Speed]] - a frame can be laid up quickly and welded 24\", 12 sides - in 1/2 hour. That is quicker than the standard power cube with angle, where most of the time was spent in setup and squaring. Squaring is automatic in the next case. \n:*Material waste could be significant, but not if each side is cut in 2 pieces, so that 12 frame pieces are first welded into 6 sides, then the assembly is welded into the finished product. This moves steel sheet use efficiency from 30% to about 90% efficient for 2' frames.\n*Focus on even easier access to parts.\n*Remote throttle and starting cable.\n*Pull start for use without battery\n\nMinimum viable product:\n#Engine\n#Pump with quick connects.\nNo hydraulic cooler, cooler fan, cooler grate and battery. Good for intermittent use, or coninuous below 75F ambient temperature.\n\n=Pumping=\n*2 stage 28 gpm pump at high flow, 7 gpm at low flow, requires 16 hp of engine drive. [http://www.surpluscenter.com/Hydraulics/Hydraulic-Pumps/2-Stage-Log-Splitter-Pumps/28-GPM-DYNAMIC-2-STAGE-PUMP-9-7971.axd]\n*High flow rate would require a larger 3.5\" hydraulic cylinder on the drawer.\n*Solenoids are 26.4 - just 6% undersize but that is minimal and the machine runs at this flow only a small fraction of the time.\n\n=Thermal Design=\n*With 18hp, there are conditions under which hydraulic cooling is not necessary.\n*Piston efficiency - 90-95% - [http://hydraulicspneumatics.com/blog/how-calculate-hydraulic-cylinder-efficiency]\n*Hydraulic gear pump efficiency - 85%\n*Dissipation is 25-40% of input power - 4.5 hp to 7.2 hp\n*For 18 hp, 5.4kW of heat dissipation may occur passively through the metal in the Power Cube\n*Heat goes into the hydraulic oil at every place in the system where there is a PSI pressure loss due to flow of oil without mechanical work being produced. -[Heat goes into the hydraulic oil at every place in the system where there is a PSI pressure loss due to flow of oil without mechanical work being produced.- [http://www.womackmachine.com/engineering-toolbox/design-data-sheets/cooling-an-overheated-hydraulic-system.aspx]\n*Every square foot of tube heat exchanger at 50F difference dissipates 2hp of heat - [http://www.womackmachine.com/engineering-toolbox/design-data-sheets/cooling-an-overheated-hydraulic-system.aspx]. Same source indicates about 1 hp heat loss from a hydraulic reservoir of 10 sq feet area at a 100F temperature difference.\n\n=Products=\n*10 hp - no cooler - [https://www.grainger.com/product/MONARCH-10-HP-208-230-460VAC-Hydraulic-38VP33?functionCode=P2IDP2PCP]\n*13 hp - no cooler - [https://www.grainger.com/product/CHIEF-24-x-40-x-24-20-gal-Hydraulic-19NE38?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/19NE38_AS01?$smthumb$]\n\n=Parts=\n*18hp, \n*Log splitter pump - [http://www.ebay.com/itm/16-GPM-Hydraulic-Log-Splitter-Pump-2-Stage-Hi-Lo-Gear-Pump-Logsplitter-NEW-/271448842407] - only 8 hp for 13/3 gpm 650/2500 PSI\n\n=Data Collection=\n*One of starter switch attachment bolts broke off\n*Fuel tank is too hard to fill with fan on top of power cube\n*Pull cord got tied up inside pull cord case\n=Future Quality Control Learnings - verify bolt tightness on engine for all attachments\n\n=Future Work=\n*Verification of fuel tank and engine attachments longevity - fuel tank or starter switch breaking off from vibration\n*Open source scalable engine with throttle control, gasifier-based\n\n=Links=\n*[[Power_Cube_Design_Sprint_2017]]\n*[[Hydraulic Cooler Sizing]]\n*[[Hydraulic Hose Sizing]]\n*[[Power Cube Library]]\n\n[[Category:Power_Cube]]"
+                }
+              }
+            }
+          ]
+        },
+        "30670": {
+          "pageid": 30670,
+          "ns": 0,
+          "title": "Power Cube v17.10",
+          "revisions": [
+            {
+              "revid": 211620,
+              "parentid": 164055,
+              "user": "Marcin",
+              "timestamp": "2020-02-18T02:30:33Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=Concept=\n\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vTx9E2qiH6rhw1F6eCvvx-4NpWu6qK5dJp-ZRty733sF69VG4wxI2BTEoKCXiLwp0avvey_1yy-FZT-/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1gg5l9eZAW3vxVTbBJ1jeFEkaoduI0V_awBoHpomQ598/edit#slide=id.g1861bf60d5_0_6 edit]\n\n=Dev Template=\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTyQzb3F7XPohIU_uE1mO8ZHRy3owQ2HuVaIrIJmCqTteiyh4qRPIxWKYkPUcSQeU-vPiFH2f3YM0Wy/pubhtml?widget=true&amp;headers=false\" width=500 height=500></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/11JiQ8DEQTgrFmn2CrdmdxClCQ-jtNtdFWyIn6qrtuoY/edit#gid=1 edit]\n\n=CAD=\n\n\n=vBOM=\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vSB1QQPdY3RtVlA-zUZXec7UUftc2JKPTGKWtN4Be1RrwaiLrj5kszDQjOcqXZl7mPX_6dekaxTFZcB/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/14AJYTR583y9Sr-itAKxpO_H7bAmyyO2r0XNmJtb7vwM/edit#slide=id.g2445af3d00_2_11 edit]\n\n=BOM=\n==64 hp==\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vQcisMR1nTBnZE2ZB-psKGCEpkWdqfSmS6ZnzUphGKIfzhqkCg_XJnRGUHWWyU8Vm_9FhLGY8uMIjQO/pubhtml?widget=true&amp;headers=false\" height=500 width=500></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1--EZcm29rSRy2P0uNJpcZ7FtITd0zF725abbO_yqDl4/edit#gid=1327173174 edit]\n\n\n==16 hp==\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTheuZNwez_yUimPrxZrhWDTybsB0JEI72JMpNMT6RRE9qv8r0KkrXHL68HsXHiNWwnJpl_SG9J_00k/pubhtml?widget=true&amp;headers=false\" height=500 width=500></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1dIoju6siwHmnd8NeS8rljZqzf3x7OUAb9rjJIxWO9L4/edit#gid=1327173174 edit]\n\n==Calculations==\n\n===Torque===\n  Torque (ft-lb) = HP * 33000 / 2 * pi * RPM = 16 * 33000 / 2 * pi * 3600 = 23.34 ft-lb\n\n===Hydraulic Fluid Flow===\n  RPM * CIPR = 0.92 CIPR * 3600 RPM / 231 cu-in/gal = 14.33 GPM\n\n=Links=\n*[[Power Cube Genealogy]]\n*[[Power Cube Library]]\n\n[[Category:Power_Cube]]"
+                }
+              }
+            }
+          ]
+        },
+        "42336": {
+          "pageid": 42336,
+          "ns": 0,
+          "title": "Universal Axis v20.07 3D CAD",
+          "revisions": [
+            {
+              "revid": 227133,
+              "parentid": 227126,
+              "user": "Marcin",
+              "timestamp": "2020-07-07T05:01:12Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=Part Library=\n==Visual History==\n\n[[File:newclosure.png|100px]][[File:topholder2.png|100px]][[File:topholder.png|100px]][[File:newmotorpiece.png|100px]][[File:truncatedmotor.png|100px]][[File:cheesier.png|100px]][[File:cheesy.png|100px]][[File:bottom.png|100px]][[File:new_z_mount.png|100px]][[File:unimototorside.png|100px]][[File:unimototorside2.png|100px]][[File:addedsetscrew.png|100px]][[File:carriagenew.png|100px]][[File:carriageclosure.png|100px]][[File:carriage+closure.png|100px]][[File:chamferedmotornutcatch.png|100px]][[File:fullclosure.png|100px]][[File:carriage+closure2.png|100px]][[File:carriageholeswidened.png|100px]][[File:widenedclosure.png|100px]][[File:fixedassembly.png|100px]][[File:nweidler.png|100px]][[File:uniidler.png|100px]][[File:addedsetscrew2.png|100px]]\n\n==Gallery==\n\n<gallery perrow=6>\n\nFile:topholder2.png|'''Top Z axis holder.''' - FreeCAD -[[File:topholder.fcstd]]. STL - [[File:topholder.stl]]\n\nFile:cheesier.png|'''Quick mounting for Z axis base.''' - FreeCAD -[[File:newzbase.fcstd]]. STL - [[File:newzbase.stl]]\n\nFile:addedsetscrew2.png|'''One piece idler.''' - FreeCAD -[[File:newidler.fcstd]]. STL - [[File:newidler.stl]]\n\nFile:newmotorpiece.png|'''Simplified Universal Axis Motor Side''' - FreeCAD -[[File:simplified_motor_side.fcstd]]. Full size at Gitlab - [https://gitlab.com/marcin_ose/universal-axis-2/-/blob/master/new_motor_piece.fcstd]. STL - [[File:simplified motor side.stl]]\n\nFile:carriageholeswidened.png|Simplified Universal Axis carriage: [[File:simplified_carriage_side.fcstd]]. STL - [[File:Simplified_carriage_side.stl]] \n\nFile:idlershort.jpg|[[File:check.png]]'''Simplified Universal Axis Idler Side'''  - FreeCAD - [[File:simplified_Idler_Side.fcstd]]. STL - [[File:Simplified_Idler_Side.stl]]. \n\nFile:newclosure.png|'''Carriage closure.''' [[File:carraigeclosure.fcstd]]. STL - [[File:carriageclosure.stl]] \n\nFile:fixedassembly.png|'''Carriage with closure.''' [[File:carriage+closure.fcstd]].\n</gallery>\n\n=Links=\n*[[Universal Axis v20.07]]"
+                }
+              }
+            }
+          ]
+        },
+        "27645": {
+          "pageid": 27645,
+          "ns": 0,
+          "title": "Universal CNC Axis",
+          "revisions": [
+            {
+              "revid": 323914,
+              "parentid": 323913,
+              "user": "DarrylAlexander",
+              "timestamp": "2026-05-04T14:13:17Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=Intro=\n\n*The Universal Axis is a modular and scalable (easy to 200 lb tool force at 10 micron precision, larger with modifications on the basic system) CNC axis which can be used to create cartesian CNC machines. We have so far prototyped 8 mm, 1\", and 2\" rod versions of this. The core of the axis is belt drive and linear motion rods where carriages are pulled on the rods. The axis system may be used for the X, Y, and Z axes of cartesian robot system. The system is scalable to any size and number of axes. Rotary axes may also be used with this system The system uses a combination of 3D printed parts, metal plates, and belt-driven shafts. Applications include 3D printers, CNC torch tables, heavy duty CNC machines, and many other production machines.\n*Both the belts, drive pulleys, and linear bearings may be 3D printed. This remains as future work.\n*Force limits - the universal axis does 50 lb precision force (10 micron resolution using 16 microstepping and 1/2\" diameter pulleys) per 15 mm wide high precision GT2 belt strand with nema 23 motors. So in practice we can safely get up to 600 lb of precision drive force if we use 2-sided drive (like Y1 + Y2), 2 motors per axis, 3 belts per axis. Screws can be used for higher force. If we want more than 600 lb force with belts, we could use belts other than the tiny GT2 belts.\n*Applications - precision machining, automation, digital fabrication construction sets. A generic platform for precision motion and linear actuation.\n\n=Development=\nSee [[Universal Axis Development Template]]\n\n=5/16\" Universal Axis=\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FOpenSourceEcology%2Fposts%2F10155894534671562&width=500\" width=\"500\" height=\"627\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe>\n</html>\n\nThere are 14 unique parts in the Universal Axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214642693518175&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n==Limits==\nWe have built up to a [[2 Meter Tall 3D Printer]] and a 1 cubic meter 3D printer using the 8 mm (5/16\") Universal Axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214641316923761&width=500\" width=\"500\" height=\"286\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe>\n\n<iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214642618796307&width=500\" width=\"500\" height=\"378\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n[[File:bigprinter1.jpg|400px]][[File:bigprinter2.jpg|400px]]\n\n=Simplification - From Clamshell to 1 Piece=\nSee [[Universal Axis v20.07]]\n\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vRVNldLElDQ4NTypy1GdPkb0Tmhlqnd2biVQjC0BlQn8PIRB1u1tvPG-cm6rA4mfoszOEPQwfpOtPX-/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"389\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1ZH0dTISmnQu0vlXQQMYBwqfh46cd1GQU-juZtYSLgVk/edit#slide=id.g76c4f098416ebf98_0 edit]\n\n==Part Library==\nSee [[Universal Axis v20.07 3D CAD]]\n\n=Applications of 5/16\" or 8 mm Universal Axis So Far=\n*3D printer - see our [[3D Printer Manual]]\n*[[Fluid Handling Robot]]\n*Circuit mill - see [[D3D CNC Circuit Mill]]\n\n=1\" Universal Axis=\nSee [[1\" Universal Axis]]\n\nSo far it was used to prototope a CNC Torch Table in 2018:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10211318810383174&width=500\" width=\"500\" height=\"665\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe>\n</html>\n\nIt interoperates with the 8 mm axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10219080932751382&width=500\" width=\"500\" height=\"380\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\nWe also built the CNC torch table in 2019 - [[CNC Torch Table v19.10]], and in 2021 - [[CNC Torch Table v21.08]].\n\n=2\" Universal Axis=\n\nSee [[2\" Universal Axis]].\n\n=Universal Axis Development Directions=\n==Current Work - Universal Axis Designer in FreeCAD==\nSee [[Universal Axis Designer in FreeCAD]].\n\n==Future Work==\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vTDSE5kz6mCBWHvE_M_mGbQO09LQe_qfYb-EK2eQWckLLv0X89SHdDzquoTLfcLn62CvMA0uUxJJ93O/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"389\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1gHjcSqbcNGggoVvP1Q0APM8QPSZyzIxVICaPf9lugg0/edit#slide=id.g45ed589c64_0_0 edit]\n\n=Example of CNC Circuit Mill Configuration, 5/16\" Axis=\n\n'''See full documentation at [[D3D CNC Circuit Mill]]\n\n=Intro=\n\nThe following is a 5/16\" or 8 mm version of the universal CNC axis described at http://opensourceecology.org/3d-printer-construction-set-workshop/\n\nLarger axes will also be built, up to 2\" for heavy duty CNC machining, with plastic parts sandwiched between metal plate as a plastic/metal composite structure. See calculations for beam deflection at [[Heavy_Duty_CNC_Construction_Set]].\n\n=Universal Axis - Working Document=\n\n*P1 - Visual Linked BOM (VLBOM)\n*P2 - [https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/edit#slide=id.g1841d4b58e_0_0 extruder stepper motor mounting]\n\n<html><iframe src=\"https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"960\" height=\"569\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/edit#slide=id.g179696dfe2_4_0 edit]\n\n=Concept=\n\n<html><iframe src=\"http://opensourceecology.org/3d-printer-construction-set-workshop/\" height=500 width=1000\n></iframe></html>\n\n=WebGL=\n\n[http://3dcontent.be/axis_8mm_rods/axis_8mm_rods.html Source]\n\n<html><iframe src=\"http://3dcontent.be/axis_8mm_rods/axis_8mm_rods.html\" height=600 width=1000></iframe></html>\n\n=Build=\n\n== Intro ==\n\nThe following section is a guide to building the universal CNC Axis. The [[Universal_CNC_Axis#Testing|testing]] section is an optional section to follow.\n\nFor supplementary build instructions, see [https://alexandrialittle.github.io/d3d-pro/#_assemble_universal_x_axis_module Assemble Universal X Axis Module] for building the D3D Pro.\n\n== Prerequisites ==\n\nIt is assumed that all the parts for the universal axis have been sourced and are ready to be assembled. See the [[Universal_CNC_Axis#BOM|BOM]] for sourcing information.\n\n== Apply exploded diagram ==\n\nOpen up the [https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/present?token=AC4w5VjmBIbZUTdrJg_EyuDta4GBMUK3Zg%3A1771173838235&includes_info_params=1&cros_files=false&nded=false&eisi=CM_42Nv425IDFYI5oAAdedkpEQ#slide=id.g1b2636f4ef_1_8 exploded view] of the universal axis. Use this as a reference point to aid with the build.\n\nYou will need the following parts from the [[Universal_CNC_Axis#BOM|BOM]].\n\n;Parts\n:1x GT2 belt\n:2x Idler Side (short)\n:2x Carriage Side\n:2x End stop Motor Side\n:2x Chrome rods\n:4x Linear bearings\n:2x Pegs\n:1x GT2 pulley\n:15x M6 nuts\n:2x 6x12x4mm flanged bearings\n:1x Nema 17 stepper motor\n:11x M6x18 socket bolts\n:4x M3x25 phillips screws\n\n===  Steps ===\n\n# Prepare linear bearings by filing the holes until they slide along the rods freely but as snug as possible.\n# Place bottom side of idler, motor and carriage on a flat surface with the bolts poking through.\n# Insert the linear bearings into the carriage.\n# Place the rods in the outer holes and through the carriage linear bearings.\n# Place the flanged bearing against each other on the bottom side of the idler with the bolt poking through the middle. The flanged ends should be facing outwards.\n# Place the GT2 belt around the rounded middle of the flanged bearings.\n# Place the side M6 nuts into the slots.\n# Place the idler top on top of the bottom idler, sandwiching the flanged bearings and the rods but not the belt. tighten M6 nuts to the three bolts of the idler.\n# Run the belt through the belt holes in the carriage and tighten the M6 nuts to the four bolts of the carriage, sandwiching the rods but not the belt.\n# Loosely place the GT2 belt into the motor side, leaving a gap for the pulley.\n# Place the M6 side nuts into the slots.\n# Tighten the M6 nuts to the four bolts of the motor side.\n# Place the GT2 pulley onto the motor shaft so that the ridged side of the pulley is facing the motor. You might have to lightly file the hole and/or tap it to get on with a tight fit. It should move with the shaft.\n# Place the motor on top of the motor side. the shaft should go through the hole and through the loose GT2 belt hole so that the belt is around the pulley. If it doesn't line up, you need to adjust the pulley until it does.\n# Line up the holes of the motor with the holes of the motor side and attach with the M3x25 phillips screws.\n# Check all bolts are tight and tighten any loose ones.\n# To tension the belt with the pegs, follow the YouTube video in the section [[Universal_CNC_Axis#Belt Tensioning|Belt Tensioning]].\n\nThe Universal Axis is now assembled and is ready for testing.\n\n==Carriage==\n\nFrom Michel Dhoore in Belgium in 2016. Early prototype using larger carriage pieces for larger machines.\n\n[[File:carriage.jpg]]\n\n==Frame==\n\n<html><iframe src=\"https://www.facebook.com/marcin.jakubowski.378/posts/10209786489356106\"></iframe></html>\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10209786477675814&width=500\" width=\"500\" height=\"387\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n==Axis==\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10209786464555486&width=500\" width=\"500\" height=\"603\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n=Testing=\n\nThe following section is a guide to testing the Universal CNC Axis.\n\n==Introduction==\n\nThe test rig can be used to test any compatible stepper motor, not just the Universal Axis. \n\nTesting the universal axis helps to make sure that the parts all work together as expected ensuring that the axis is ready for assembly into a machine. Testing helps to identify any issues with the axis early on in the process, allowing for easier troubleshooting and fixing.\n\nThis circuit is based on the projects by [https://howtomechatronics.com/tutorials/arduino/how-to-control-stepper-motor-with-a4988-driver-and-arduino/ Dejan] and [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ paulhurleyuk]. The code is based on the one by [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ paulhurleyuk] with a slight modification.\n\n==Prerequisites==\n\nOne fully assembled universal axis, as per the [[Universal_CNC_Axis#Build|Build]] section.\n\n==Test rig BOM==\n\n;Parts\n: 1 x Arduino Uno\n: 1 x A4988 stepper motor driver\n: 1 x 12v 2a power supply\n: 1 x stepper motor connecting cable\n: 1 x breadboard\n: 1 x 100 uf capacitor\n: 1 x arduino power cable\n: 15 x jumper wires\n: 1 x power jack\n: 1 x Multimeter\n\n==Steps==\n\n# Connect the A4988 stepper motor driver to the breadboard.\n# Connect the motor wires to the A4988 stepper motor driver as per the tutorials [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ step 2 circuit diagram]. Check the datasheet of the stepper motor to make sure the pairs are for the same coil in the motor.\n# Connect the motor to the wires.\n# Connect the wires on the other side of the A4988 stepper motor driver to the Arduino Uno as per the tutorials [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ step 2 circuit diagram].\n# Connect the Arduino Uno to a PC and upload the [[Universal_CNC_Axis#Sketch for testing|sketch]] to it.\n# With power to the Arduino Uno on and the power of the motor off, setup the multimeter to measure the voltage across the A4988 stepper motor driver. Adjust the potentiometer on the A4988 stepper motor driver until the voltage is ~1.12v.\n# Disconnect the power to the Arduino Uno.\n# Create a power connection from the power supply to the A4988 stepper motor driver. Make sure to connect the positive and negative wires correctly.\n# Connect the power supply to the circuit.\n# Turn on the Arduino Uno power first and then turn on the motor power. The motor should start moving.\n# If the motor didn't move, check all the connections and make sure they match the circuit diagram. Check the power jack with the multimeter to make sure the power is making it to the circuit.\n# If the motor is still not moving, check it's datasheet and adjust the potentiometer on the A4988 stepper motor driver to the correct voltage for the motor.\n\nOnce you have the motor moving and the carriage moves along the belt, you have successfully tested the universal axis and it is ready for assembly into a machine.\n\n===Sketch for testing===\n\n<pre>\n// Run a A4998 Stepstick from an Arduino UNO.\n// Paul Hurley Aug 2015\nint x; \n#define BAUD (9600)\n\nvoid setup() \n{\n  Serial.begin(BAUD);\n  pinMode(6,OUTPUT); // Enable\n  pinMode(5,OUTPUT); // Step\n  pinMode(4,OUTPUT); // Dir\n  digitalWrite(6,LOW); // Set Enable low\n}\n\nvoid loop() \n{\n  digitalWrite(6,LOW); // Set Enable low\n  digitalWrite(4,HIGH); // Set Dir high\n  Serial.println(\"Loop 200 steps (1 rev)\");\n  for(x = 0; x < 200; x++) // Loop 200 times\n  {\n    digitalWrite(5,HIGH); // Output high\n    delayMicroseconds(500); // Wait\n    digitalWrite(5,LOW); // Output low\n    delayMicroseconds(500); // Wait\n  }\n  Serial.println(\"Pause\");\n  delay(1000); // pause one second\n}\n</pre>\n\n=BOM=\n\n[https://docs.google.com/spreadsheets/d/1WqNz_uBYTf9nK-bkwNKWl3srjdSCVLt-cPeqmIL6o34/edit#gid=742607793 edit]\n\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1WqNz_uBYTf9nK-bkwNKWl3srjdSCVLt-cPeqmIL6o34/pubhtml?widget=true&amp;headers=false\" height=500 width=800></iframe></html>\n\n=Order=\n\n[[File:3dpcsamazon.jpg]]\n\n[[File:3dpcsmcmaster.jpg]]\n\n==Frame Parts==\n\n[[File:frame3dpcs.jpg|500px]]\n\n=CAD=\n==FreeCAD and STL Files for Printing==\nSee [[3D Printer Part Library]] for all printer parts.\n==Originals from 2016 by Michel Dhoore==\n\n*[[File:universal8mmaxis.zip]]\n\nThis file has the carriage belt tensioners, not shown below.\n\n==Universal Axis with Magnet Holes 2017==\n\n{{Hint|Under development Feb 2017}}\n*[[File:universal axis carriage side.fcstd]]. [[File:universal axis carriage side.stl]].\n*[[File:universal axis idler side.fcstd]]. [[File:universal axis idler side.stl]]\n*c\n*If using 6x10x3 mm flanged bearings (See BOM), then need a 1 mm spacer: [[File:idlerspacer.fcstd]]. [[File:idlerspacer.stl]]\n\n=Fabrication=\n\n*Print time - 3hr27min for the idler end -\n\n[[File:8mmidlerprint.jpg]]\n\n==Belt Tensioning==\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/8krl-v2gcQw\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></html>\n\n=One Axis Attached to Frame=\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10208727003469621&width=500\" width=\"500\" height=\"503\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n=See Also=\n\n*[[Open Source Digital Fabrication Construction Set]]\n\n=Communications=\n*[[Rene Mueller]]\n\n=Industry Standards=\n*This one appears to be open source - [http://mtm.cba.mit.edu/machines/stages/], but has about 4x the unique count and lacks scalability and right angle connection ability.\n\n=Links=\n*[[3D Printer Manual]] - first application of the Universal Axis\n*'''OSE Germany appears to be doing non-coordinated development on this for their [[Universal Prototyping Kit]]. [https://wiki.opensourceecology.de/Erg%C3%A4nzungs-Set_Lineartrieb#Kugellager-F.C3.BChrung]\n*[[3D Printer Design Evolution]]\n*3DP Construction Set workshops - December 2016 - [http://opensourceecology.org/3d-printer-construction-set-workshop/]\n*'''[[1\" Universal Axis]]'''\n*'''[[2\" Universal Axis]]'''\n*[[Open Source Digital Fabrication Construction Set]]"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    {
+      "variant": "v20.07",
+      "component": "Universal Axis carriage and idler CAD references",
+      "status": "completed",
+      "prompt_tokens": 1067,
+      "completion_tokens": 852,
+      "total_tokens": 1919,
+      "elapsed_seconds": 24.63962244099821,
+      "started_at": "2026-09-07T01:06:22.535069+00:00",
+      "finished_at": "2026-09-07T01:06:47.175051+00:00"
+    },
+    {
+      "variant": "v17.08",
+      "component": "Frame components and hydraulic fitting sizes",
+      "status": "completed",
+      "prompt_tokens": 4140,
+      "completion_tokens": 972,
+      "total_tokens": 5112,
+      "elapsed_seconds": 38.732913731000735,
+      "started_at": "2026-09-07T01:06:47.384268+00:00",
+      "finished_at": "2026-09-07T01:07:26.117624+00:00"
+    },
+    {
+      "variant": "CEB Press 6 drawer guide update",
+      "component": "Drawer guide design changes and source CAD",
+      "status": "completed",
+      "prompt_tokens": 2329,
+      "completion_tokens": 298,
+      "total_tokens": 2627,
+      "elapsed_seconds": 17.51306131599995,
+      "started_at": "2026-09-07T01:07:26.323459+00:00",
+      "finished_at": "2026-09-07T01:07:43.837024+00:00"
+    }
+  ],
+  "total_tokens": 9658,
+  "elapsed_seconds": 80.886,
+  "deduplicated_rerun": "extractions/run-receipt.json",
+  "model": "Qwen3.8-Flash-Next-UD-Q3_K_XL"
+}

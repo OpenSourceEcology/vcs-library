@@ -1,0 +1,29 @@
+{
+  "id": "power_cube_1708",
+  "layer": "assembly",
+  "status": "wip",
+  "tier": "output",
+  "checks": [
+    {
+      "name": "compiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "completeness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "overlap",
+      "passed": false,
+      "detail": "__2_to_3_4_NPT_HexNipple_01002 overlaps PC1708_Two Stage_Hydraulic_Pump001: common volume 0.04753676069963432 in3 exceeds tolerance 0.001; PC_1708_coupler_002 overlaps Xp16hp_002: common volume 0.0019325742209596658 in3 exceeds tolerance 0.001; PC1708_Two Stage_Hydraulic_Pump001 overlaps Barb_to_nptm_002: common volume 0.02385489558911195 in3 exceeds tolerance 0.001; __2_to_3_4_NPT_HexNipple_01003 overlaps PC_1240_cooler_003: common volume 0.06263222746477277 in3 exceeds tolerance 0.001; PC_1240_cooler_003 overlaps __2_to_3_4_swivel_002: common volume 0.14426955924370444 in3 exceeds tolerance 0.001"
+    },
+    {
+      "name": "fit",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": false
+}

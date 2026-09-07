@@ -1,0 +1,1329 @@
+[
+  {
+    "source_file": "axis-2007-carriage.FCStd",
+    "source_sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Carriage 1",
+        "source_object": "Compound/Pocket011",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/axis-2007-carriage/part_001.brp",
+        "sha256": "8246152d5cc463b6a359c1e6cb31d7ffb6fec320669fefeb81b719d0b4eeefba",
+        "volume_mm3": 23699.01732864634,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Carriage 2",
+        "source_object": "Compound/Pocket012",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/axis-2007-carriage/part_002.brp",
+        "sha256": "39d0d1aba25c9f01483494f685a46c61c5318243fd28db21105a0ced289d79fb",
+        "volume_mm3": 23694.623134728066,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -26.017966000000023,
+      -37.99999999999951,
+      -12.000008821487869,
+      24.482825999999996,
+      38.000001430408936,
+      12.000008821487857
+    ],
+    "bounds_mm": [
+      50.50079200000002,
+      76.00000143040845,
+      24.000017642975727
+    ]
+  },
+  {
+    "source_file": "axis-2007-idler.FCStd",
+    "source_sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound001",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-idler/part_001.brp",
+        "sha256": "88ca5f85babec4624a95025fa2c416da8ebcdd9fae61a5d1ad4665d2fb52e34b",
+        "volume_mm3": 24306.67266380007,
+        "solid_count": 2
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -11.000252,
+      -33.000000000000504,
+      -9.50937100000002,
+      15.000000000000044,
+      33.00000029802342,
+      14.509370999990008
+    ],
+    "bounds_mm": [
+      26.000252000000046,
+      66.00000029802393,
+      24.018741999990027
+    ]
+  },
+  {
+    "source_file": "axis-2007-top-holder.FCStd",
+    "source_sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fillet004",
+        "source_object": "Fillet004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-top-holder/part_001.brp",
+        "sha256": "9148ff57a75bf25dbb5b3d5fee2f831a78f44d1b6345bbaabba0f4fb8017fc0b",
+        "volume_mm3": 32566.427776991197,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -0.8239220029239824,
+      -37.102555002923566,
+      590.8084099999999,
+      68.82392200292388,
+      44.99364597683431,
+      611.029092144562
+    ],
+    "bounds_mm": [
+      69.64784400584786,
+      82.09620097975787,
+      20.220682144562147
+    ]
+  },
+  {
+    "source_file": "axis-carriage.FCStd",
+    "source_sha256": "d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-carriage/part_001.brp",
+        "sha256": "82d1a857908eda20f85e691db535cb74e05cb365716a9af52073c50523c547ad",
+        "volume_mm3": 26543.91741898485,
+        "solid_count": 2
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -26.000000000000014,
+      -37.0,
+      -4.43676361633711e-14,
+      26.000000000000007,
+      37.0,
+      12.0
+    ],
+    "bounds_mm": [
+      52.00000000000002,
+      74.0,
+      12.000000000000044
+    ]
+  },
+  {
+    "source_file": "axis-idler-side.FCStd",
+    "source_sha256": "43821f127030b755fff52cdd080493ee90ca5fb780c40276ba21bbbe8369f307",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket006",
+        "source_object": "Pocket006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-idler-side/part_001.brp",
+        "sha256": "a337656ae6bf9aebdc60791d4e4028f00a9a5c0683cfde2381acdf4dc404da95",
+        "volume_mm3": 86435.76112004815,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      227.46423410407144,
+      -0.2544818672348441,
+      -24.061610221837658,
+      282.46423410407147,
+      65.74552099378784,
+      -0.061602354024221304
+    ],
+    "bounds_mm": [
+      55.00000000000003,
+      66.00000286102268,
+      24.000007867813437
+    ]
+  },
+  {
+    "source_file": "axis-idler-spacer.FCStd",
+    "source_sha256": "8e062d3f05a8aafa4011d776511eeacbeec98880381d17b21458ffe08f816dea",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-idler-spacer/part_001.brp",
+        "sha256": "f5f2068f9d4e7c0fdc0c77cbb64870283502f3a6aeb5bf4434af65994c86ddf6",
+        "volume_mm3": 184.50962387668,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -9.906,
+      -9.906,
+      0.0,
+      9.906,
+      9.906,
+      1.016
+    ],
+    "bounds_mm": [
+      19.812,
+      19.812,
+      1.016
+    ]
+  },
+  {
+    "source_file": "ceb-drawer-guide.FCStd",
+    "source_sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "01-115-00-0 L-F4",
+        "source_object": "Part__Feature",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_001.brp",
+        "sha256": "2f3799e15c49a2a276128d23dc00d88f7268d8e6285d41a6f185f5a9c57573d1",
+        "volume_mm3": 1605352.2000309252,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "01-107-00-0 L-F7",
+        "source_object": "Part__Feature001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_002.brp",
+        "sha256": "c4c9f6b54a8c9121a05432a5b5a1683dd9b15d1e5780b8126cb6be24e6188920",
+        "volume_mm3": 96683.67760000007,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "01-120-00-0 L-F3",
+        "source_object": "Part__Feature002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_003.brp",
+        "sha256": "8ae3548f6adad0de88b9cd190580061a2c8cb04e100af2bcd1b6d1dd4a0d869e",
+        "volume_mm3": 981322.1932027612,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "01-120-00-0 L-F004",
+        "source_object": "Part__Feature003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_004.brp",
+        "sha256": "1022a6b0798f7193d3a6c79a160b36e2f050f31601108c33c8cf0fab2a558cb8",
+        "volume_mm3": 981322.1932027609,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "01-229-00-0",
+        "source_object": "Part__Feature004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_005.brp",
+        "sha256": "92420076a6eaa36cb68d78f4dc88cdc0b1f024ae40f4af2cab1102f56d3c96e2",
+        "volume_mm3": 356418.6420000001,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "01-228-00-0",
+        "source_object": "Part__Feature005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_006.brp",
+        "sha256": "cd4194f02a04b652090f68c0abc3977278ba451e90ae4a657623fa3af88e3413",
+        "volume_mm3": 236588.2364999774,
+        "solid_count": 1
+      },
+      {
+        "id": "part_007",
+        "label": "01-103-00-0",
+        "source_object": "Part__Feature006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_007.brp",
+        "sha256": "2a82b4f8ae7c8d44bb3565a46e13299f5d6676eee6c92d5fc4aad8ef5fd6f2f7",
+        "volume_mm3": 313154.84515019023,
+        "solid_count": 1
+      },
+      {
+        "id": "part_008",
+        "label": "01-041-00-0 L-F2",
+        "source_object": "Part__Feature007",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_008.brp",
+        "sha256": "e7e94958d6f9d2ab43509d57ea69bc60fd6bace823e550d732a241a16750656c",
+        "volume_mm3": 1412863.4717446992,
+        "solid_count": 1
+      },
+      {
+        "id": "part_009",
+        "label": "01-124-00-0 L-F6",
+        "source_object": "Part__Feature008",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_009.brp",
+        "sha256": "1ed32b0e4b57e021b245dadb37f859db179cd126cd91bdd49f26d16c0ae58587",
+        "volume_mm3": 513098.30289240374,
+        "solid_count": 1
+      },
+      {
+        "id": "part_010",
+        "label": "01-041-00-0 L-F003",
+        "source_object": "Part__Feature009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_010.brp",
+        "sha256": "309b1f660dfa2931acf4cc94cf919482ef4ed431f76f1cf5293e4ed2cf36eafd",
+        "volume_mm3": 1412863.4717446987,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "01-124-00-0 L-F007",
+        "source_object": "Part__Feature010",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_011.brp",
+        "sha256": "04d8d4df0bbc9cec39450d2a13104e0910bae838c30686faa1c3026633f62b8f",
+        "volume_mm3": 513098.3028924038,
+        "solid_count": 1
+      },
+      {
+        "id": "part_012",
+        "label": "01-122-00-0 L-F9",
+        "source_object": "Part__Feature011",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_012.brp",
+        "sha256": "543e0c6e3b761cbfd59a747556f810a2f9209c7198a9298d1107a1e136732595",
+        "volume_mm3": 2322293.153344052,
+        "solid_count": 1
+      },
+      {
+        "id": "part_013",
+        "label": "01-123-00-0 L-F10",
+        "source_object": "Part__Feature012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_013.brp",
+        "sha256": "281f37448d677afe876262aeeaadbb98c8a600366d588b0fa12e0179530d7716",
+        "volume_mm3": 698306.5690240471,
+        "solid_count": 1
+      },
+      {
+        "id": "part_014",
+        "label": "01-124-00-0 L-F008",
+        "source_object": "Part__Feature013",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_014.brp",
+        "sha256": "f22dfe2b688bf709eefe543a6353a0f50d218d5fc3a1195836de0deaf6476b9a",
+        "volume_mm3": 513098.3028924038,
+        "solid_count": 1
+      },
+      {
+        "id": "part_015",
+        "label": "01-035-00-0",
+        "source_object": "Part__Feature014",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_015.brp",
+        "sha256": "5d0db4ca1afc54c61a5ca9d41ebe91ede735867cd66d0daa09e2ea277d9ecd6f",
+        "volume_mm3": 802360.2896502041,
+        "solid_count": 1
+      },
+      {
+        "id": "part_016",
+        "label": "01-161-00-0",
+        "source_object": "Part__Feature015",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_016.brp",
+        "sha256": "6c4cb5a5036d41e531320851320a3d3f285f084f020d8ff1001dcb0bd3f5e398",
+        "volume_mm3": 259352.26319380698,
+        "solid_count": 1
+      },
+      {
+        "id": "part_017",
+        "label": "01-158-00-0",
+        "source_object": "Part__Feature016",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_017.brp",
+        "sha256": "a4c605ba481db5a8ec5350d84fa133da299997f54f7744ce9b6518eade426b0e",
+        "volume_mm3": 36047.61186757101,
+        "solid_count": 1
+      },
+      {
+        "id": "part_018",
+        "label": "200 - WASHER 0.7500-WIDE",
+        "source_object": "Part__Feature017",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_018.brp",
+        "sha256": "827aeb5e60f89d251e74b433872721574221ab0d143729f346aef574dc65f021",
+        "volume_mm3": 6363.330841593417,
+        "solid_count": 1
+      },
+      {
+        "id": "part_019",
+        "label": "01-187-00-0 PMC-21012",
+        "source_object": "Part__Feature018",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_019.brp",
+        "sha256": "29abfc0d5718b0c1c58ab96a4113df18500a8571c4f3f3972acff919f9e0f5b2",
+        "volume_mm3": 6867321.343428646,
+        "solid_count": 1
+      },
+      {
+        "id": "part_020",
+        "label": "01-189-00-0",
+        "source_object": "Part__Feature019",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_020.brp",
+        "sha256": "ae92d82fc2b1aca07888ff5b4d51ae6bdb4ef92d2e0df3c931ea42790791860d",
+        "volume_mm3": 301908.23630330514,
+        "solid_count": 1
+      },
+      {
+        "id": "part_021",
+        "label": "01-122-00-0 L-F010",
+        "source_object": "Part__Feature020",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_021.brp",
+        "sha256": "572cadbd787e97ea813fedb50a2b1b59326d066d72bcf268e0c3672a00b426c8",
+        "volume_mm3": 2322293.153344052,
+        "solid_count": 1
+      },
+      {
+        "id": "part_022",
+        "label": "01-123-00-0 L-F011",
+        "source_object": "Part__Feature021",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_022.brp",
+        "sha256": "12880e3a62d384f1afedea1c4c91c2baf84e81639511ac0b22b652b370c3aa65",
+        "volume_mm3": 698306.5690240475,
+        "solid_count": 1
+      },
+      {
+        "id": "part_023",
+        "label": "01-124-00-0 L-F009",
+        "source_object": "Part__Feature022",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_023.brp",
+        "sha256": "96116c4c5df7081fd9b879c7e8b26bac7bd08d6920cf81650fba3e2445801d0c",
+        "volume_mm3": 513098.30289240344,
+        "solid_count": 1
+      },
+      {
+        "id": "part_024",
+        "label": "01-171-00-0 L-Q2",
+        "source_object": "Part__Feature023",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_024.brp",
+        "sha256": "11d3f8285c393755d515777526c3d92822e2095840f8b3ef107e0a0642a5dddd",
+        "volume_mm3": 42940.31220627548,
+        "solid_count": 1
+      },
+      {
+        "id": "part_025",
+        "label": "01-034-00-0 L-F12",
+        "source_object": "Part__Feature024",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_025.brp",
+        "sha256": "3ee720baa841f07b312a18e675327946ebe3bce8965396214e4513db49a97879",
+        "volume_mm3": 442450.7279999959,
+        "solid_count": 1
+      },
+      {
+        "id": "part_026",
+        "label": "01-171-00-0 L-Q003",
+        "source_object": "Part__Feature025",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_026.brp",
+        "sha256": "31e2dfa85e2f21069e8c2532f99652d52853f0d4138e9a551e21f395de225c8b",
+        "volume_mm3": 42940.312206275485,
+        "solid_count": 1
+      },
+      {
+        "id": "part_027",
+        "label": "01-172-00-0 L-Q1",
+        "source_object": "Part__Feature026",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_027.brp",
+        "sha256": "4d92708def3373ea81b0371591aca52966ab6649a32f8bb81a3ec2dc4d5e31b7",
+        "volume_mm3": 58993.430399999976,
+        "solid_count": 1
+      },
+      {
+        "id": "part_028",
+        "label": "01-172-00-0 L-Q002",
+        "source_object": "Part__Feature027",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_028.brp",
+        "sha256": "5db40c668ec7ff827978c6817405d9b4fe9a6d76a38f687bfaddd1822f7d0adb",
+        "volume_mm3": 58993.4304,
+        "solid_count": 1
+      },
+      {
+        "id": "part_029",
+        "label": "01-171-00-0 L-Q004",
+        "source_object": "Part__Feature028",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_029.brp",
+        "sha256": "f3d4cf06c8995fb201b62216f172302e2fd99cab59026a02bda2b9001d5b90f1",
+        "volume_mm3": 42940.31220627551,
+        "solid_count": 1
+      },
+      {
+        "id": "part_030",
+        "label": "01-034-00-0 L-F013",
+        "source_object": "Part__Feature029",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_030.brp",
+        "sha256": "718bdf688df5c8bdea5dadb2f7f793617159392ca1878fd0aa8415e0ceabbed4",
+        "volume_mm3": 442450.7279999959,
+        "solid_count": 1
+      },
+      {
+        "id": "part_031",
+        "label": "01-171-00-0 L-Q005",
+        "source_object": "Part__Feature030",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_031.brp",
+        "sha256": "89bf9d3a190d09259474593a4de082e4b214c6c675ab3e16ecdc61f5a9953b0f",
+        "volume_mm3": 42940.312206275485,
+        "solid_count": 1
+      },
+      {
+        "id": "part_032",
+        "label": "01-172-00-0 L-Q003",
+        "source_object": "Part__Feature031",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_032.brp",
+        "sha256": "6775cc525acd6354f07adab095d47f5f92bd4d8dd98e0c62bffcf562dc3e6048",
+        "volume_mm3": 58993.43040000003,
+        "solid_count": 1
+      },
+      {
+        "id": "part_033",
+        "label": "01-172-00-0 L-Q004",
+        "source_object": "Part__Feature032",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_033.brp",
+        "sha256": "323fd234ebc6bc15af69abdab9b73d628a40f73dc7cbd29f6ed31f7c51bfcbd8",
+        "volume_mm3": 58993.43039999997,
+        "solid_count": 1
+      },
+      {
+        "id": "part_034",
+        "label": "01-162-00-0",
+        "source_object": "Part__Feature033",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_034.brp",
+        "sha256": "411b12b554e3dc6f43d75aa2de725ad7ffc9aaf07b2273aff0f25230faa56823",
+        "volume_mm3": 1165000.756611723,
+        "solid_count": 1
+      },
+      {
+        "id": "part_035",
+        "label": "01-166-01-0",
+        "source_object": "Part__Feature034",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_035.brp",
+        "sha256": "c70ca31b4440012c4361450d056565a98e5ca40c8fbe9688a090e49a03ac3479",
+        "volume_mm3": 21718.74932281641,
+        "solid_count": 1
+      },
+      {
+        "id": "part_036",
+        "label": "01-166-01-001",
+        "source_object": "Part__Feature035",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_036.brp",
+        "sha256": "2e39f87250c7052c796dccbc0972c37882051cdea6539d3868997ca108a0a511",
+        "volume_mm3": 21718.749322816406,
+        "solid_count": 1
+      },
+      {
+        "id": "part_037",
+        "label": "01-115-00-0 L-F005",
+        "source_object": "Part__Feature036",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_037.brp",
+        "sha256": "40327d57673bf976ec7160aa643d887a7a414a5052e62ed90365cec96f5f9638",
+        "volume_mm3": 1605352.2000309213,
+        "solid_count": 1
+      },
+      {
+        "id": "part_038",
+        "label": "01-107-00-0 L-F008",
+        "source_object": "Part__Feature037",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_038.brp",
+        "sha256": "155484beab5e972038f121ead849675a63d939d808d70276927571ed43066a4b",
+        "volume_mm3": 96683.67760000008,
+        "solid_count": 1
+      },
+      {
+        "id": "part_039",
+        "label": "01-120-00-0 L-F005",
+        "source_object": "Part__Feature038",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_039.brp",
+        "sha256": "1759ad91e19c8c22083f75d8fe4f51978035b898af582d6ad9cbbe07733ba70d",
+        "volume_mm3": 981322.1932027616,
+        "solid_count": 1
+      },
+      {
+        "id": "part_040",
+        "label": "01-120-00-0 L-F006",
+        "source_object": "Part__Feature039",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_040.brp",
+        "sha256": "2c153f57f16d2305d9e6282e4f745b1d9b9fe1df425de99114a603374d327351",
+        "volume_mm3": 981322.1932027618,
+        "solid_count": 1
+      },
+      {
+        "id": "part_041",
+        "label": "01-229-00-001",
+        "source_object": "Part__Feature040",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_041.brp",
+        "sha256": "3501461f9cf8e65d898e39bba3a855dab2ec19e8eb6ab313df8f8567819f29f5",
+        "volume_mm3": 356418.6420000005,
+        "solid_count": 1
+      },
+      {
+        "id": "part_042",
+        "label": "01-228-00-001",
+        "source_object": "Part__Feature041",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_042.brp",
+        "sha256": "94c9a87d97b6a6fd6a4463b1a76d5ba8779f8b5f73a0938293e2f15659370ad9",
+        "volume_mm3": 236588.23649997736,
+        "solid_count": 1
+      },
+      {
+        "id": "part_043",
+        "label": "01-125-00-0 L-F11",
+        "source_object": "Part__Feature042",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_043.brp",
+        "sha256": "a3d517ab424c12e914996e7fb1d89c1be3ed297d48a04ff81e71e5efbc284f8b",
+        "volume_mm3": 111869.86820419495,
+        "solid_count": 1
+      },
+      {
+        "id": "part_044",
+        "label": "01-125-00-0 L-F012",
+        "source_object": "Part__Feature043",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_044.brp",
+        "sha256": "263ab7c96793395fcb672a9cda468a8ad7363abaf466665d98761409dd83f4fc",
+        "volume_mm3": 111869.86820419492,
+        "solid_count": 1
+      },
+      {
+        "id": "part_045",
+        "label": "01-014-00-0 L-F1",
+        "source_object": "Part__Feature044",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_045.brp",
+        "sha256": "21bff4570edcaf7801183717f334bf84e49344568c29404cee817c50f12ed307",
+        "volume_mm3": 1105430.5015589236,
+        "solid_count": 1
+      },
+      {
+        "id": "part_046",
+        "label": "01-131-00-0 L-F5",
+        "source_object": "Part__Feature045",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_046.brp",
+        "sha256": "f845295467440f11c9336ab2ad6ac876856b48220563a74ff83be1bb00c708b8",
+        "volume_mm3": 557399.4572309271,
+        "solid_count": 1
+      },
+      {
+        "id": "part_047",
+        "label": "01-124-00-0 L-F010",
+        "source_object": "Part__Feature046",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_047.brp",
+        "sha256": "fd87d51094c6e43102f305e0675ab5fcffe0912198e3a6810a8d471271903831",
+        "volume_mm3": 513098.3028924038,
+        "solid_count": 1
+      },
+      {
+        "id": "part_048",
+        "label": "01-014-00-0 L-F002",
+        "source_object": "Part__Feature047",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_048.brp",
+        "sha256": "1ff1159fca0df7b3b522647ef4e3c105aab2af28b99db6e7bf63995c146a5f10",
+        "volume_mm3": 1105430.5015589232,
+        "solid_count": 1
+      },
+      {
+        "id": "part_049",
+        "label": "01-131-00-0 L-F006",
+        "source_object": "Part__Feature048",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_049.brp",
+        "sha256": "b3a82b88264e574d720d12e0857189d9f79d3be47c8f976bfa05e67dee5c2a0d",
+        "volume_mm3": 557399.4572309243,
+        "solid_count": 1
+      },
+      {
+        "id": "part_050",
+        "label": "01-124-00-0 L-F011",
+        "source_object": "Part__Feature049",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_050.brp",
+        "sha256": "53dc27a246d3d037757df0dcbb4e95801a092bedf6a9ecd5c20e26588865cc4a",
+        "volume_mm3": 513098.30289240374,
+        "solid_count": 1
+      },
+      {
+        "id": "part_051",
+        "label": "01-109-00-0",
+        "source_object": "Part__Feature050",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_051.brp",
+        "sha256": "02d8d616be948e4c8581197a0307bb66eda60292d51dc22e82afdbbbf7446f63",
+        "volume_mm3": 33784.72116882555,
+        "solid_count": 1
+      },
+      {
+        "id": "part_052",
+        "label": "01-109-00-001",
+        "source_object": "Part__Feature051",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_052.brp",
+        "sha256": "839a17c2b38e111fec45d7181c5ff2b2a75f37207f0dc8ac41e980135c1ff573",
+        "volume_mm3": 33784.721168825505,
+        "solid_count": 1
+      },
+      {
+        "id": "part_053",
+        "label": "01-025-00-0 L-D5",
+        "source_object": "Part__Feature052",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_053.brp",
+        "sha256": "34d28591e361071150d828ad1ce7a9e699c699a43abc69820740f68419e342ee",
+        "volume_mm3": 688256.6880000004,
+        "solid_count": 1
+      },
+      {
+        "id": "part_054",
+        "label": "01-028-00-0 L-D7",
+        "source_object": "Part__Feature053",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_054.brp",
+        "sha256": "1ce1fe11f3097103f0d8bde79034518ba1c1c592d4225508700c4d3446781763",
+        "volume_mm3": 67306.6030154619,
+        "solid_count": 1
+      },
+      {
+        "id": "part_055",
+        "label": "01-029-00-0 L-D3",
+        "source_object": "Part__Feature054",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_055.brp",
+        "sha256": "43daa522227f5c358195fdf00643481afd64c3b9dd10da21bf31d3c1698f2b14",
+        "volume_mm3": 491611.9200000001,
+        "solid_count": 1
+      },
+      {
+        "id": "part_056",
+        "label": "01-030-00-0 L-D2",
+        "source_object": "Part__Feature055",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_056.brp",
+        "sha256": "093c1096ea7e3a219ba7aa0ba8eed62e1ee217e4b547de1fef8e701b4ae542de",
+        "volume_mm3": 874468.780901921,
+        "solid_count": 1
+      },
+      {
+        "id": "part_057",
+        "label": "01-032-00-0 L-D1",
+        "source_object": "Part__Feature056",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_057.brp",
+        "sha256": "dc68e339a986a8458877dbd840d47dbe19e23cfa347a64833fba2392ebc9a75c",
+        "volume_mm3": 1437964.865999987,
+        "solid_count": 1
+      },
+      {
+        "id": "part_058",
+        "label": "01-134-00-0 L-D6",
+        "source_object": "Part__Feature057",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_058.brp",
+        "sha256": "7bd1887c51f314955f69e727dc63ebf0e78cad97a4d38da2fc2746cd8294c5dc",
+        "volume_mm3": 589934.3039990322,
+        "solid_count": 1
+      },
+      {
+        "id": "part_059",
+        "label": "01-133-00-0 L-D8",
+        "source_object": "Part__Feature058",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_059.brp",
+        "sha256": "dc2f837b2696045a1f2e4bba93b9155af4cf4693358fee2f2e7135c335edffc4",
+        "volume_mm3": 532579.5800002253,
+        "solid_count": 1
+      },
+      {
+        "id": "part_060",
+        "label": "01-028-00-0 L-D008",
+        "source_object": "Part__Feature059",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_060.brp",
+        "sha256": "c485cb0731584b8e262a39d240b6647e72a267379e388308ec0a622ca3d0acd6",
+        "volume_mm3": 67306.60301546185,
+        "solid_count": 1
+      },
+      {
+        "id": "part_061",
+        "label": "01-132-00-0 L-D4",
+        "source_object": "Part__Feature060",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_061.brp",
+        "sha256": "554f39aaa0dc65638fa93fe4d2b9e36cf808a974ecbd0503805f468a343e43ce",
+        "volume_mm3": 245805.95999999996,
+        "solid_count": 1
+      },
+      {
+        "id": "part_062",
+        "label": "01-132-00-0 L-D005",
+        "source_object": "Part__Feature061",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_062.brp",
+        "sha256": "ac60f6fcf568436b8585e8d337606458b99772bc402e28c199fc62d4a25280e4",
+        "volume_mm3": 245805.95999999967,
+        "solid_count": 1
+      },
+      {
+        "id": "part_063",
+        "label": "01-132-00-0 L-D006",
+        "source_object": "Part__Feature062",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_063.brp",
+        "sha256": "f941dd29807920e99025c44a12443784e4516ca9a75cf0cf7dcddc84041f497c",
+        "volume_mm3": 245805.9599999996,
+        "solid_count": 1
+      },
+      {
+        "id": "part_064",
+        "label": "01-029-00-0 L-D004",
+        "source_object": "Part__Feature063",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_064.brp",
+        "sha256": "ef0f2a620c9f933f729153e564c5c8444215af976178144495035eaf62b80d61",
+        "volume_mm3": 491611.9199999996,
+        "solid_count": 1
+      },
+      {
+        "id": "part_065",
+        "label": "01-222-00-0",
+        "source_object": "Part__Feature064",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_065.brp",
+        "sha256": "ee69b3342bb175b4a49897df987046cc262975ffe21dcc0c22103939aa4e5ee5",
+        "volume_mm3": 264939.323408545,
+        "solid_count": 1
+      },
+      {
+        "id": "part_066",
+        "label": "01-222-00-001",
+        "source_object": "Part__Feature065",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_066.brp",
+        "sha256": "1de4b65eef0e67616faf4334aca747290ff7c75f67aa5557b6c89a7dcfedd5a8",
+        "volume_mm3": 264939.3234085445,
+        "solid_count": 1
+      },
+      {
+        "id": "part_067",
+        "label": "01-030-00-0 L-D003",
+        "source_object": "Part__Feature066",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_067.brp",
+        "sha256": "e864b028e2a7999b8e4525b799a86629ae934775d8ee4f974d6fc3414fdec3c1",
+        "volume_mm3": 874468.7809019175,
+        "solid_count": 1
+      },
+      {
+        "id": "part_068",
+        "label": "01-221-00-0",
+        "source_object": "Part__Feature067",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_068.brp",
+        "sha256": "1ea752fe3ad74f4b90ac4370c3260e3e93e3eb0953af4c27fc31700749365f26",
+        "volume_mm3": 1389999.956660254,
+        "solid_count": 1
+      },
+      {
+        "id": "part_069",
+        "label": "01-230-00-0",
+        "source_object": "Part__Feature068",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_069.brp",
+        "sha256": "d49cf460a2ea38d8c13705a68b417f201abb452f4ee3cf1f363815b36f21765d",
+        "volume_mm3": 2056577.4276121885,
+        "solid_count": 1
+      },
+      {
+        "id": "part_070",
+        "label": "01-230-00-001",
+        "source_object": "Part__Feature069",
+        "source_object_attribution": "source_object",
+        "file": "geometry/ceb-drawer-guide/part_070.brp",
+        "sha256": "6302f7659608b6adbb2e11cc13be8197202531a564bb30ca1dad6ae9cf7a26df",
+        "volume_mm3": 2056577.4276121897,
+        "solid_count": 1
+      }
+    ],
+    "License": null,
+    "LicenseURL": null,
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -1668.83705269139,
+      522.9523344129898,
+      156.65229376199767,
+      -424.405397895,
+      1285.0072338290145,
+      1262.251032120477
+    ],
+    "bounds_mm": [
+      1244.43165479639,
+      762.0548994160247,
+      1105.5987383584793
+    ]
+  },
+  {
+    "source_file": "power-cube-1708.FCStd",
+    "source_sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket001",
+        "source_object": "Compound017/Pocket001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_001.brp",
+        "sha256": "87352224d0fd6dbe74f8e01ea4b8c6d0a8ab8fed388dca808821fc4bc518dc72",
+        "volume_mm3": 1446001.2117538652,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Frame_common_sides_01002",
+        "source_object": "Compound017/Frame_Rest_sides_01002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_002.brp",
+        "sha256": "66f650f47022d2259ac8d82c0803be9cbcc698e856c1d3c77fdf7f66e2b3d04d",
+        "volume_mm3": 872611.1580000012,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "__2_to_3_4_NPT_HexNipple_01002",
+        "source_object": "Compound017/__2_to_3_4_NPT_HexNipple_01002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_003.brp",
+        "sha256": "4770631e37506d7611973f62df6b7571aa78cc663b4c90b39cd64f9c07b2ffc1",
+        "volume_mm3": 4314.383003025065,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "PC_1708_coupler_002",
+        "source_object": "Compound017/PC_1708_coupler_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_004.brp",
+        "sha256": "c7989d63d8e418d80e8d9fc84b2a97231a2bdce873bd530758b3a01193f00e19",
+        "volume_mm3": 105436.9671800611,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "Grate001",
+        "source_object": "Compound017/MultiTransform_solid001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_005.brp",
+        "sha256": "a8c3f77eebb91552b675f5b58e7efc1055f0ee431cce246a2f8f6fcab2d7972a",
+        "volume_mm3": 38558.39999999982,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "PC1708_Two Stage_Hydraulic_Pump001",
+        "source_object": "Compound017/PC1708_log_splitter_hydraulic_pump_simple_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_006.brp",
+        "sha256": "6ce20b7252e302b9f50692961be1174f9984760e771aeb026cc9c5124dda2060",
+        "volume_mm3": 1193744.1727675002,
+        "solid_count": 1
+      },
+      {
+        "id": "part_007",
+        "label": "Frame_common_sides_01003",
+        "source_object": "Compound017/Frame_Rest_sides_01003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_007.brp",
+        "sha256": "ce8990ffce42a5698d1dde42c934cf92cdd52a03ade71f24cd183aa7dda64702",
+        "volume_mm3": 872611.1580000005,
+        "solid_count": 1
+      },
+      {
+        "id": "part_008",
+        "label": "hex_nipple_0_5in_stp1_005",
+        "source_object": "Compound017/hex_nipple_0_5in_stp1_005",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_008.brp",
+        "sha256": "0fc471afc21a0ddb4834130f81fca3bef3feb29fa6640f6ea017d992d3f09d61",
+        "volume_mm3": 11460.734626978136,
+        "solid_count": 1
+      },
+      {
+        "id": "part_009",
+        "label": "__2_to_3_4_NPT_HexNipple_01003",
+        "source_object": "Compound017/__2_to_3_4_NPT_HexNipple_01003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_009.brp",
+        "sha256": "f9b7e14acedf758ed5c8d577952412a0ff8fc4414332dfa67b5c2e8178e73748",
+        "volume_mm3": 4314.383003025069,
+        "solid_count": 1
+      },
+      {
+        "id": "part_010",
+        "label": "PC_1240_cooler_003",
+        "source_object": "Compound017/PC_1240_cooler_003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_010.brp",
+        "sha256": "73aa107283b456e84136a54cc73a9097c3a75bfd45b62d6e1ef6178a5f86bf7c",
+        "volume_mm3": 1621709.9601492868,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "Barb_to_nptm_002",
+        "source_object": "Compound017/Barb_to_nptm_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_011.brp",
+        "sha256": "156355d68e88e8c4afa7830891ba84ea63a589c3e280b2dbde26867a0fc5c6ed",
+        "volume_mm3": 13319.048700857034,
+        "solid_count": 1
+      },
+      {
+        "id": "part_012",
+        "label": "barb_to_nptm_0_75in_stp1_005",
+        "source_object": "Compound017/barb_to_nptm_0_75in_stp1_005",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_012.brp",
+        "sha256": "9dd843e81da3761c3fa74fbd6428be40264dadd0385341610fe1e0fa0d303652",
+        "volume_mm3": 13319.048700857027,
+        "solid_count": 1
+      },
+      {
+        "id": "part_013",
+        "label": "Xp16hp_002",
+        "source_object": "Compound017/Xp16hp_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_013.brp",
+        "sha256": "43cbda85fee6549dd1297442c27bede30b59f442d932830c8365c908ecab820c",
+        "volume_mm3": 24140258.70344143,
+        "solid_count": 1
+      },
+      {
+        "id": "part_014",
+        "label": "PC_1708_oil_filter_002",
+        "source_object": "Compound017/PC_1708_oil_filter_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_014.brp",
+        "sha256": "7c574da3ef1c94f5d6d11367359bb19f507ada3bbf155034de6a2efaae31b5a8",
+        "volume_mm3": 1190712.7899375758,
+        "solid_count": 2
+      },
+      {
+        "id": "part_015",
+        "label": "__4_quick_coupler_female_002",
+        "source_object": "Compound017/__4_quick_coupler_female_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_015.brp",
+        "sha256": "066abe4ceeb684bc8d83c4eab492d18623346a15314bd89aa30e2a0f87685820",
+        "volume_mm3": 76819.45611785844,
+        "solid_count": 1
+      },
+      {
+        "id": "part_016",
+        "label": "PC_fan_12inch_002",
+        "source_object": "Compound017/PC_fan_12inch_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_016.brp",
+        "sha256": "416120cd5de38309942ea5d8ad85bc5169880be4fa2ad89a395d3ba0f6ec08f9",
+        "volume_mm3": 769641.1628216828,
+        "solid_count": 1
+      },
+      {
+        "id": "part_017",
+        "label": "__4_quick_coupler_Male_002",
+        "source_object": "Compound017/__4_quick_coupler_Male_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_017.brp",
+        "sha256": "53f57717e4e06ca6979190cb9a4dbeaede518241c471da0db97546db0ce7efb5",
+        "volume_mm3": 46043.67875111789,
+        "solid_count": 1
+      },
+      {
+        "id": "part_018",
+        "label": "Frame_Tank_top_side_002",
+        "source_object": "Compound017/Pad001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_018.brp",
+        "sha256": "dd691ccb22962399f121cd74cc799ac5cdd0b0fb6832f41f71fd4abb229b7e5a",
+        "volume_mm3": 398087.56433974503,
+        "solid_count": 1
+      },
+      {
+        "id": "part_019",
+        "label": "Frame_Tank_inner_side_01002",
+        "source_object": "Compound017/Frame_Tank_side_01003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_019.brp",
+        "sha256": "29dda6cc63b4ad5dfa0d853e1fb5d9af2f6978380e4d764400f093f235ab53c8",
+        "volume_mm3": 1551353.3295712273,
+        "solid_count": 1
+      },
+      {
+        "id": "part_020",
+        "label": "__2_to_3_4_swivel_002",
+        "source_object": "Compound017/__2_to_3_4_swivel_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_020.brp",
+        "sha256": "86108694ebdbabfbc0ac7828967f27cf5933e4d119fffe276979831428a4b972",
+        "volume_mm3": 7069.52404243455,
+        "solid_count": 1
+      },
+      {
+        "id": "part_021",
+        "label": "Frame_Tank_side_01002",
+        "source_object": "Compound017/Frame_Tank_side_01002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_021.brp",
+        "sha256": "fd76bcce6afd93a1489d9aacf1d5b7a527bfc9bf75b6f054237581197259c96c",
+        "volume_mm3": 1557795.2715,
+        "solid_count": 1
+      },
+      {
+        "id": "part_022",
+        "label": "Frame_right_side_002",
+        "source_object": "Compound017/Frame_right_side_002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1708/part_022.brp",
+        "sha256": "59848c6ec8627882a139e736d4e9af27c73bf83f20dcfb7225ae50da7b1461d8",
+        "volume_mm3": 573547.2400000008,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -704.85,
+      1416.05,
+      -558.8,
+      69.85000000000002,
+      1924.05,
+      -10.79999999999988
+    ],
+    "bounds_mm": [
+      774.7,
+      508.0,
+      548.0000000000001
+    ]
+  },
+  {
+    "source_file": "power-cube-library.FCStd",
+    "source_sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "9 hole tubing",
+        "source_object": "Clone",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_001.brp",
+        "sha256": "20418aa8d1596eff223f16ff594f5a41758f63958c2c9ab29b1e7f6606e1b951",
+        "volume_mm3": 8514849.762307677,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Clone of 9 hole tubing",
+        "source_object": "Clone001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_002.brp",
+        "sha256": "d11542e63d87263ca10bad1d6d4204ada3f84742ee3ac3aa15633f6cad674894",
+        "volume_mm3": 8514849.762307681,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "Clone of 9 hole tubing001",
+        "source_object": "Clone002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_003.brp",
+        "sha256": "ee00ac5161c12fff591ae1ecd5aea071aee264ee536b9cf887a9e2b2a5cad9ef",
+        "volume_mm3": 8514849.762307681,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "9 hole tubing001",
+        "source_object": "Clone003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_004.brp",
+        "sha256": "2d3408ff0b8577d0d0e44b7f94a024ef4efd7ec626d151e27dc9ce49a660d961",
+        "volume_mm3": 8514849.76230768,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "8 hole tubing001",
+        "source_object": "Clone005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_005.brp",
+        "sha256": "b74acbee2ae8b442eaf705a364cdd395d22bf8c9fa662487b3053c01ba0efedc",
+        "volume_mm3": 7568755.34426309,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "8 hole tubing002",
+        "source_object": "Clone006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_006.brp",
+        "sha256": "ec7177ec5da0f6092a74df13ab82c03164daf8cd026f577995e0bb8a7a16f909",
+        "volume_mm3": 7568755.344263086,
+        "solid_count": 1
+      },
+      {
+        "id": "part_007",
+        "label": "8 hole tubing003",
+        "source_object": "Clone007",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_007.brp",
+        "sha256": "d60a7ec2d7f9b754e6e8b1bedaddd04c933d08d70913811f6f287a275535f763",
+        "volume_mm3": 7568755.344263082,
+        "solid_count": 1
+      },
+      {
+        "id": "part_008",
+        "label": "8 hole tubing004",
+        "source_object": "Clone008",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_008.brp",
+        "sha256": "f661fdfc50e75a24ef25a290ae140f76b6f535ffdcb237c1d9309432f9216232",
+        "volume_mm3": 7568755.344263086,
+        "solid_count": 1
+      },
+      {
+        "id": "part_009",
+        "label": "Clone of 9 hole tubing002",
+        "source_object": "Clone009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_009.brp",
+        "sha256": "bd085628e667f747233a823e2ed1ba2700288ebf070e8c4a657ec856324b96b7",
+        "volume_mm3": 8514849.762307674,
+        "solid_count": 1
+      },
+      {
+        "id": "part_010",
+        "label": "Clone of 9 hole tubing003",
+        "source_object": "Clone010",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_010.brp",
+        "sha256": "d97d51472e34099992e1729617060743823d031c5d62969ac34a836331b71c5b",
+        "volume_mm3": 8514849.762307676,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "9 hole tubing002",
+        "source_object": "Clone011",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_011.brp",
+        "sha256": "ed9457ec438510201dd4f3939bc86fdb2ff9d12170613f40bc03995f2adbc6be",
+        "volume_mm3": 8514849.762307677,
+        "solid_count": 1
+      },
+      {
+        "id": "part_012",
+        "label": "9 hole tubing003",
+        "source_object": "Clone012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_012.brp",
+        "sha256": "34e63275a48600a3ac23a0ddd427604ba0489c0f44e953fadbc3f405e3dbfe14",
+        "volume_mm3": 8514849.76230768,
+        "solid_count": 1
+      },
+      {
+        "id": "part_013",
+        "label": "Cylinder",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-library/part_013.brp",
+        "sha256": "732eeb7d3f837070d8a8dbea46cc718aab16113d45b898081b2134a7c98f8f2b",
+        "volume_mm3": 205925.91950522302,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      50.7999999999987,
+      50.79999999999979,
+      -3.9823670647819724e-30,
+      965.2,
+      965.2000060560001,
+      812.8000000000003
+    ],
+    "bounds_mm": [
+      914.4000000000013,
+      914.4000060560003,
+      812.8000000000003
+    ]
+  }
+]

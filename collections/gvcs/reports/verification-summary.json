@@ -1,0 +1,39 @@
+{
+  "library_tests": {
+    "passed": 17,
+    "failed": 0
+  },
+  "code_contract_entries": {
+    "passed": 8,
+    "failed": 0
+  },
+  "output_validation": {
+    "passed": 6,
+    "failed": 2,
+    "failures": {
+      "power_cube_1708": "source overlaps",
+      "ceb_drawer_guide": "source overlaps"
+    }
+  },
+  "baked_entries": 8,
+  "catalog_components": 99,
+  "freecad_export": {
+    "passed": true,
+    "objects": 198,
+    "max_bbox_delta_mm": 7.275957614183426e-12
+  },
+  "spacer_source_parity": "reports/spacer-source-parity.json",
+  "browser_checks": "reports/browser/browser-checks.json",
+  "extraction_cost": "evidence/extraction-cost.json",
+  "local_extraction_rerun_calls": 0,
+  "release_build_id": "9bf70980cb2497ec",
+  "ui_features": [
+    "XYZ rotation",
+    "undo/redo",
+    "filtering",
+    "canonical views",
+    "selection highlight",
+    "render readiness",
+    "public example fallback"
+  ]
+}

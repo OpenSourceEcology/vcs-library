@@ -1,0 +1,21 @@
+{
+  "repositories": {
+    "iconic-cad": {
+      "commit": "d1f6f3f57b998770b6b7b899c758da283f12c948",
+      "branch": "main"
+    },
+    "vcs-library": {
+      "commit": "142de91f0587ee248ac519b438c55271fad94e84",
+      "branch": "main"
+    },
+    "wikibot": {
+      "commit": "762dd26c77ce796bd54ab3930794f9c4ab307287",
+      "branch": "main"
+    }
+  },
+  "three": "0.170.0",
+  "source_manifest": "upstream/ose-wiki/source-manifest.json",
+  "local_model": "Qwen3.8-Flash-Next-UD-Q3_K_XL",
+  "geometry_units": "mm",
+  "schema_units": "in"
+}

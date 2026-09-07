@@ -1,0 +1,62 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 30.500000000000004
+    y:
+    - 0
+    - 20.0
+    z:
+    - 0
+    - 21.574803149606304
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 22
+  roles:
+  - pattern: Pocket001
+    count: 1
+  - pattern: Frame_common_sides_01002
+    count: 1
+  - pattern: __2_to_3_4_NPT_HexNipple_01002
+    count: 1
+  - pattern: PC_1708_coupler_002
+    count: 1
+  - pattern: Grate001
+    count: 1
+  - pattern: PC1708_Two Stage_Hydraulic_Pump001
+    count: 1
+  - pattern: Frame_common_sides_01003
+    count: 1
+  - pattern: hex_nipple_0_5in_stp1_005
+    count: 1
+  - pattern: __2_to_3_4_NPT_HexNipple_01003
+    count: 1
+  - pattern: PC_1240_cooler_003
+    count: 1
+  - pattern: Barb_to_nptm_002
+    count: 1
+  - pattern: barb_to_nptm_0_75in_stp1_005
+    count: 1
+  - pattern: Xp16hp_002
+    count: 1
+  - pattern: PC_1708_oil_filter_002
+    count: 1
+  - pattern: __4_quick_coupler_female_002
+    count: 1
+  - pattern: PC_fan_12inch_002
+    count: 1
+  - pattern: __4_quick_coupler_Male_002
+    count: 1
+  - pattern: Frame_Tank_top_side_002
+    count: 1
+  - pattern: Frame_Tank_inner_side_01002
+    count: 1
+  - pattern: __2_to_3_4_swivel_002
+    count: 1
+  - pattern: Frame_Tank_side_01002
+    count: 1
+  - pattern: Frame_right_side_002
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

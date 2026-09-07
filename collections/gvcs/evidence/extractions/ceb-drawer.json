@@ -1,0 +1,326 @@
+{
+  "schema_version": "cad-candidate-v1",
+  "prompt_version": "cad-evidence-v3",
+  "model": "Qwen3.8-Flash-Next-UD-Q3_K_XL",
+  "run_id": "f81f2bc6aec743849398e49a98588f82",
+  "source_wiki_identity": "nimo-blk-ose:wiki.opensourceecology.org",
+  "variant": "CEB Press 6 drawer guide update",
+  "sources": [
+    {
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "timestamp": "2020-02-05T17:15:11Z",
+      "sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03",
+      "snapshot_id": "ea9464edceac40dbb5938ba89d8c8962"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "external",
+      "target": "http://opensourceecology.org/wiki/File:2014_06_05_it4.pdf",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "http://www.youtube.com/watch?v=70JzB586nN4",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1-GJYUszUPnTjSh0uiw3SZmJDgEU_Ehhm4QQxHiXnHH4/edit#slide=id.g351c0f749_2138",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/11ZlpOzMNlIssL34HmSo-Q4j0asGqrDSd10Xue7zYJZQ/edit#slide=id.g34cf01eaa_50",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/11kfD8zloDCcFXNNO8q2IzbWCDlGaxnkDWrt4zQDM6q8/edit#slide=id.g3504f1121_5242",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/13NnAE6fGz_hntIUInrpmHCUiGL3b35i4mdiDerdIpeY",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/13NnAE6fGz_hntIUInrpmHCUiGL3b35i4mdiDerdIpeY/embed?start=false&loop=false&delayms=3000",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/165Xw6OcD_096osVRVLtbk0lGLI3pmgroH1sfHKaFs0Q/edit",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/19PASQzWFjY1VOHAuYV5F6rx16KyT6Zrzvb1OOr64JJw/edit#slide=id.g34f0c9ab3_094",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/19tzOCJ0j3vOPbZJYpFbPA1MKGIpi4vwCn3I2PDnKAbI/edit#slide=id.g35471d4a5_0434",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1Ckd_mKM8rnVmgQFget9SvhTd-FyEm_2F_5MaJKQkn3U/edit#slide=id.g352e2bc22_021",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1GYr_k1LuDko7IEmhBmv-KKkUmkE7KBAkfxWHr5kEk8E/edit#slide=id.g359e3c28a_40106",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1P9iFGdQmSx1jIBJ8o0XFnSHxRXIk5nuamnh_Y3BUjt0/edit#slide=id.g359493b95_0200",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1PejuIhPLOuDu2RP3OuPsIatDXageyo2oiCOUXYDI4qc/edit#slide=id.p",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1RR3dbYh4kDvfsaxBI6cWrtBDLxLtvE1-Tkj6P000J9o/edit#slide=id.g351b12a82_010",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1SUUtXan2g-ZltK5WlgeAXnqHiHaWgqLzG8JlQRqrjkc/edit#slide=id.g35859013f_0701",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1V5zQif5GMfydl2p3LVO-s_WBr8nLeWkq6JpC0VZq2HM/edit#slide=id.g34b07393c_031",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1dYW0PYnkjAhkADE9b7LPAYrCiWbwotyR3jZS1NvSkpc/edit#slide=id.p",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1fcz4_t0VDfm1RMY2C63SHj6NWFTicd-gledlzG05tok/edit#slide=id.g34ce8a48c_032",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1n9-GRTjclrUSEljuYXpZqGnOABEeYL09N1yKtbpbICo/edit#slide=id.g3568762b3_1080",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1vN1uXJlCtz368CLgloU-TIcn3BeV0T66vZcWeAM1Heg/edit#slide=id.g38c76485b_027",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1y4OJj6uhvozVp8MH5PolXLvJt5JYrPxkvBCdeNqNk50/edit#slide=id.p",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1FuCn6S6GWl9n4EQAhmiQctUTnScLe2wggRekeCdKoFY/edit#gid=3",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "File:beddingfieldguides.pdf",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "File:drawerguideassy.FCStd",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:guidesupdate.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides2.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides3.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides4.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides5.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides6.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    },
+    {
+      "kind": "file",
+      "target": "Image:rollerguides7.jpg",
+      "title": "CEB Press 6",
+      "revid": 210486,
+      "content_sha256": "e8c1b02c61adcc4e10623752b08c3b1c151f52e573d3f46500627c99e2bf7f03"
+    }
+  ],
+  "components": [
+    {
+      "component": "Drawer guide design changes and source CAD",
+      "task_id": "1b5d37d4e71140c5b547263fdf92c93b",
+      "status": "completed",
+      "deduplicated": true,
+      "source_truncated": false,
+      "facts": [
+        {
+          "citation": {
+            "end": 3940,
+            "quote": "New drawer guides - moving away from roller guides to linear guide - bushing + rod",
+            "revid": 210486,
+            "start": 3858,
+            "title": "CEB Press 6"
+          },
+          "kind": "other",
+          "name": "Drawer guide design change",
+          "source_unit": "",
+          "unit": "",
+          "value": "moving away from roller guides to linear guide - bushing + rod"
+        },
+        {
+          "citation": {
+            "end": 3676,
+            "quote": "3D Printed guides and blocks for drawer?",
+            "revid": 210486,
+            "start": 3636,
+            "title": "CEB Press 6"
+          },
+          "kind": "other",
+          "name": "Drawer guide design change",
+          "source_unit": "",
+          "unit": "",
+          "value": "3D Printed guides and blocks for drawer?"
+        },
+        {
+          "citation": {
+            "end": 3834,
+            "quote": "See source in FreeCAD - [[File:drawerguideassy.FCStd]]",
+            "revid": 210486,
+            "start": 3780,
+            "title": "CEB Press 6"
+          },
+          "kind": "other",
+          "name": "Source CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "drawerguideassy.FCStd"
+        }
+      ],
+      "gaps": [
+        {
+          "description": "Specific dimensions for the drawer guide components",
+          "source_titles": [
+            "CEB Press 6"
+          ],
+          "why_unknown": "The text mentions a PDF with details of blocks but does not list specific dimensions in the page content."
+        },
+        {
+          "description": "Material specifications for the drawer guides",
+          "source_titles": [
+            "CEB Press 6"
+          ],
+          "why_unknown": "The text mentions '3D Printed' and 'linear guide - bushing + rod' but does not specify the exact material types (e.g., PLA, steel, bronze)."
+        }
+      ]
+    }
+  ],
+  "accounting": {
+    "llm_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "elapsed_seconds": 0.0
+  }
+}

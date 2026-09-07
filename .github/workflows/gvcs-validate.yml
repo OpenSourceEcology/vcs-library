@@ -1,0 +1,47 @@
+name: Validate GVCS collection
+
+on:
+  push:
+    paths:
+      - "collections/gvcs/**"
+      - "libtools/**"
+      - "pyproject.toml"
+      - ".github/workflows/gvcs-validate.yml"
+  pull_request:
+    paths:
+      - "collections/gvcs/**"
+      - "libtools/**"
+      - "pyproject.toml"
+      - ".github/workflows/gvcs-validate.yml"
+
+jobs:
+  fast-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e '.[dev]'
+      - run: python -m pytest -q collections/gvcs/tests
+      - name: Validate every collection entry
+        run: |
+          python -m libtools validate-code \
+            --root collections/gvcs \
+            --reports-dir /tmp/gvcs-code-reports \
+            --all
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          reports = sorted(Path('/tmp/gvcs-code-reports').glob('*.json'))
+          if len(reports) != 8:
+              raise SystemExit(f'expected 8 reports, found {len(reports)}')
+          failed = []
+          for path in reports:
+              report = json.loads(path.read_text())
+              if report.get('tier') != 'code' or report.get('passed') is not True:
+                  failed.append(path.stem)
+          if failed:
+              raise SystemExit('code validation failed: ' + ', '.join(failed))
+          PY

@@ -1,0 +1,33 @@
+id: ceb_drawer_guide
+layer: assembly
+title: CEB Press drawer-guide assembly
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: CEB Press
+variant: CEB Press 6 page / drawer-guide source
+description: Original 70-component drawer-guide assembly. Preserves source placement
+  and known source intersections; not a fabrication-ready press.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/CEB_Press_6
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 210486
+  source_timestamp: '2020-02-05T17:15:11Z'
+  original_filename: ose-wiki/ceb-drawer-guide.FCStd
+  source_sha256: 421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a
+  file_page: File:Drawerguideassy.FCStd
+  file_timestamp: '2013-12-20T04:42:32Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: null
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

@@ -1,0 +1,33 @@
+id: power_cube_1708
+layer: assembly
+title: Power Cube v17.08
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Power Cube
+variant: v17.08
+description: 'Original master assembly: 22 source components, containing 23 solids.
+  Fixed source geometry; hydraulic operation is not validated.'
+provenance:
+  author: Original CAD author unspecified; wiki upload by AbeAnderson
+  source: https://wiki.opensourceecology.org/wiki/Power_Cube_v17.08
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 172532
+  source_timestamp: '2018-05-26T18:51:29Z'
+  original_filename: ose-wiki/power-cube-1708.FCStd
+  source_sha256: 0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd
+  file_page: File:PC1708 Master.fcstd
+  file_timestamp: '2017-09-24T02:59:43Z'
+  uploader: AbeAnderson
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

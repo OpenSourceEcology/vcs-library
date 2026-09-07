@@ -1,0 +1,571 @@
+{
+  "schema_version": "cad-candidate-v1",
+  "prompt_version": "cad-evidence-v3",
+  "model": "Qwen3.8-Flash-Next-UD-Q3_K_XL",
+  "run_id": "a780bfd63c9f4424be4bf0dbad726991",
+  "source_wiki_identity": "nimo-blk-ose:wiki.opensourceecology.org",
+  "variant": "v17.08",
+  "sources": [
+    {
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "timestamp": "2018-05-26T18:51:29Z",
+      "sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192",
+      "snapshot_id": "54b1288dbbd34dddbb2cc0677e08edea"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "external",
+      "target": "http://hydraulicspneumatics.com/blog/how-calculate-hydraulic-cylinder-efficiency",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "http://opensourceecology.org/wiki/ISO_7241-1_A",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "http://www.ebay.com/itm/16-GPM-Hydraulic-Log-Splitter-Pump-2-Stage-Hi-Lo-Gear-Pump-Logsplitter-NEW-/271448842407",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "http://www.surpluscenter.com/Hydraulics/Hydraulic-Pumps/2-Stage-Log-Splitter-Pumps/28-GPM-DYNAMIC-2-STAGE-PUMP-9-7971.axd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "http://www.womackmachine.com/engineering-toolbox/design-data-sheets/cooling-an-overheated-hydraulic-system.aspx",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/14iQzih2qhDux-Jg7hpEas_uV-CUXFNVd8e6vqfEMcls/edit#slide=id.g1861bf60d5_0_6",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/14iQzih2qhDux-Jg7hpEas_uV-CUXFNVd8e6vqfEMcls/embed?start=false&loop=false&delayms=3000",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/17sdF8ByUDI5o6Ivxao410x7GDtIX1-eMVDXT0SJHeqU/edit#slide=id.g2414dfd1e7_0_24",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/17sdF8ByUDI5o6Ivxao410x7GDtIX1-eMVDXT0SJHeqU/embed?start=false&loop=false&delayms=3000",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1_0upal4AxXcXTAwsGRlZ_-dmfgahoYbuk7uQ7T5mI3E/edit#slide=id.g2445af3d00_2_11",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1_0upal4AxXcXTAwsGRlZ_-dmfgahoYbuk7uQ7T5mI3E/embed?start=false&loop=false&delayms=3000",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1qFTCY8NBRKJCVjVTwvB_5yZROeEpCg_LLxgLip-GoRI/edit#slide=id.g244eeabb5b_0_0",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/presentation/d/1qFTCY8NBRKJCVjVTwvB_5yZROeEpCg_LLxgLip-GoRI/embed?start=false&loop=false&delayms=3000",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1QcCknOFmX6KMrJjAiLlcJDOaPHEohe9zzWp5ITba6UY/edit#gid=1",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1ahDoGZIcGmyn55SfkNl6-K5-XY9GRMlOjQpcNwZqJVM/edit#gid=0",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1ahDoGZIcGmyn55SfkNl6-K5-XY9GRMlOjQpcNwZqJVM/pubhtml?widget=true&amp;headers=false",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1gSEDpCuw396kT4vpgTbN5oE7AvCyfc5D_9iEDvg9U5c/edit#gid=0",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/1gSEDpCuw396kT4vpgTbN5oE7AvCyfc5D_9iEDvg9U5c/pubhtml?widget=true&amp;headers=false",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRwKVP-LpQoNqqB8L3F6H5JOZnOwYkKXXjSXzL671DPkGhJamz0_PNgbNsONMj6Y9DGBeN_vos9s6hT/pubhtml?widget=true&amp;headers=false",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://www.ebay.com/sch/i.html?_odkw=.77+cu+in+hydraulic+pump&_osacat=11773&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.X.77+cu+in+gear+hydraulic+pump.TRS0&_nkw=.77+cu+in+gear+hydraulic+pump&_sacat=11773",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10212113959861414&width=500",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://www.grainger.com/product/CHIEF-24-x-40-x-24-20-gal-Hydraulic-19NE38?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/19NE38_AS01?$smthumb$",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://www.grainger.com/product/MONARCH-10-HP-208-230-460VAC-Hydraulic-38VP33?functionCode=P2IDP2PCP",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "external",
+      "target": "https://www.youtube.com/embed/X3by_FqXBII",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:1 2 to 3 4 NPT HexNipple.FCStd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:1 2 to 3 4 swivel.FCStd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:2 Stage Hydraulic Pump.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:3 4 quick coupler Male.FCStd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:3 4 quick coupler female.FCStd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:3Quarter NPT Hex Nipple.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:Hydraulic Pump.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC 1240 cooler.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC1708_Master.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_inner_side.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_inner_side.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_inner_side_single_hole.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_inner_side_single_hole.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_side.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_Tank_side.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_bottom_side.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_bottom_side.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_common_sides.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_common_sides.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_module.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_right_side.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_right_side.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_top_side.dxf",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_Frame_top_side.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_battery.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_cooler.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_coupler.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_engine.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_enginemount.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_fan.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_oil_filter.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_1708_reservoir.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:PC_fan_12inch.fcstd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:Xp16hp.FCStd",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:barb_to_nptm.stp",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:hex_nipple_0.25in.stp",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    },
+    {
+      "kind": "file",
+      "target": "File:hex_nipple_0.5in.stp",
+      "title": "Power Cube v17.08",
+      "revid": 172532,
+      "content_sha256": "4de825dd2896ee1b423d33e5d6598d65d3d4764d2ec984d5fe5b1546bb96d192"
+    }
+  ],
+  "components": [
+    {
+      "component": "Frame components and hydraulic fitting sizes",
+      "task_id": "cb12580714f84e039f80a45993f318cd",
+      "status": "completed",
+      "deduplicated": true,
+      "source_truncated": false,
+      "facts": [
+        {
+          "citation": {
+            "end": 4649,
+            "quote": "Fittings for frame and pump are: 3/4\" for hex nip, 1\" for hose barb.",
+            "revid": 172532,
+            "start": 4581,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "interface",
+          "name": "Frame and pump fitting size - hex nip",
+          "source_unit": "\"",
+          "unit": "in",
+          "value": "3/4\""
+        },
+        {
+          "citation": {
+            "end": 4649,
+            "quote": "Fittings for frame and pump are: 3/4\" for hex nip, 1\" for hose barb.",
+            "revid": 172532,
+            "start": 4581,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "interface",
+          "name": "Frame and pump fitting size - hose barb",
+          "source_unit": "\"",
+          "unit": "in",
+          "value": "1\""
+        },
+        {
+          "citation": {
+            "end": 4524,
+            "quote": "See the ISO 7241-1 A for hydraulic couplers",
+            "revid": 172532,
+            "start": 4481,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "interface",
+          "name": "Hydraulic coupler standard",
+          "source_unit": "",
+          "unit": "",
+          "value": "ISO 7241-1 A"
+        },
+        {
+          "citation": {
+            "end": 7000,
+            "quote": "Simplified frame CNC cut from metal sheet, as opposed to angle",
+            "revid": 172532,
+            "start": 6938,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "other",
+          "name": "Frame fabrication method",
+          "source_unit": "",
+          "unit": "",
+          "value": "CNC cut from metal sheet"
+        },
+        {
+          "citation": {
+            "end": 7525,
+            "quote": "12 frame pieces are first welded into 6 sides, then the assembly is welded into the finished product",
+            "revid": 172532,
+            "start": 7425,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "other",
+          "name": "Frame assembly configuration",
+          "source_unit": "",
+          "unit": "",
+          "value": "12 frame pieces are first welded into 6 sides, then the assembly is welded into the finished product"
+        },
+        {
+          "citation": {
+            "end": 7181,
+            "quote": "a frame can be laid up quickly and welded 24\", 12 sides - in 1/2 hour",
+            "revid": 172532,
+            "start": 7112,
+            "title": "Power Cube v17.08"
+          },
+          "kind": "other",
+          "name": "Frame welding time estimate",
+          "source_unit": "hour",
+          "unit": "hour",
+          "value": "1/2 hour"
+        }
+      ],
+      "gaps": [
+        {
+          "description": "Specific dimensions (length, width, height, thickness) of the frame components",
+          "source_titles": [
+            "Power Cube v17.08"
+          ],
+          "why_unknown": "The text describes the fabrication method and assembly logic but does not provide numerical dimensional values for the frame parts."
+        },
+        {
+          "description": "Material specification for the frame metal sheet",
+          "source_titles": [
+            "Power Cube v17.08"
+          ],
+          "why_unknown": "The text mentions 'metal sheet' and 'steel sheet' but does not specify the grade, alloy, or thickness."
+        },
+        {
+          "description": "Thread type for the 3/4\" hex nip and 1\" hose barb fittings",
+          "source_titles": [
+            "Power Cube v17.08"
+          ],
+          "why_unknown": "While NPT is mentioned in file names (e.g., '3Quarter NPT Hex Nipple'), the explicit text stating 'Fittings for frame and pump are: 3/4\" for hex nip, 1\" for hose barb' does not specify the thread standard for these specific sizes in that sentence."
+        }
+      ]
+    }
+  ],
+  "accounting": {
+    "llm_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "elapsed_seconds": 0.0
+  }
+}

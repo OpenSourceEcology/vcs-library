@@ -1,0 +1,105 @@
+{
+  "build_id": "9bf70980cb2497ec",
+  "entries": [
+    "axis_2007_carriage",
+    "axis_2007_idler",
+    "axis_2007_top_holder",
+    "axis_carriage",
+    "axis_idler_side",
+    "axis_idler_spacer",
+    "ceb_drawer_guide",
+    "power_cube_1708"
+  ],
+  "inputs": {
+    "geometry_manifest_sha256": "1e6636b4c6601ba6f063d76b33f9deb3437be3845003c70e57af862297815bb2",
+    "library_tree_sha256": "e8c711704e19262b4c0b22fcf8f82ae6f0dd2adc6182178986a928fff7ab6009",
+    "source_files": [
+      {
+        "path": "axis-2007-carriage.FCStd",
+        "sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae"
+      },
+      {
+        "path": "axis-2007-idler.FCStd",
+        "sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507"
+      },
+      {
+        "path": "axis-2007-top-holder.FCStd",
+        "sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73"
+      },
+      {
+        "path": "axis-carriage.FCStd",
+        "sha256": "d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26"
+      },
+      {
+        "path": "axis-idler-side.FCStd",
+        "sha256": "43821f127030b755fff52cdd080493ee90ca5fb780c40276ba21bbbe8369f307"
+      },
+      {
+        "path": "axis-idler-spacer.FCStd",
+        "sha256": "8e062d3f05a8aafa4011d776511eeacbeec98880381d17b21458ffe08f816dea"
+      },
+      {
+        "path": "ceb-drawer-guide.FCStd",
+        "sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a"
+      },
+      {
+        "path": "power-cube-1708.FCStd",
+        "sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd"
+      },
+      {
+        "path": "power-cube-library.FCStd",
+        "sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2"
+      }
+    ],
+    "source_manifest_sha256": "934e5816864e94d4e3f43120c912c5dc7330a6505ba935f3f00d2ed497b46202"
+  },
+  "output_validation": {
+    "axis_2007_carriage": "passed",
+    "axis_2007_idler": "passed",
+    "axis_2007_top_holder": "passed",
+    "axis_carriage": "passed",
+    "axis_idler_side": "passed",
+    "axis_idler_spacer": "passed",
+    "ceb_drawer_guide": "review_required",
+    "power_cube_1708": "review_required"
+  },
+  "outputs": {
+    "assets_tree_sha256": "7452b700eec489776dfa380c24ef4c1108c295054b1c37985c72afbfca0f2963",
+    "bake_report_sha256": "c5c59e0d917046841a8b53b39ec6384ce2646bbb7ecad3c8c1995e867aa96a60",
+    "catalog_sha256": "716f4ed0510dbacc21039ca5e388a99de20460cc6af80f3a209975e3c77f804e"
+  },
+  "phases": [
+    {
+      "name": "validate-code",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "name": "validate-output",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "name": "bake-web",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "name": "install",
+      "passed": true
+    }
+  ],
+  "status": "passed",
+  "toolchain": {
+    "freecad_version": "FreeCAD 1.1.3 Revision: 20260725 (Git shallow)",
+    "freecadcmd": "/usr/local/bin/freecadcmd",
+    "install_script_sha256": "394894310103300636a18e6285b8d3eb350ab88330502a5244f7c893e57d27a2",
+    "library_git_commit": "",
+    "libtools_git_commit": "",
+    "libtools_tree_sha256": "de6705e96e6514b9d8191a8ff0a9c6b79a6d9cbded83471cd373bfa71a6fd893",
+    "python_executable": "/usr/bin/python3.14",
+    "python_version": "3.14.4",
+    "release_script_sha256": "a40f42707e9a5f2ca2b814f41706d2f8add772a70ee7d6ab1f5b1ad1127decb5"
+  },
+  "version": 1
+}

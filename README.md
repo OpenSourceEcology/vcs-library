@@ -22,6 +22,16 @@ The four library layers are:
 - `assemblies`: Groups of modules and parts.
 - `structures`: Whole structures. This layer is declared and currently empty.
 
+## Collections
+
+Independent design families live below `collections/` and use the same entry
+contract without becoming part of the housing library's default `--root .`
+discovery scope.
+
+- [GVCS machine library](collections/gvcs/README.md): sourced Universal Axis,
+  Power Cube, and CEB Press geometry with preserved provenance and review
+  status.
+
 Read the repository docs:
 
 - [GOVERNANCE.md](GOVERNANCE.md)

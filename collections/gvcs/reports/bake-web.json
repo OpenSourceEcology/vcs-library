@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "ceb_drawer_guide",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "ceb_drawer_guide",
+        "layer": "assembly",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": false,
+            "detail": "01-120-00-0 L-F3 overlaps 01-228-00-0: common volume 1.3124999999998606 in3 exceeds tolerance 0.001; 01-103-00-0 overlaps 01-189-00-0: common volume 0.03918774182493158 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-034-00-0 L-F12: common volume 0.00449999998250391 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-172-00-0 L-Q003: common volume 0.014399999708272956 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-162-00-0: common volume 0.22360208477937463 in3 exceeds tolerance 0.001; 01-034-00-0 L-F12 overlaps 01-162-00-0: common volume 0.10022598681363429 in3 exceeds tolerance 0.001; 01-120-00-0 L-F005 overlaps 01-228-00-001: common volume 1.3124999999998417 in3 exceeds tolerance 0.001"
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "id": "power_cube_1708",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "power_cube_1708",
+        "layer": "assembly",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": false,
+            "detail": "__2_to_3_4_NPT_HexNipple_01002 overlaps PC1708_Two Stage_Hydraulic_Pump001: common volume 0.04753676069963432 in3 exceeds tolerance 0.001; PC_1708_coupler_002 overlaps Xp16hp_002: common volume 0.0019325742209596658 in3 exceeds tolerance 0.001; PC1708_Two Stage_Hydraulic_Pump001 overlaps Barb_to_nptm_002: common volume 0.02385489558911195 in3 exceeds tolerance 0.001; __2_to_3_4_NPT_HexNipple_01003 overlaps PC_1240_cooler_003: common volume 0.06263222746477277 in3 exceeds tolerance 0.001; PC_1240_cooler_003 overlaps __2_to_3_4_swivel_002: common volume 0.14426955924370444 in3 exceeds tolerance 0.001"
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "id": "axis_2007_carriage",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_2007_carriage",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "id": "axis_2007_idler",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_2007_idler",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "id": "axis_2007_top_holder",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_2007_top_holder",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "id": "axis_carriage",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_carriage",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "id": "axis_idler_side",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_idler_side",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "id": "axis_idler_spacer",
+      "geometry": "passed",
+      "detail": "",
+      "output_validation": {
+        "id": "axis_idler_spacer",
+        "layer": "part",
+        "status": "wip",
+        "tier": "output",
+        "checks": [
+          {
+            "name": "compiles",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "completeness",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "overlap",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "fit",
+            "passed": true,
+            "detail": ""
+          }
+        ],
+        "passed": true
+      }
+    }
+  ]
+}

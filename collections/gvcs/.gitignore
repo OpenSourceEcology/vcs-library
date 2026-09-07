@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.pytest_cache/
+out/
+web-dist/
+*.FCStd1
+*.FCBak

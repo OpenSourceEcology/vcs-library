@@ -1,0 +1,452 @@
+{
+  "schema_version": "cad-candidate-v1",
+  "prompt_version": "cad-evidence-v3",
+  "model": "Qwen3.8-Flash-Next-UD-Q3_K_XL",
+  "run_id": "9e9b0d5ae8774d3ca261d08f89124321",
+  "source_wiki_identity": "nimo-blk-ose:wiki.opensourceecology.org",
+  "variant": "v20.07",
+  "sources": [
+    {
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "timestamp": "2020-07-07T05:01:12Z",
+      "sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be",
+      "snapshot_id": "6fe6ce9f86b44cb999dda255b900dae2"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "external",
+      "target": "https://gitlab.com/marcin_ose/universal-axis-2/-/blob/master/new_motor_piece.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:Simplified_Idler_Side.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:Simplified_carriage_side.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:addedsetscrew.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:addedsetscrew2.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:bottom.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carraigeclosure.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriage+closure.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriage+closure.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriage+closure2.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriageclosure.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriageclosure.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriageholeswidened.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:carriagenew.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:chamferedmotornutcatch.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:check.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:cheesier.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:cheesy.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:fixedassembly.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:fullclosure.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:new_z_mount.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newclosure.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newidler.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newidler.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newmotorpiece.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newzbase.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:newzbase.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:nweidler.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:simplified motor side.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:simplified_Idler_Side.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:simplified_carriage_side.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:simplified_motor_side.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:topholder.fcstd",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:topholder.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:topholder.stl",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:topholder2.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:truncatedmotor.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:uniidler.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:unimototorside.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:unimototorside2.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    },
+    {
+      "kind": "file",
+      "target": "File:widenedclosure.png",
+      "title": "Universal Axis v20.07 3D CAD",
+      "revid": 227133,
+      "content_sha256": "c0b51bd6d0e84283bf9913f402c9fbcbd9123a33552b11af5a856bc9e112d8be"
+    }
+  ],
+  "components": [
+    {
+      "component": "Universal Axis carriage and idler CAD references",
+      "task_id": "0b46380086994e968b50bfe4960346e0",
+      "status": "completed",
+      "deduplicated": true,
+      "source_truncated": false,
+      "facts": [
+        {
+          "citation": {
+            "end": 934,
+            "quote": "File:topholder2.png|'''Top Z axis holder.''' - FreeCAD -[[File:topholder.fcstd]]. STL - [[File:topholder.stl]]",
+            "revid": 227133,
+            "start": 824,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Top Z axis holder CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "topholder.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1055,
+            "quote": "File:cheesier.png|'''Quick mounting for Z axis base.''' - FreeCAD -[[File:newzbase.fcstd]]. STL - [[File:newzbase.stl]]",
+            "revid": 227133,
+            "start": 936,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Quick mounting for Z axis base CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "newzbase.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1167,
+            "quote": "File:addedsetscrew2.png|'''One piece idler.''' - FreeCAD -[[File:newidler.fcstd]]. STL - [[File:newidler.stl]]",
+            "revid": 227133,
+            "start": 1057,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "One piece idler CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "newidler.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1432,
+            "quote": "File:newmotorpiece.png|'''Simplified Universal Axis Motor Side''' - FreeCAD -[[File:simplified_motor_side.fcstd]]. Full size at Gitlab - [https://gitlab.com/marcin_ose/universal-axis-2/-/blob/master/new_motor_piece.fcstd]. STL - [[File:simplified motor side.stl]]",
+            "revid": 227133,
+            "start": 1169,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Simplified Universal Axis Motor Side CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "simplified_motor_side.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1584,
+            "quote": "File:carriageholeswidened.png|Simplified Universal Axis carriage: [[File:simplified_carriage_side.fcstd]]. STL - [[File:Simplified_carriage_side.stl]]",
+            "revid": 227133,
+            "start": 1434,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Simplified Universal Axis carriage CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "simplified_carriage_side.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1760,
+            "quote": "File:idlershort.jpg|[[File:check.png]]'''Simplified Universal Axis Idler Side'''  - FreeCAD - [[File:simplified_Idler_Side.fcstd]]. STL - [[File:Simplified_Idler_Side.stl]].",
+            "revid": 227133,
+            "start": 1587,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Simplified Universal Axis Idler Side CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "simplified_Idler_Side.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1873,
+            "quote": "File:newclosure.png|'''Carriage closure.''' [[File:carraigeclosure.fcstd]]. STL - [[File:carriageclosure.stl]]",
+            "revid": 227133,
+            "start": 1763,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Carriage closure CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "carraigeclosure.fcstd"
+        },
+        {
+          "citation": {
+            "end": 1960,
+            "quote": "File:fixedassembly.png|'''Carriage with closure.''' [[File:carriage+closure.fcstd]].",
+            "revid": 227133,
+            "start": 1876,
+            "title": "Universal Axis v20.07 3D CAD"
+          },
+          "kind": "other",
+          "name": "Carriage with closure CAD file",
+          "source_unit": "",
+          "unit": "",
+          "value": "carriage+closure.fcstd"
+        }
+      ],
+      "gaps": [
+        {
+          "description": "Dimensions for carriage and idler parts",
+          "source_titles": [
+            "Universal Axis v20.07 3D CAD"
+          ],
+          "why_unknown": "No dimensional data provided in the source text"
+        },
+        {
+          "description": "Material specifications for carriage and idler parts",
+          "source_titles": [
+            "Universal Axis v20.07 3D CAD"
+          ],
+          "why_unknown": "No material data provided in the source text"
+        }
+      ]
+    }
+  ],
+  "accounting": {
+    "llm_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "elapsed_seconds": 0.0
+  }
+}

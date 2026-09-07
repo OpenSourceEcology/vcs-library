@@ -1,0 +1,32 @@
+id: axis_carriage
+layer: part
+title: Universal Axis carriage
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Universal Axis
+variant: 8 mm axis source
+description: Fixed source carriage geometry; two solids retained in one source compound.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/Universal_CNC_Axis
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 323914
+  source_timestamp: '2026-05-04T14:13:17Z'
+  original_filename: ose-wiki/axis-carriage.FCStd
+  source_sha256: d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26
+  file_page: File:Universal axis carriage side.fcstd
+  file_timestamp: '2019-12-05T08:25:03Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

@@ -1,0 +1,29 @@
+{
+  "id": "ceb_drawer_guide",
+  "layer": "assembly",
+  "status": "wip",
+  "tier": "output",
+  "checks": [
+    {
+      "name": "compiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "completeness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "overlap",
+      "passed": false,
+      "detail": "01-120-00-0 L-F3 overlaps 01-228-00-0: common volume 1.3124999999998606 in3 exceeds tolerance 0.001; 01-103-00-0 overlaps 01-189-00-0: common volume 0.03918774182493158 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-034-00-0 L-F12: common volume 0.00449999998250391 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-172-00-0 L-Q003: common volume 0.014399999708272956 in3 exceeds tolerance 0.001; 01-122-00-0 L-F010 overlaps 01-162-00-0: common volume 0.22360208477937463 in3 exceeds tolerance 0.001; 01-034-00-0 L-F12 overlaps 01-162-00-0: common volume 0.10022598681363429 in3 exceeds tolerance 0.001; 01-120-00-0 L-F005 overlaps 01-228-00-001: common volume 1.3124999999998417 in3 exceeds tolerance 0.001"
+    },
+    {
+      "name": "fit",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": false
+}

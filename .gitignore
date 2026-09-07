@@ -10,3 +10,10 @@ slots/
 *.FCStd
 *.FCStd1
 .DS_Store
+
+# Canonical GVCS collection retains its source CAD archive and lightweight
+# validation receipts. Generated browser assets and FreeCAD outputs remain
+# covered by the rules above.
+!collections/gvcs/upstream/ose-wiki/*.FCStd
+!collections/gvcs/reports/
+!collections/gvcs/reports/*.json

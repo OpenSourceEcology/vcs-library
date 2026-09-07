@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-09-06",
+  "reviewer": "coordinating coding agent",
+  "review_scope": "source fidelity and qualification; no human engineering approval",
+  "axis": {
+    "fact_count": 8,
+    "finding": "All eight quoted references match the selected v20.07 page. They identify linked CAD assets; existence is separately established only for downloaded files in source-manifest.json.",
+    "promotion": "Use as asset-discovery evidence. Do not infer dimensions or compatibility from the references."
+  },
+  "power_cube_1708": {
+    "fact_count": 6,
+    "finding": "Quoted fitting sizes and frame descriptions are present. Welding time is a source estimate, not a measured result. Source uses inch symbols while the model used unit 'in'; preserve the exact quoted value and record the unit alias explicitly.",
+    "promotion": "Keep as source statements and estimates. Imported solid measurements, not those prose claims, drive this fixed geometry demo."
+  },
+  "ceb_drawer": {
+    "fact_count": 3,
+    "finding": "Source CAD link and stated transition from rollers to bushing/rod are present. The line '3D Printed guides and blocks for drawer?' is an open proposal; the model's 'design change' label must not turn it into an implemented feature.",
+    "promotion": "Accept the CAD reference and qualified source statement. Retain the 3D-printed guide question only as unresolved design work."
+  },
+  "geometry": {
+    "axis_entries": "six pass code and output validation",
+    "spacer": "default reconstructed shape has zero symmetric difference from pinned source solid",
+    "power_cube_1708": "valid individual solids; original source overlap checks fail",
+    "ceb_drawer_guide": "valid individual solids; original source overlap checks fail",
+    "engineering_approval": "pending"
+  },
+  "public_asset_release": "pending reconciliation of embedded CAD license fields with wiki site notice"
+}

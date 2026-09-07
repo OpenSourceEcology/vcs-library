@@ -1,0 +1,2462 @@
+[
+  {
+    "filename": "axis-2007-carriage.FCStd",
+    "source_sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
+    "objects": [
+      {
+        "name": "Pocket011",
+        "label": "Carriage 1",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 23699.01732864635,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999951,
+          -12.000008821487869,
+          24.482825999999996,
+          38.000001430408936,
+          2.070571388673216e-14
+        ]
+      },
+      {
+        "name": "Pocket012",
+        "label": "Carriage 2",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 23694.62313472808,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999948,
+          -1.7492465602202766e-14,
+          24.482825999999996,
+          38.00000143040891,
+          12.000008821487857
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "Simplified_carriage_side",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Pocket011",
+          "Pocket012"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 47393.695741755,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999951,
+          -12.000008821487869,
+          24.482825999999996,
+          38.000001430408936,
+          12.000008821487857
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-idler.FCStd",
+    "source_sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Compound001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 24306.672663800084,
+        "bbox_mm": [
+          -11.000252,
+          -33.000000000000504,
+          -9.50937100000002,
+          15.000000000000044,
+          33.00000029802342,
+          14.509370999990008
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-top-holder.FCStd",
+    "source_sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
+    "objects": [
+      {
+        "name": "Fillet004",
+        "label": "Fillet004",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 32566.4277769912,
+        "bbox_mm": [
+          -0.8239220029239824,
+          -37.102555002923566,
+          590.8084099999999,
+          68.82392200292388,
+          44.99364597683431,
+          611.029092144562
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-carriage.FCStd",
+    "source_sha256": "d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Compound",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 26543.917418984816,
+        "bbox_mm": [
+          -26.000000000000014,
+          -37.0,
+          -4.43676361633711e-14,
+          26.000000000000007,
+          37.0,
+          12.0
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-idler-side.FCStd",
+    "source_sha256": "43821f127030b755fff52cdd080493ee90ca5fb780c40276ba21bbbe8369f307",
+    "objects": [
+      {
+        "name": "Pocket006",
+        "label": "Pocket006",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 86435.76112004818,
+        "bbox_mm": [
+          227.46423410407144,
+          -0.2544818672348441,
+          -24.061610221837658,
+          282.46423410407147,
+          65.74552099378784,
+          -0.061602354024221304
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-idler-spacer.FCStd",
+    "source_sha256": "8e062d3f05a8aafa4011d776511eeacbeec98880381d17b21458ffe08f816dea",
+    "objects": [
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -9.906,
+          -9.906,
+          0.0,
+          9.906,
+          9.906,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 184.50962387668005,
+        "bbox_mm": [
+          -9.906,
+          -9.906,
+          0.0,
+          9.906,
+          9.906,
+          1.016
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "ceb-drawer-guide.FCStd",
+    "source_sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a",
+    "objects": [
+      {
+        "name": "Part__Feature",
+        "label": "01-115-00-0 L-F4",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1605352.2000309252,
+        "bbox_mm": [
+          -932.2370526910042,
+          685.5397841209983,
+          157.35103212046957,
+          -779.8370526909785,
+          698.2397841209997,
+          995.5510321204744
+        ]
+      },
+      {
+        "name": "Part__Feature001",
+        "label": "01-107-00-0 L-F7",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 96683.67760000002,
+        "bbox_mm": [
+          -930.9670526930644,
+          698.2397841209985,
+          1133.6635321204685,
+          -781.1070526930637,
+          749.0397841209996,
+          1146.3635321204717
+        ]
+      },
+      {
+        "name": "Part__Feature002",
+        "label": "01-120-00-0 L-F3",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 981322.1932027614,
+        "bbox_mm": [
+          -932.237052691004,
+          609.3397841209979,
+          157.35103212047483,
+          -919.5370526909697,
+          685.5397841209987,
+          1262.2510321204754
+        ]
+      },
+      {
+        "name": "Part__Feature003",
+        "label": "01-120-00-0 L-F004",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 981322.193202761,
+        "bbox_mm": [
+          -792.537052691004,
+          609.339784120999,
+          157.35103212047085,
+          -779.8370526909697,
+          685.5397841209997,
+          1262.2510321204713
+        ]
+      },
+      {
+        "name": "Part__Feature004",
+        "label": "01-229-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 356418.6420000002,
+        "bbox_mm": [
+          -932.2370526909762,
+          685.5397841209983,
+          1078.1010321204567,
+          -779.8370526909704,
+          698.2397841209995,
+          1262.2510321204613
+        ]
+      },
+      {
+        "name": "Part__Feature005",
+        "label": "01-228-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 236588.23649997744,
+        "bbox_mm": [
+          -932.2370526909792,
+          672.8397841209984,
+          970.151032120464,
+          -792.5370526909751,
+          685.5397841209995,
+          1103.5010321204554
+        ]
+      },
+      {
+        "name": "Part__Feature006",
+        "label": "01-103-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 313154.8451501903,
+        "bbox_mm": [
+          -995.5455064252,
+          884.547967226921,
+          213.80229376199998,
+          -716.1455064251998,
+          923.2592010159957,
+          251.90229376200006
+        ]
+      },
+      {
+        "name": "Part__Feature007",
+        "label": "01-041-00-0 L-F2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1412863.471744699,
+        "bbox_mm": [
+          -944.9370526912022,
+          609.2635841209991,
+          156.65229376199989,
+          -932.2370526911978,
+          1198.5435841209992,
+          359.85229376200004
+        ]
+      },
+      {
+        "name": "Part__Feature008",
+        "label": "01-124-00-0 L-F6",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.3028924037,
+        "bbox_mm": [
+          -1021.1370526915194,
+          633.7598344129397,
+          156.65229376199767,
+          -944.9370526915163,
+          1174.1448344129185,
+          169.3522937619987
+        ]
+      },
+      {
+        "name": "Part__Feature009",
+        "label": "01-041-00-0 L-F003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1412863.4717446996,
+        "bbox_mm": [
+          -779.8370526913022,
+          609.2635841209997,
+          156.6522937619993,
+          -767.1370526912954,
+          1198.5435841209996,
+          359.85229376199953
+        ]
+      },
+      {
+        "name": "Part__Feature010",
+        "label": "01-124-00-0 L-F007",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.3028924039,
+        "bbox_mm": [
+          -767.1370526909835,
+          633.6623338290843,
+          156.6522937619977,
+          -690.9370526909795,
+          1174.0473338290633,
+          169.35229376199914
+        ]
+      },
+      {
+        "name": "Part__Feature011",
+        "label": "01-122-00-0 L-F9",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2322293.153344052,
+        "bbox_mm": [
+          -779.8370526914025,
+          525.5197841210004,
+          651.9493746619089,
+          -767.1370526913942,
+          1282.4946835372261,
+          956.7552128620931
+        ]
+      },
+      {
+        "name": "Part__Feature012",
+        "label": "01-123-00-0 L-F10",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 698306.5690240472,
+        "bbox_mm": [
+          -767.1370526915006,
+          523.0072338290134,
+          944.0522937619963,
+          -690.9370526914945,
+          1285.0072338290145,
+          956.7522937620051
+        ]
+      },
+      {
+        "name": "Part__Feature013",
+        "label": "01-124-00-0 L-F008",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.3028924038,
+        "bbox_mm": [
+          -767.1370526914008,
+          633.8147338290796,
+          855.1522937619975,
+          -690.9370526913953,
+          1174.1997338290587,
+          867.8522937620043
+        ]
+      },
+      {
+        "name": "Part__Feature014",
+        "label": "01-035-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 802360.2896502042,
+        "bbox_mm": [
+          -920.010349222001,
+          776.55746894867,
+          905.9522937619989,
+          -793.0103492219993,
+          1030.5574689486712,
+          931.3522937620018
+        ]
+      },
+      {
+        "name": "Part__Feature015",
+        "label": "01-161-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 259352.26319380692,
+        "bbox_mm": [
+          -910.485349222,
+          849.5824689484433,
+          855.1522937619994,
+          -802.5353492219999,
+          957.5324689489406,
+          905.9522937620005
+        ]
+      },
+      {
+        "name": "Part__Feature016",
+        "label": "01-158-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 36047.61186757102,
+        "bbox_mm": [
+          -866.0401111047851,
+          841.0959310050658,
+          871.027293761999,
+          -846.9805873392131,
+          968.0959310050661,
+          890.0772937620003
+        ]
+      },
+      {
+        "name": "Part__Feature017",
+        "label": "200 - WASHER 0.7500-WIDE",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 6363.330841593417,
+        "bbox_mm": [
+          -881.9103492219999,
+          964.3367310050656,
+          855.152293761999,
+          -831.110349222,
+          968.0959310050663,
+          905.9522937619989
+        ]
+      },
+      {
+        "name": "Part__Feature018",
+        "label": "01-187-00-0 PMC-21012",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 6867321.343428648,
+        "bbox_mm": [
+          -926.360349222,
+          821.0074689486592,
+          264.6022937619992,
+          -786.6603492219998,
+          973.4074689486631,
+          905.9522937620003
+        ]
+      },
+      {
+        "name": "Part__Feature019",
+        "label": "01-189-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 301908.23630330525,
+        "bbox_mm": [
+          -932.2370526916003,
+          872.193503986896,
+          201.1422136279,
+          -783.0120526915998,
+          935.6136642550971,
+          264.56237389610004
+        ]
+      },
+      {
+        "name": "Part__Feature020",
+        "label": "01-122-00-0 L-F010",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2322293.153344052,
+        "bbox_mm": [
+          -944.9370526915033,
+          525.4648847047769,
+          651.9493746619071,
+          -932.2370526914947,
+          1282.4397841210027,
+          956.7552128620993
+        ]
+      },
+      {
+        "name": "Part__Feature021",
+        "label": "01-123-00-0 L-F011",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 698306.5690240475,
+        "bbox_mm": [
+          -1021.1370526914004,
+          522.9523344129898,
+          944.0522937619947,
+          -944.9370526913941,
+          1284.9523344129907,
+          956.7522937620035
+        ]
+      },
+      {
+        "name": "Part__Feature022",
+        "label": "01-124-00-0 L-F009",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.30289240344,
+        "bbox_mm": [
+          -1021.1370526915017,
+          633.7598344129352,
+          855.1522937619968,
+          -944.9370526914961,
+          1174.1448344129144,
+          867.8522937620031
+        ]
+      },
+      {
+        "name": "Part__Feature023",
+        "label": "01-171-00-0 L-Q2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 42940.312206275485,
+        "bbox_mm": [
+          -925.887052691387,
+          698.2397841209962,
+          905.9522937619971,
+          -786.1870526913864,
+          704.589784121,
+          956.752293761999
+        ]
+      },
+      {
+        "name": "Part__Feature024",
+        "label": "01-034-00-0 L-F12",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 442450.7279999958,
+        "bbox_mm": [
+          -932.2624526914005,
+          738.8830096034775,
+          728.1522937619936,
+          -779.8624526913986,
+          751.5830096034914,
+          956.7522937619962
+        ]
+      },
+      {
+        "name": "Part__Feature025",
+        "label": "01-171-00-0 L-Q003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 42940.31220627549,
+        "bbox_mm": [
+          -925.887052691386,
+          698.2397841209861,
+          728.1522937619969,
+          -786.1870526913854,
+          704.5897841209899,
+          778.952293761999
+        ]
+      },
+      {
+        "name": "Part__Feature026",
+        "label": "01-172-00-0 L-Q1",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 58993.43039999996,
+        "bbox_mm": [
+          -786.1870526913972,
+          698.2412465177522,
+          728.1507067896946,
+          -779.8370526913852,
+          738.883009603478,
+          956.7510202205733
+        ]
+      },
+      {
+        "name": "Part__Feature027",
+        "label": "01-172-00-0 L-Q002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 58993.43039999998,
+        "bbox_mm": [
+          -932.2370526913978,
+          698.2397841209864,
+          728.1522937619942,
+          -925.8870526913937,
+          738.8797841209991,
+          956.7522937619971
+        ]
+      },
+      {
+        "name": "Part__Feature028",
+        "label": "01-171-00-0 L-Q004",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 42940.312206275456,
+        "bbox_mm": [
+          -925.912452690994,
+          1103.369784121,
+          905.9522937624259,
+          -786.2124526909926,
+          1109.7197841210009,
+          956.7522937624295
+        ]
+      },
+      {
+        "name": "Part__Feature029",
+        "label": "01-034-00-0 L-F013",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 442450.72799999634,
+        "bbox_mm": [
+          -932.2370526909787,
+          1056.3765586385077,
+          728.1522937624251,
+          -779.8370526909739,
+          1069.0765586385091,
+          956.7522937624288
+        ]
+      },
+      {
+        "name": "Part__Feature030",
+        "label": "01-171-00-0 L-Q005",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 42940.312206275434,
+        "bbox_mm": [
+          -925.9124526909881,
+          1103.3697841209992,
+          728.1522937624256,
+          -786.2124526909868,
+          1109.719784121,
+          778.952293762429
+        ]
+      },
+      {
+        "name": "Part__Feature031",
+        "label": "01-172-00-0 L-Q003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 58993.43040000003,
+        "bbox_mm": [
+          -932.2624526909879,
+          1069.0765586385073,
+          728.1507067901211,
+          -925.9124526909841,
+          1109.7183217242457,
+          956.7510202210019
+        ]
+      },
+      {
+        "name": "Part__Feature032",
+        "label": "01-172-00-0 L-Q004",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 58993.43039999999,
+        "bbox_mm": [
+          -786.2124526909807,
+          1069.0797841209994,
+          728.1522937624288,
+          -779.8624526909753,
+          1109.7197841209997,
+          956.7522937624294
+        ]
+      },
+      {
+        "name": "Part__Feature033",
+        "label": "01-162-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1165000.756611723,
+        "bbox_mm": [
+          -932.710349221701,
+          751.1574689483999,
+          931.3522937619979,
+          -780.310349221699,
+          1055.9574689484014,
+          956.7522937620013
+        ]
+      },
+      {
+        "name": "Part__Feature034",
+        "label": "01-166-01-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 21718.749322816406,
+        "bbox_mm": [
+          -866.0353492217009,
+          995.6324689484001,
+          880.5522937619979,
+          -846.985349221701,
+          1014.6824689484008,
+          956.7522937619982
+        ]
+      },
+      {
+        "name": "Part__Feature035",
+        "label": "01-166-01-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 21718.749322816406,
+        "bbox_mm": [
+          -866.035349221699,
+          792.432468948599,
+          880.5522937619999,
+          -846.985349221699,
+          811.4824689485997,
+          956.7522937620001
+        ]
+      },
+      {
+        "name": "Part__Feature036",
+        "label": "01-115-00-0 L-F005",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1605352.200030921,
+        "bbox_mm": [
+          -932.2370526910058,
+          1109.7197841209982,
+          157.35103212046351,
+          -779.8370526909813,
+          1122.419784121003,
+          995.5510321204681
+        ]
+      },
+      {
+        "name": "Part__Feature037",
+        "label": "01-107-00-0 L-F008",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 96683.67760000007,
+        "bbox_mm": [
+          -930.9670526888881,
+          1058.9197841209993,
+          1133.663532120467,
+          -781.1070526888872,
+          1109.7197841210004,
+          1146.363532120473
+        ]
+      },
+      {
+        "name": "Part__Feature038",
+        "label": "01-120-00-0 L-F005",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 981322.1932027612,
+        "bbox_mm": [
+          -792.5370526910065,
+          1122.4197841209984,
+          157.35103212046477,
+          -779.8370526909738,
+          1198.6197841210032,
+          1262.2510321204652
+        ]
+      },
+      {
+        "name": "Part__Feature039",
+        "label": "01-120-00-0 L-F006",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 981322.1932027612,
+        "bbox_mm": [
+          -932.2370526910065,
+          1122.4197841209984,
+          157.35103212046886,
+          -919.5370526909738,
+          1198.6197841210032,
+          1262.2510321204693
+        ]
+      },
+      {
+        "name": "Part__Feature040",
+        "label": "01-229-00-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 356418.64200000063,
+        "bbox_mm": [
+          -932.2370526909791,
+          1109.719784120997,
+          1078.1010321204503,
+          -779.8370526909737,
+          1122.4197841209989,
+          1262.251032120455
+        ]
+      },
+      {
+        "name": "Part__Feature041",
+        "label": "01-228-00-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 236588.2364999773,
+        "bbox_mm": [
+          -919.5370526909824,
+          1122.419784120998,
+          970.1510321204574,
+          -779.8370526909785,
+          1135.1197841209994,
+          1103.5010321204486
+        ]
+      },
+      {
+        "name": "Part__Feature042",
+        "label": "01-125-00-0 L-F11",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 111869.86820419495,
+        "bbox_mm": [
+          -767.1370526913073,
+          849.2935841209996,
+          182.05229376199802,
+          -754.4370526912919,
+          958.5135841209999,
+          283.6522937620001
+        ]
+      },
+      {
+        "name": "Part__Feature043",
+        "label": "01-125-00-0 L-F012",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 111869.86820419492,
+        "bbox_mm": [
+          -957.6370526912007,
+          849.2935841209987,
+          182.05229376199975,
+          -944.9370526912,
+          958.5135841209991,
+          283.652293762
+        ]
+      },
+      {
+        "name": "Part__Feature044",
+        "label": "01-014-00-0 L-F1",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1105430.5015589234,
+        "bbox_mm": [
+          -779.8370526909731,
+          609.3397841210386,
+          1109.8510321204662,
+          -767.1370526909669,
+          1198.6197841210396,
+          1262.2510321204707
+        ]
+      },
+      {
+        "name": "Part__Feature045",
+        "label": "01-131-00-0 L-F5",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 557399.4572309274,
+        "bbox_mm": [
+          -767.137052690969,
+          609.3397841210387,
+          1249.5510321204624,
+          -690.937052690967,
+          1198.6197841210396,
+          1262.2510321204684
+        ]
+      },
+      {
+        "name": "Part__Feature046",
+        "label": "01-124-00-0 L-F010",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.3028924039,
+        "bbox_mm": [
+          -767.1370526909726,
+          633.7872841210606,
+          1109.8510321204662,
+          -690.9370526909721,
+          1174.172284121039,
+          1122.5510321204715
+        ]
+      },
+      {
+        "name": "Part__Feature047",
+        "label": "01-014-00-0 L-F002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1105430.5015589234,
+        "bbox_mm": [
+          -944.9370526909833,
+          609.3397841209974,
+          1109.8510321204703,
+          -932.2370526909727,
+          1198.6197841209978,
+          1262.2510321204716
+        ]
+      },
+      {
+        "name": "Part__Feature048",
+        "label": "01-131-00-0 L-F006",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 557399.4572309253,
+        "bbox_mm": [
+          -1021.1370526909792,
+          609.3397841209967,
+          1249.5510321204745,
+          -944.9370526909731,
+          1198.619784120998,
+          1262.251032120477
+        ]
+      },
+      {
+        "name": "Part__Feature049",
+        "label": "01-124-00-0 L-F011",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 513098.30289240385,
+        "bbox_mm": [
+          -1021.1370526909827,
+          633.7872841209996,
+          1109.851032120469,
+          -944.9370526909786,
+          1174.1722841209787,
+          1122.5510321204713
+        ]
+      },
+      {
+        "name": "Part__Feature050",
+        "label": "01-109-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 33784.72116882554,
+        "bbox_mm": [
+          -970.3370526911602,
+          878.503584120999,
+          207.45229376199998,
+          -932.2370526911598,
+          929.3035841209992,
+          258.252293762
+        ]
+      },
+      {
+        "name": "Part__Feature051",
+        "label": "01-109-00-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 33784.721168825505,
+        "bbox_mm": [
+          -779.8370526913393,
+          878.5035841209997,
+          207.452293762,
+          -741.7370526913388,
+          929.303584121,
+          258.252293762
+        ]
+      },
+      {
+        "name": "Part__Feature052",
+        "label": "01-025-00-0 L-D5",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 688256.6880000004,
+        "bbox_mm": [
+          -805.4053978949961,
+          751.2495841199999,
+          956.7522937622759,
+          -627.6053978949956,
+          1056.04958412,
+          969.4522937622806
+        ]
+      },
+      {
+        "name": "Part__Feature053",
+        "label": "01-028-00-0 L-D7",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 67306.60301546198,
+        "bbox_mm": [
+          -1046.7053978949982,
+          935.39958412,
+          969.4522937622679,
+          -970.5053978949961,
+          948.09958412,
+          1045.65229376227
+        ]
+      },
+      {
+        "name": "Part__Feature054",
+        "label": "01-029-00-0 L-D3",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 491611.9200000001,
+        "bbox_mm": [
+          -805.4053978949994,
+          751.24958412,
+          969.4522937622767,
+          -792.705397894996,
+          1056.04958412,
+          1096.4522937622771
+        ]
+      },
+      {
+        "name": "Part__Feature055",
+        "label": "01-030-00-0 L-D2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 874468.7809019204,
+        "bbox_mm": [
+          -1097.5053978949,
+          738.54958412,
+          956.7522937622725,
+          -627.605397894996,
+          751.2495841200002,
+          1109.1522937622813
+        ]
+      },
+      {
+        "name": "Part__Feature056",
+        "label": "01-032-00-0 L-D1",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1437964.8659999846,
+        "bbox_mm": [
+          -805.4053978950004,
+          738.54958412,
+          1096.4522937622803,
+          -424.405397895,
+          1068.74958412,
+          1109.1522937622901
+        ]
+      },
+      {
+        "name": "Part__Feature057",
+        "label": "01-134-00-0 L-D6",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 589934.3039990322,
+        "bbox_mm": [
+          -970.5053978950003,
+          751.2495841197,
+          956.752293762272,
+          -957.8053978949964,
+          1056.04958412,
+          1109.1522937618724
+        ]
+      },
+      {
+        "name": "Part__Feature058",
+        "label": "01-133-00-0 L-D8",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 532579.5800002252,
+        "bbox_mm": [
+          -1097.5053978949004,
+          738.5495841196,
+          956.7522937622684,
+          -970.505397895,
+          1068.74958412,
+          969.452293762272
+        ]
+      },
+      {
+        "name": "Part__Feature059",
+        "label": "01-028-00-0 L-D008",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 67306.60301546191,
+        "bbox_mm": [
+          -1046.705397895002,
+          859.1995841199999,
+          969.4522937622698,
+          -970.505397895,
+          871.8995841200001,
+          1045.652293762272
+        ]
+      },
+      {
+        "name": "Part__Feature060",
+        "label": "01-132-00-0 L-D4",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 245805.95999999996,
+        "bbox_mm": [
+          -792.705397895,
+          821.0995841199999,
+          969.4522937622801,
+          -640.3053978949968,
+          833.79958412,
+          1096.452293762284
+        ]
+      },
+      {
+        "name": "Part__Feature061",
+        "label": "01-132-00-0 L-D005",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 245805.9599999998,
+        "bbox_mm": [
+          -792.705397895,
+          897.29958412,
+          969.4522937622762,
+          -640.3053978949969,
+          909.99958412,
+          1096.45229376228
+        ]
+      },
+      {
+        "name": "Part__Feature062",
+        "label": "01-132-00-0 L-D006",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 245805.9599999998,
+        "bbox_mm": [
+          -792.705397895,
+          973.49958412,
+          969.4522937622762,
+          -640.3053978949969,
+          986.19958412,
+          1096.45229376228
+        ]
+      },
+      {
+        "name": "Part__Feature063",
+        "label": "01-029-00-0 L-D004",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 491611.91999999987,
+        "bbox_mm": [
+          -640.3053978949996,
+          751.24958412,
+          969.4522937622805,
+          -627.605397894996,
+          1056.04958412,
+          1096.452293762281
+        ]
+      },
+      {
+        "name": "Part__Feature064",
+        "label": "01-222-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 264939.32340854505,
+        "bbox_mm": [
+          -767.305397894999,
+          690.3022841210001,
+          985.3272937622636,
+          -640.3053978949987,
+          738.5495841195984,
+          1080.577293762264
+        ]
+      },
+      {
+        "name": "Part__Feature065",
+        "label": "01-222-00-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 264939.32340854453,
+        "bbox_mm": [
+          -1097.5053978949977,
+          690.302284121,
+          985.3272937622639,
+          -970.5053978949975,
+          738.5495841195981,
+          1080.5772937622642
+        ]
+      },
+      {
+        "name": "Part__Feature066",
+        "label": "01-030-00-0 L-D003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 874468.7809019191,
+        "bbox_mm": [
+          -1097.5053978949,
+          1056.04958412,
+          956.7522937622725,
+          -627.605397894996,
+          1068.7495841200002,
+          1109.1522937622813
+        ]
+      },
+      {
+        "name": "Part__Feature067",
+        "label": "01-221-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1389999.9566602546,
+        "bbox_mm": [
+          -1668.83705269139,
+          695.064784120999,
+          1013.90229376199,
+          -449.6370526913879,
+          733.1647841209989,
+          1052.00229376199
+        ]
+      },
+      {
+        "name": "Part__Feature068",
+        "label": "01-230-00-0",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2056577.4276121878,
+        "bbox_mm": [
+          -1668.83705269139,
+          619.498706667642,
+          969.4520929724008,
+          -1516.4370526913895,
+          740.1496861568064,
+          1096.4530234867389
+        ]
+      },
+      {
+        "name": "Part__Feature069",
+        "label": "01-230-00-001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2056577.4276121897,
+        "bbox_mm": [
+          -602.0370526913899,
+          619.4987066676499,
+          969.452092972401,
+          -449.6370526913895,
+          740.1496861568144,
+          1096.453023486739
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "power-cube-1708.FCStd",
+    "source_sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
+    "objects": [
+      {
+        "name": "Frame_Tank_side_01002",
+        "label": "Frame_Tank_side_01002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1557795.2714999996,
+        "bbox_mm": [
+          -82.55000000000003,
+          114.3,
+          -552.4499999999999,
+          -76.1999999999998,
+          609.6,
+          -57.1499999999999
+        ]
+      },
+      {
+        "name": "Frame_Rest_sides_01002",
+        "label": "Frame_common_sides_01002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 872611.1580000011,
+        "bbox_mm": [
+          -76.20000000000005,
+          609.5999999999999,
+          -552.45,
+          685.8,
+          615.9500000000002,
+          -57.150000000000006
+        ]
+      },
+      {
+        "name": "hex_nipple_0_5in_stp1_005",
+        "label": "hex_nipple_0_5in_stp1_005",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 11460.73462697814,
+        "bbox_mm": [
+          11.899899867278041,
+          196.71839023276124,
+          -489.0816097216481,
+          58.63590013272196,
+          222.38160972830374,
+          -463.4183901810046
+        ]
+      },
+      {
+        "name": "Barb_to_nptm_002",
+        "label": "Barb_to_nptm_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 13319.048700857027,
+        "bbox_mm": [
+          208.81875961024798,
+          291.903838281063,
+          -453.604455455566,
+          239.98124038975797,
+          344.227838281063,
+          -422.44197467605596
+        ]
+      },
+      {
+        "name": "PC_1708_oil_filter_002",
+        "label": "PC_1708_oil_filter_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 1190712.7899375758,
+        "bbox_mm": [
+          63.91910000000001,
+          486.58201995849595,
+          -313.0865119019,
+          158.073380395508,
+          580.562019958496,
+          -115.951
+        ]
+      },
+      {
+        "name": "barb_to_nptm_0_75in_stp1_005",
+        "label": "barb_to_nptm_0_75in_stp1_005",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 13319.048700857029,
+        "bbox_mm": [
+          11.595099999999995,
+          517.818759610245,
+          -148.931240389755,
+          63.91910000000001,
+          548.981240389755,
+          -117.768759610245
+        ]
+      },
+      {
+        "name": "PC_1708_coupler_002",
+        "label": "PC_1708_coupler_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 105436.96718006111,
+        "bbox_mm": [
+          310.40000000000305,
+          354.302838281063,
+          -447.598286712464,
+          412.00000000000307,
+          398.752838281063,
+          -403.14828671246397
+        ]
+      },
+      {
+        "name": "PC1708_log_splitter_hydraulic_pump_simple_002",
+        "label": "PC1708_Two Stage_Hydraulic_Pump001",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1193744.1727675002,
+        "bbox_mm": [
+          153.40000000000296,
+          296.527838281063,
+          -489.57328671246404,
+          342.100000000003,
+          441.277838281063,
+          -380.373286712464
+        ]
+      },
+      {
+        "name": "__2_to_3_4_NPT_HexNipple_01002",
+        "label": "__2_to_3_4_NPT_HexNipple_01002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4314.383003025063,
+        "bbox_mm": [
+          165.650000000003,
+          408.827838281062,
+          -445.5446516438134,
+          190.150000000003,
+          453.827838281062,
+          -424.3270292510946
+        ]
+      },
+      {
+        "name": "Frame_Rest_sides_01003",
+        "label": "Frame_common_sides_01003",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 872611.1579999998,
+        "bbox_mm": [
+          -76.20000000000005,
+          107.94999999999995,
+          -552.45,
+          685.8,
+          114.30000000000005,
+          -57.150000000000006
+        ]
+      },
+      {
+        "name": "Xp16hp_002",
+        "label": "Xp16hp_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24140258.70344143,
+        "bbox_mm": [
+          342.10000000000304,
+          156.38967853230443,
+          -552.4500000000019,
+          682.1000000000032,
+          574.2161952681415,
+          -132.42151659907447
+        ]
+      },
+      {
+        "name": "Frame_Tank_side_01003",
+        "label": "Frame_Tank_inner_side_01002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1551353.3295712278,
+        "bbox_mm": [
+          25.4,
+          114.2999999999999,
+          -552.45,
+          31.75,
+          609.6,
+          -57.14999999999998
+        ]
+      },
+      {
+        "name": "Frame_right_side_002",
+        "label": "Frame_right_side_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 573547.2400000008,
+        "bbox_mm": [
+          685.8,
+          114.30000000000001,
+          -552.4500000000002,
+          692.15,
+          609.6000000000001,
+          -57.150000000000034
+        ]
+      },
+      {
+        "name": "PC_1240_cooler_003",
+        "label": "PC_1240_cooler_003",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1621709.9601492877,
+        "bbox_mm": [
+          116.45000000000002,
+          121.89000000000001,
+          -85.800000000001,
+          281.55,
+          593.2099999999999,
+          -60.400000000001
+        ]
+      },
+      {
+        "name": "__4_quick_coupler_Male_002",
+        "label": "__4_quick_coupler_Male_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 46043.67875111789,
+        "bbox_mm": [
+          359.613745841834,
+          562.2651945496503,
+          -94.54941740567062,
+          423.08903353008645,
+          603.8344139313034,
+          -52.98019802401756
+        ]
+      },
+      {
+        "name": "__2_to_3_4_NPT_HexNipple_01003",
+        "label": "__2_to_3_4_NPT_HexNipple_01003",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4314.383003025053,
+        "bbox_mm": [
+          265.05,
+          572.4411888036406,
+          -85.350000000001,
+          310.05,
+          593.6588111963594,
+          -60.850000000001
+        ]
+      },
+      {
+        "name": "__4_quick_coupler_female_002",
+        "label": "__4_quick_coupler_female_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 76819.45611785846,
+        "bbox_mm": [
+          310.04999999524824,
+          559.050602289918,
+          -97.276503971176,
+          390.6201028418341,
+          607.050602289918,
+          -49.276503971176
+        ]
+      },
+      {
+        "name": "PC_fan_12inch_002",
+        "label": "PC_fan_12inch_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 769641.1628216829,
+        "bbox_mm": [
+          48.97570008286604,
+          204.02495545396005,
+          -150.874555419922,
+          348.619636831196,
+          503.66889220228995,
+          -85.85055541992183
+        ]
+      },
+      {
+        "name": "__2_to_3_4_swivel_002",
+        "label": "__2_to_3_4_swivel_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 7069.524042434548,
+        "bbox_mm": [
+          263.05,
+          118.08410329636247,
+          -85.68311664818934,
+          304.55,
+          146.01589670363757,
+          -60.516883351812666
+        ]
+      },
+      {
+        "name": "MultiTransform_solid001",
+        "label": "Grate001",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38558.400000000256,
+        "bbox_mm": [
+          31.75,
+          114.3,
+          -57.14999999999993,
+          271.7500000000001,
+          609.6,
+          -54.149999999999885
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Frame_Tank_top_side_002",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 398087.56433974474,
+        "bbox_mm": [
+          -76.1999999999999,
+          114.30000000000001,
+          -57.1499999999999,
+          25.400000000000205,
+          609.6,
+          -10.79999999999988
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          355.59999999999997,
+          147.98148990167,
+          -552.45,
+          370.902189,
+          575.28565590167,
+          -552.45
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Compound017"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1446001.2117538669,
+        "bbox_mm": [
+          -76.20000000000005,
+          114.27565590166995,
+          -558.8,
+          685.8,
+          609.57565590167,
+          -552.4499999999999
+        ]
+      },
+      {
+        "name": "Compound017",
+        "label": "PC1708",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Pocket001",
+          "Frame_Rest_sides_01002",
+          "__2_to_3_4_NPT_HexNipple_01002",
+          "PC_1708_coupler_002",
+          "MultiTransform_solid001",
+          "PC1708_log_splitter_hydraulic_pump_simple_002",
+          "Frame_Rest_sides_01003",
+          "hex_nipple_0_5in_stp1_005",
+          "__2_to_3_4_NPT_HexNipple_01003",
+          "PC_1240_cooler_003",
+          "Barb_to_nptm_002",
+          "barb_to_nptm_0_75in_stp1_005",
+          "Xp16hp_002",
+          "PC_1708_oil_filter_002",
+          "__4_quick_coupler_female_002",
+          "PC_fan_12inch_002",
+          "__4_quick_coupler_Male_002",
+          "Pad001",
+          "Frame_Tank_side_01003",
+          "__2_to_3_4_swivel_002",
+          "Frame_Tank_side_01002",
+          "Frame_right_side_002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 23,
+        "volume_mm3": 36508864.081834726,
+        "bbox_mm": [
+          -704.85,
+          1416.05,
+          -558.8,
+          69.85000000000002,
+          1924.05,
+          -10.79999999999988
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "power-cube-library.FCStd",
+    "source_sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
+    "objects": [
+      {
+        "name": "Clone",
+        "label": "9 hole tubing",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [
+          "Clone001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.762307676,
+        "bbox_mm": [
+          863.5999999999999,
+          50.80000605583258,
+          101.60000605599998,
+          965.2,
+          965.2000060558325,
+          203.2000060560002
+        ]
+      },
+      {
+        "name": "Clone001",
+        "label": "Clone of 9 hole tubing",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Clone"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.76230768,
+        "bbox_mm": [
+          50.799999999999976,
+          50.79999999999979,
+          -3.9823670647819724e-30,
+          965.2,
+          152.39999999999998,
+          101.6000000000002
+        ]
+      },
+      {
+        "name": "Clone002",
+        "label": "Clone of 9 hole tubing001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.76230768,
+        "bbox_mm": [
+          50.799999999999976,
+          761.9999999999997,
+          -3.9823670647819724e-30,
+          965.2,
+          863.6,
+          101.6000000000002
+        ]
+      },
+      {
+        "name": "Clone003",
+        "label": "9 hole tubing001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.76230768,
+        "bbox_mm": [
+          50.79999999999998,
+          50.80000000000008,
+          101.60000605599998,
+          152.39999999999998,
+          965.2,
+          203.2000060560002
+        ]
+      },
+      {
+        "name": "Clone005",
+        "label": "8 hole tubing001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 7568755.344263091,
+        "bbox_mm": [
+          152.39999999999998,
+          152.39999999999998,
+          0.0,
+          254.0,
+          254.0,
+          812.8
+        ]
+      },
+      {
+        "name": "Clone006",
+        "label": "8 hole tubing002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 7568755.344263086,
+        "bbox_mm": [
+          761.9999999999999,
+          152.39999999999998,
+          0.0,
+          863.6,
+          254.0,
+          812.8
+        ]
+      },
+      {
+        "name": "Clone007",
+        "label": "8 hole tubing003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 7568755.344263084,
+        "bbox_mm": [
+          761.9999999999999,
+          863.600006056,
+          0.0,
+          863.6,
+          965.2000060560001,
+          812.8
+        ]
+      },
+      {
+        "name": "Clone008",
+        "label": "8 hole tubing004",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 7568755.344263088,
+        "bbox_mm": [
+          152.39999999999998,
+          863.5999999999999,
+          0.0,
+          254.0,
+          965.2,
+          812.8
+        ]
+      },
+      {
+        "name": "Clone009",
+        "label": "Clone of 9 hole tubing002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.762307674,
+        "bbox_mm": [
+          50.7999999999987,
+          762.0000363349859,
+          609.5998788825918,
+          965.1999999999987,
+          863.600036334986,
+          711.1998788825921
+        ]
+      },
+      {
+        "name": "Clone010",
+        "label": "Clone of 9 hole tubing003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.762307676,
+        "bbox_mm": [
+          50.7999999999987,
+          50.800030278985986,
+          609.5998788825907,
+          965.1999999999987,
+          152.40003027898598,
+          711.1998788825911
+        ]
+      },
+      {
+        "name": "Clone011",
+        "label": "9 hole tubing002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.762307677,
+        "bbox_mm": [
+          863.5999999999999,
+          50.80000605583299,
+          711.1999999999999,
+          965.2,
+          965.200006055833,
+          812.8000000000003
+        ]
+      },
+      {
+        "name": "Clone012",
+        "label": "9 hole tubing003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8514849.76230768,
+        "bbox_mm": [
+          50.79999999999998,
+          50.80000605582578,
+          711.1998788825929,
+          152.39999999999998,
+          965.2000060558258,
+          812.7998788825932
+        ]
+      },
+      {
+        "name": "Cylinder",
+        "label": "Cylinder",
+        "type": "Part::Cylinder",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 205925.91950522302,
+        "bbox_mm": [
+          230.86699848604334,
+          76.2069939441727,
+          427.596,
+          332.4670015139568,
+          127.00699999999995,
+          478.39600000000036
+        ]
+      }
+    ]
+  }
+]
