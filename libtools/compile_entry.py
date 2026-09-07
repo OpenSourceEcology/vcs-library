@@ -78,7 +78,7 @@ def run(root: str, entry_id: str, out_dir: str, reports_dir: str) -> int:
         import FreeCAD as App
 
         doc = App.newDocument(schema["document_name"])
-        compiler.compile(schema, doc)
+        compile_result = compiler.compile(schema, doc)
         doc.recompute()
 
         out_path.mkdir(parents=True, exist_ok=True)
@@ -87,6 +87,28 @@ def run(root: str, entry_id: str, out_dir: str, reports_dir: str) -> int:
         shapes, common_volume_fn = extract_shapes(doc)
         report = validate_output(entry, shapes, common_volume_fn)
         write_report(report, reports_path)
+
+        baked = False
+        if os.environ.get("LIBTOOLS_BAKE_WEB") == "1":
+            import json
+
+            from libtools.bake_web import bake_entry, select_compiled_objects
+
+            bake_out = Path(os.environ["LIBTOOLS_BAKE_OUT"])
+            catalog_entry = bake_entry(
+                entry,
+                select_compiled_objects(doc, compile_result),
+                bake_out,
+                os.environ["LIBTOOLS_ASSET_PREFIX"],
+                report=report,
+            )
+            fragment = Path(os.environ["LIBTOOLS_BAKE_FRAGMENT"])
+            fragment.parent.mkdir(parents=True, exist_ok=True)
+            fragment.write_text(
+                json.dumps(catalog_entry, separators=(",", ":"), ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+            baked = True
 
         if report.passed:
             print(f"PASS {entry.id}")
@@ -110,6 +132,8 @@ def run(root: str, entry_id: str, out_dir: str, reports_dir: str) -> int:
             drawing_path = write_fab_drawing(entry, shapes, doc, fab_path)
             print(f"SLOTS {entry.id} bom={bom_path} fab={fab_path} drawing={drawing_path}")
 
+        if os.environ.get("LIBTOOLS_BAKE_WEB") == "1":
+            return 0 if baked else 1
         return 0 if report.passed or entry.status == "wip" else 1
     except Exception:
         detail = traceback.format_exc()

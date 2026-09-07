@@ -3,13 +3,16 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from typing import Sequence
 
 from libtools.code_validator import validate_code
 from libtools import compile_entry
+from libtools.bake_web import BakeError, validate_asset_prefix
 from libtools.export_json import export_entry
 from libtools.registry import RegistryError, discover
 from libtools.report import write_report
@@ -25,6 +28,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         return args.func(args)
     except RegistryError as exc:
+        print(str(exc), file=sys.stderr)
+        return 2
+    except BakeError as exc:
         print(str(exc), file=sys.stderr)
         return 2
     except OSError as exc:
@@ -83,6 +89,16 @@ def _build_parser() -> argparse.ArgumentParser:
     export_json_parser.add_argument("--all", action="store_true")
     export_json_parser.add_argument("ids", nargs="*")
     export_json_parser.set_defaults(func=_export_json_command)
+
+    bake_web_parser = subparsers.add_parser(
+        "bake-web", help="compile deterministic browser mesh/BREP assets and catalog.json"
+    )
+    bake_web_parser.add_argument("--root", type=Path, default=Path("."))
+    bake_web_parser.add_argument("--output", type=Path, required=True)
+    bake_web_parser.add_argument("--asset-prefix", default="assets/gvcs")
+    bake_web_parser.add_argument("--all", action="store_true")
+    bake_web_parser.add_argument("ids", nargs="*")
+    bake_web_parser.set_defaults(func=_bake_web_command)
 
     return parser
 
@@ -231,6 +247,137 @@ def _export_json_command(args: argparse.Namespace) -> int:
     return 0
 
 
+def _bake_web_command(args: argparse.Namespace) -> int:
+    selected = _select_entries(args.root, args.all, args.ids)
+    if isinstance(selected, int):
+        return selected
+    prefix = validate_asset_prefix(args.asset_prefix)
+    output = args.output if args.output.is_absolute() else args.root / args.output
+    output.mkdir(parents=True, exist_ok=True)
+    catalog_path = output / "catalog.json"
+    # catalog.json is the publication marker. Remove it before doing work so a
+    # failed rebake can never serve an older catalog as if it were current.
+    catalog_path.unlink(missing_ok=True)
+
+    staging = Path(tempfile.mkdtemp(prefix=".libtools-bake-", dir=output))
+    results: list[dict] = []
+    catalog_entries: list[dict] = []
+    failed = False
+    try:
+        reports_dir = staging / "reports"
+        cad_dir = staging / "cad"
+        for entry in selected:
+            fragment = staging / "fragments" / f"{entry.id}.json"
+            try:
+                returncode = _run_driver(
+                    entry,
+                    args.root,
+                    cad_dir,
+                    reports_dir,
+                    bake=True,
+                    bake_out_dir=staging,
+                    asset_prefix=prefix.as_posix(),
+                    bake_fragment=fragment,
+                )
+            except FileNotFoundError:
+                print(
+                    f"freecadcmd not found: {os.environ.get('FREECADCMD', 'freecadcmd')}",
+                    file=sys.stderr,
+                )
+                _write_bake_report(
+                    output,
+                    results
+                    + [{
+                        "id": entry.id,
+                        "geometry": "failed",
+                        "detail": "freecadcmd not found",
+                    }],
+                )
+                return 2
+
+            output_report = _read_json_if_present(reports_dir / f"{entry.id}.json")
+            if returncode != 0 or not fragment.is_file():
+                failed = True
+                detail = _failure_detail(output_report) or (
+                    f"freecadcmd exited {returncode} without a catalog fragment"
+                )
+                results.append({
+                    "id": entry.id,
+                    "geometry": "failed",
+                    "detail": detail,
+                    "output_validation": output_report,
+                })
+                print(f"FAIL {entry.id}: {detail}", file=sys.stderr)
+                continue
+
+            catalog_entry = json.loads(fragment.read_text(encoding="utf-8"))
+            catalog_entries.append(catalog_entry)
+            results.append({
+                "id": entry.id,
+                "geometry": "passed",
+                "detail": "",
+                "output_validation": output_report,
+            })
+            print(f"BAKE {entry.id}")
+
+        _write_bake_report(output, results)
+        if failed:
+            return 1
+
+        for entry in selected:
+            staged_assets = staging.joinpath(*prefix.parts, entry.id)
+            target_assets = output.joinpath(*prefix.parts, entry.id)
+            target_assets.parent.mkdir(parents=True, exist_ok=True)
+            if target_assets.exists():
+                shutil.rmtree(target_assets)
+            shutil.copytree(staged_assets, target_assets)
+
+        catalog = {
+            "version": 1,
+            "units": "mm",
+            "entries": sorted(catalog_entries, key=lambda item: item["id"]),
+        }
+        temporary_catalog = output / ".catalog.json.tmp"
+        temporary_catalog.write_text(
+            json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+        os.replace(temporary_catalog, catalog_path)
+        print(f"CATALOG {catalog_path}")
+        return 0
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+
+
+def _read_json_if_present(path: Path):
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
+def _failure_detail(report) -> str:
+    if not isinstance(report, dict):
+        return ""
+    failed_checks = [
+        check for check in report.get("checks", ())
+        if isinstance(check, dict) and not check.get("passed")
+    ]
+    return "; ".join(
+        str(check.get("detail") or check.get("name") or "failed")
+        for check in failed_checks
+    )
+
+
+def _write_bake_report(output: Path, entries: list[dict]) -> None:
+    path = output / "bake-report.json"
+    path.write_text(
+        json.dumps({"version": 1, "entries": entries}, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
 def _select_entries(root: Path, all_entries: bool, ids: Sequence[str]):
     if all_entries and ids:
         print("cannot combine --all with explicit IDs", file=sys.stderr)
@@ -283,6 +430,10 @@ def _driver_env(
     *,
     slots: bool = False,
     slots_out_dir: Path | None = None,
+    bake: bool = False,
+    bake_out_dir: Path | None = None,
+    asset_prefix: str | None = None,
+    bake_fragment: Path | None = None,
 ) -> dict:
     env = os.environ.copy()
     for name in _HOSTILE_ENV_VARS:
@@ -304,6 +455,13 @@ def _driver_env(
     if slots:
         env["LIBTOOLS_SLOTS"] = "1"
         env["LIBTOOLS_SLOTS_OUT"] = str(slots_out_dir if slots_out_dir is not None else out_dir)
+    if bake:
+        env["LIBTOOLS_BAKE_WEB"] = "1"
+        env["LIBTOOLS_BAKE_OUT"] = str(bake_out_dir if bake_out_dir is not None else out_dir)
+        env["LIBTOOLS_ASSET_PREFIX"] = asset_prefix or "assets/gvcs"
+        env["LIBTOOLS_BAKE_FRAGMENT"] = str(
+            bake_fragment if bake_fragment is not None else Path(out_dir) / f"{entry.id}.bake.json"
+        )
     return env
 
 
@@ -315,10 +473,25 @@ def _run_driver(
     *,
     slots: bool = False,
     slots_out_dir: Path | None = None,
+    bake: bool = False,
+    bake_out_dir: Path | None = None,
+    asset_prefix: str | None = None,
+    bake_fragment: Path | None = None,
 ) -> int:
     freecadcmd = os.environ.get("FREECADCMD", "freecadcmd")
     driver_path = Path(compile_entry.__file__)
-    env = _driver_env(entry, root, out_dir, reports_dir, slots=slots, slots_out_dir=slots_out_dir)
+    env = _driver_env(
+        entry,
+        root,
+        out_dir,
+        reports_dir,
+        slots=slots,
+        slots_out_dir=slots_out_dir,
+        bake=bake,
+        bake_out_dir=bake_out_dir,
+        asset_prefix=asset_prefix,
+        bake_fragment=bake_fragment,
+    )
     result = subprocess.run([freecadcmd, str(driver_path)], env=env)
     return result.returncode
 
