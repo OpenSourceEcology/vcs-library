@@ -26,8 +26,11 @@ _DEFAULT_COLORS = (
 
 def select_compiled_objects(doc: Any, compile_result: Any) -> list[Any]:
     """Prefer explicitly returned compiler objects, falling back to the document."""
-    returned = _as_object_list(compile_result)
-    candidates = returned if returned else list(getattr(doc, "Objects", ()))
+    candidates = (
+        list(getattr(doc, "Objects", ()))
+        if compile_result is None
+        else _as_object_list(compile_result)
+    )
     visible: list[Any] = []
     seen: set[int] = set()
     for obj in candidates:
@@ -130,6 +133,12 @@ def bake_entry(
             or provenance.get("revision")
             or ""
         ),
+        "provenance": dict(provenance),
+        "license": str(entry.meta.get("license") or ""),
+        "license_review": str(
+            entry.meta.get("license_review") or provenance.get("license_review") or ""
+        ),
+        "geometry_mode": str(entry.meta.get("geometry_mode") or "unspecified"),
         "validation": validation,
         "bounds_mm": bounds,
         "parts": parts,
@@ -219,6 +228,8 @@ def _write_normalized_brep(shape, path, minimum, vector_factory) -> None:
 
 def _unique_part_id(label: str, counts: dict[str, int]) -> str:
     base = _PART_ID_RE.sub("-", label.lower()).strip("-") or "part"
+    if not base[0].isalpha() or not base[0].isascii():
+        base = f"part_{base}"
     counts[base] = counts.get(base, 0) + 1
     return base if counts[base] == 1 else f"{base}-{counts[base]}"
 

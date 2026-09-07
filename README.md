@@ -76,6 +76,9 @@ geometry. The catalog reports this check as `validation.geometry`; it reports
 the normal output validator and overlap check separately. Engineering review
 is always `unreviewed`, and overlap/completeness results do not block a web
 bake because authored assemblies can contain intentional overlaps.
+Catalog entries retain the source `provenance` mapping, license and license
+review, and `geometry_mode`; missing review or source fields remain empty or
+`unspecified` rather than being inferred from the local library version.
 
 ## Current Contents
 

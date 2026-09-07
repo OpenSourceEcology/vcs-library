@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -84,6 +85,68 @@ def test_select_compiled_objects_prefers_returned_and_excludes_hidden():
 
     assert select_compiled_objects(doc, [hidden, shown]) == [shown]
     assert select_compiled_objects(doc, None) == [fallback]
+    explicitly_empty = select_compiled_objects(doc, [])
+    assert explicitly_empty == []
+    with pytest.raises(BakeError, match="no visible shape objects"):
+        bake_entry(fixture_entry(), explicitly_empty, Path("unused"), "assets/gvcs")
+
+
+def test_bake_entry_part_ids_match_catalog_schema_and_resolve_slug_collisions(tmp_path):
+    labels = ["01 bracket", "__2 hose", "机", "A+B", "A B"]
+    objects = [
+        Obj(label, Shape((index * 2, 0, 0), (index * 2 + 1, 1, 1)))
+        for index, label in enumerate(labels)
+    ]
+
+    result = bake_entry(
+        fixture_entry(),
+        objects,
+        tmp_path,
+        "assets/gvcs",
+        vector_factory=lambda x, y, z: (x, y, z),
+    )
+
+    assert [part["id"] for part in result["parts"]] == [
+        "part_01-bracket",
+        "part_2-hose",
+        "part",
+        "a-b",
+        "a-b-2",
+    ]
+    assert all(
+        part["id"][0].isascii() and part["id"][0].isalpha()
+        for part in result["parts"]
+    )
+
+
+def test_bake_entry_preserves_provenance_and_review_metadata(tmp_path):
+    entry = fixture_entry()
+    entry = replace(entry, meta={
+        **entry.meta,
+        "license": "CC-BY-SA-4.0",
+        "geometry_mode": "source-derived",
+        "provenance": {
+            "source": "https://example.test/model",
+            "source_revision": "sha256:abc123",
+            "artifact_hash": "sha256:def456",
+            "license_review": "pending",
+        },
+    })
+
+    result = bake_entry(
+        entry,
+        [Obj("part", Shape((0, 0, 0), (1, 1, 1)))],
+        tmp_path,
+        "assets/gvcs",
+        vector_factory=lambda x, y, z: (x, y, z),
+    )
+
+    assert result["source_url"] == "https://example.test/model"
+    assert result["source_revision"] == "sha256:abc123"
+    assert result["provenance"]["artifact_hash"] == "sha256:def456"
+    assert result["license"] == "CC-BY-SA-4.0"
+    assert result["license_review"] == "pending"
+    assert result["geometry_mode"] == "source-derived"
 
 
 def test_bake_entry_normalizes_common_origin_and_writes_deterministic_assets(tmp_path):
