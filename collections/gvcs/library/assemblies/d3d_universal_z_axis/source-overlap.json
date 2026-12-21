@@ -1,0 +1,35 @@
+{
+  "source_sha256": "1b7ba178607970beefb5483081d0be555a46ff3661c2877e06dff7f45cb9868a",
+  "objects": [
+    {
+      "source_object": "Pad",
+      "solid_count": 2,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad046",
+      "solid_count": 2,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket083",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket082",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket081",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

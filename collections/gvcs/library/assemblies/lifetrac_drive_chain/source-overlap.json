@@ -1,0 +1,11 @@
+{
+  "source_sha256": "91de43aa90a4a3f413a5329352290e6020427395d5298dd795240c665e5aba7d",
+  "objects": [
+    {
+      "source_object": "PathArray",
+      "solid_count": 34,
+      "intersecting_pairs": 16,
+      "max_common_volume_mm3": 7563.221187372178
+    }
+  ]
+}

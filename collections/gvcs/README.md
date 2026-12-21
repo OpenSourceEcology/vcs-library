@@ -1,7 +1,7 @@
 # GVCS machine library
 
-The import batches define 44 sourced entries across six GVCS machine families.
-All 44 entries have checked-in geometry. The [import runbook](import/RUNBOOK.md)
+The import batches define 114 sourced entries across nine GVCS machine families.
+All 114 entries have checked-in geometry. The [import runbook](import/RUNBOOK.md)
 regenerates their geometry and library contracts. The GVCS collection uses
 the OSE `libtools` entry contract and lives outside the housing library's
 default discovery root.
@@ -57,6 +57,76 @@ engineering review demos, not approved fabrication packages.
 | `soil_mixer_hammer_mill_rotor` | Fixed source assembly | Soil Mixer hammer mill rotor |
 | `soil_mixer_hopper` | Fixed source assembly | Soil Mixer hopper assembly |
 | `soil_mixer_hopper_stand` | Fixed source assembly | Soil Mixer 2019 A2+ hopper stand |
+| `lifetrac_drive_chain` | Fixed source assembly | LifeTrac drive chain loop |
+| `lifetrac_through_keyway_hub` | Fixed source assembly | LifeTrac through-keyway hub with track drive sprocket |
+| `lifetrac_track_loop` | Fixed source assembly | LifeTrac modular track |
+| `lifetrac_track_wheel` | Fixed source assembly | LifeTrac modular track wheel |
+| `lifetrac_track_drive_shaft` | Fixed source part | LifeTrac track drive shaft |
+| `lifetrac_track_idler_shaft` | Fixed source part | LifeTrac track idler shaft |
+| `lifetrac_frame_cover` | Fixed source part | LifeTrac frame cover |
+| `lifetrac_shaft_sprocket_coupler` | Fixed source part | LifeTrac shaft sprocket coupler |
+| `lifetrac_track_sprocket_coupler` | Fixed source part | LifeTrac track sprocket coupler |
+| `power_cube_auxiliary` | Fixed source assembly | Power Cube auxiliary assembly |
+| `axis_short_idler_side` | Fixed source part | Universal Axis short idler side |
+| `axis_long_motor_side` | Fixed source part | Universal Axis long motor side for 8 mm rods |
+| `d3d_universal_lcd_mount` | Fixed source assembly | D3D Universal LCD mount |
+| `d3d_universal_v2_bed_mount_carriage` | Fixed source assembly | D3D Universal v2 bed mount carriage |
+| `d3d_universal_x_axis` | Fixed source assembly | D3D Universal X axis |
+| `d3d_universal_y_axis` | Fixed source assembly | D3D Universal Y axis |
+| `d3d_universal_z_axis` | Fixed source assembly | D3D Universal Z-axis layout with overlapping rod sets |
+| `d3d_universal_base_motor_section` | Fixed source assembly | D3D Universal base with motor side |
+| `d3d_universal_main_base` | Fixed source assembly | D3D Universal main base assembly |
+| `d3d_universal_extruder_cooling_sensor_mount` | Fixed source part | D3D Universal extruder cooling and sensor mount |
+| `d3d_universal_bed_clamp` | Fixed source part | D3D Universal bed clamp |
+| `d3d_universal_bed_spacer` | Fixed source part | D3D Universal bed spacer |
+| `d3d_universal_z_to_x_carriage` | Fixed source part | D3D Universal Z-to-X carriage halves |
+| `d3d_universal_one_piece_base` | Fixed source part | D3D Universal one-piece base |
+| `d3d_universal_spool_holder` | Fixed source part | D3D Universal spool holder |
+| `d3d_universal_bed_wire_clamp` | Fixed source part | D3D Universal power cord wire clamp |
+| `d3d_universal_pen_holder_clamp` | Fixed source part | D3D Universal pen holder clamp |
+| `d3d_universal_plotter_pen` | Fixed source part | D3D Universal plotter pen attachment |
+| `d3d_universal_rework_spool_holder_rod` | Fixed source part | D3D Universal spool holder rod (116 mm) |
+| `d3d_universal_wire_box_cover` | Fixed source part | D3D Universal wire box cover |
+| `d3d_universal_bed_rod` | Fixed source part | D3D Universal bed holding rod |
+| `d3d_universal_bed_carbon_fiber_blanket` | Fixed source part | D3D Universal heated-bed carbon fiber blanket |
+| `d3d_universal_bed_carbon_fiber_strip` | Fixed source part | D3D Universal heated-bed carbon fiber strip |
+| `d3d_universal_wooden_base` | Fixed source part | D3D Universal wooden base |
+| `d3d_universal_base_end_closure` | Fixed source part | D3D Universal base end closure |
+| `d3d_universal_lower_bed_plate` | Fixed source part | D3D Universal lower bed plate |
+| `d3d_universal_lower_base` | Fixed source part | D3D Universal lower base |
+| `d3d_universal_main_base_body` | Fixed source part | D3D Universal main base body |
+| `d3d_universal_v2106_spool_rod` | Fixed source part | D3D Universal spool rod (175 mm) |
+| `d3d_universal_upper_bed_plate` | Fixed source part | D3D Universal upper bed plate |
+| `d3d_universal_controller_base` | Fixed source part | D3D Universal controller base |
+| `d3d_universal_xz_rod` | Fixed source part | D3D Universal X and Z axis rod |
+| `d3d_universal_y_rod` | Fixed source part | D3D Universal Y-axis rod |
+| `soil_mixer_cement_doser` | Fixed source assembly | Soil Mixer cement doser |
+| `soil_mixer_hammer` | Fixed source assembly | Soil Mixer hammer assembly |
+| `soil_mixer_leg` | Fixed source assembly | Soil Mixer leg |
+| `soil_mixer_loading_drawer` | Fixed source part | Soil Mixer soil loading drawer |
+| `soil_mixer_hammer_mill_disk` | Fixed source part | Soil Mixer hammer mill disk |
+| `d3d_pro_universal_frame` | Fixed source assembly | D3D Pro universal frame |
+| `d3d_pro_gearless_extruder` | Fixed source assembly | D3D Pro gearless extruder assembly |
+| `d3d_pro_frame_rebar` | Fixed source part | D3D Pro frame rebar |
+| `d3d_pro_frame_rebar_connector` | Fixed source part | D3D Pro frame rebar connector |
+| `d3d_pro_frame_rebar_connector_left` | Fixed source part | D3D Pro left frame rebar connector |
+| `d3d_pro_frame_rebar_connector_right` | Fixed source part | D3D Pro right frame rebar connector |
+| `d3d_pro_frame_rebar_mount` | Fixed source part | D3D Pro frame rebar mount |
+| `d3d_mega_frame` | Fixed source assembly | D3D Mega universal frame |
+| `d3d_mega_frame_corner` | Fixed source assembly | D3D Mega frame corner assembly |
+| `d3d_mega_frame_corner_left` | Fixed source assembly | D3D Mega left frame corner assembly |
+| `d3d_mega_frame_corner_right` | Fixed source assembly | D3D Mega right frame corner assembly |
+| `d3d_mega_y_idler_carriage` | Fixed source assembly | D3D Mega Y-axis idler carriage |
+| `d3d_mega_frame_angle_iron` | Fixed source part | D3D Mega frame angle iron |
+| `d3d_mega_axis_rod` | Fixed source part | D3D Mega axis rod |
+| `d3d_mega_belt_peg` | Fixed source part | D3D Mega belt peg |
+| `d3d_mega_frame_angle_connector` | Fixed source part | D3D Mega frame angle connector |
+| `d3d_mega_frame_angle_connector_left` | Fixed source part | D3D Mega left frame angle connector |
+| `d3d_mega_frame_angle_connector_right` | Fixed source part | D3D Mega right frame angle connector |
+| `d3d_mega_z_bottom_mount` | Fixed source part | D3D Mega Z-axis bottom mount |
+| `d3d_mega_z_top_mount` | Fixed source part | D3D Mega Z-axis top mount |
+| `universal_controller_plug_cover` | Fixed source part | Universal Controller plug outer cover |
+| `universal_controller_plug_inner` | Fixed source part | Universal Controller plug inner part |
 
 The Axis demo is a spaced parts layout. It does not invent rod lengths, mating
 transforms, load limits or a completed functional axis. Power Cube and CEB keep

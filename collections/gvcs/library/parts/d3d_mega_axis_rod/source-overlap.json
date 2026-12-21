@@ -1,0 +1,11 @@
+{
+  "source_sha256": "6b152d7d306c2dffc4078a3ed711640f57739f5698754b386d3591557efdbd37",
+  "objects": [
+    {
+      "source_object": "Cylinder",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

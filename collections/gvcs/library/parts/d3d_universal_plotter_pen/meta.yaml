@@ -1,0 +1,34 @@
+id: d3d_universal_plotter_pen
+layer: part
+title: D3D Universal plotter pen attachment
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: Rework
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 225157
+  source_timestamp: '2020-06-17T06:54:43Z'
+  original_filename: ose-wiki/d3d-universal-plotter-pen.FCStd
+  source_sha256: ebd46c858663f393accebb09f713a52aee79af518a16048502de287a43b01a3f
+  file_page: File:Plotterpen.fcstd
+  file_timestamp: '2019-12-20T12:46:21Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

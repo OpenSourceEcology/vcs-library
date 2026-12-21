@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 1.3141845868637339
+    y:
+    - 0
+    - 0.772070039370079
+    z:
+    - 0
+    - 0.7114142107321256
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Pad003
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

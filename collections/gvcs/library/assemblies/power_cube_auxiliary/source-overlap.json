@@ -1,0 +1,59 @@
+{
+  "source_sha256": "ca9f374d5e6f53e123bb07f1915f68fafba156258cd5a92e647fa62c6c671545",
+  "objects": [
+    {
+      "source_object": "powercubeframeside01_01",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone002",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone006",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Fusion001",
+      "solid_count": 3,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "MultiTransform_solid",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone007",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound001",
+      "solid_count": 4,
+      "intersecting_pairs": 2,
+      "max_common_volume_mm3": 1005.4976538346957
+    }
+  ]
+}

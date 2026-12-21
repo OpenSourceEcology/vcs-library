@@ -1,0 +1,46 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 13.01733085449944
+    y:
+    - 0
+    - 36.0012144488189
+    z:
+    - 0
+    - 33.86520845195393
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 14
+  roles:
+  - pattern: BMER2-250 motor
+    count: 1
+  - pattern: Geardown
+    count: 1
+  - pattern: Shafts
+    count: 1
+  - pattern: Sprocket 1
+    count: 1
+  - pattern: Sprocket 2
+    count: 1
+  - pattern: Sprocket 3
+    count: 1
+  - pattern: Motor Drive Sprocket
+    count: 1
+  - pattern: Mirror of 2" bearing
+    count: 1
+  - pattern: Mirror of 2" bearing002
+    count: 1
+  - pattern: Mirror of 2" bearing001
+    count: 1
+  - pattern: Second Triangle
+    count: 1
+  - pattern: BMER2-250 motor001
+    count: 1
+  - pattern: Motor Drive Sprocket001
+    count: 1
+  - pattern: Track
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

@@ -1,0 +1,29 @@
+{
+  "source_sha256": "5143e41b621d5289281965407b6441179920af93f350a2065fc3b93376337766",
+  "objects": [
+    {
+      "source_object": "PathArray",
+      "solid_count": 52,
+      "intersecting_pairs": 32,
+      "max_common_volume_mm3": 76164.05708139582
+    },
+    {
+      "source_object": "Pad007",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad008",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

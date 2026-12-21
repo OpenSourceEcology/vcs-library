@@ -1,0 +1,11 @@
+{
+  "source_sha256": "6b194518df813311428b2521fc363f9b7ab623f18ba830f415214d82eeb3d903",
+  "objects": [
+    {
+      "source_object": "Group003",
+      "solid_count": 13,
+      "intersecting_pairs": 2,
+      "max_common_volume_mm3": 67500.00000000006
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+id: d3d_universal_wooden_base
+layer: part
+title: D3D Universal wooden base
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: v21.06
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_v21.06_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 279153
+  source_timestamp: '2023-01-10T16:34:15Z'
+  original_filename: ose-wiki/d3d-universal-wooden-base.FCStd
+  source_sha256: 14fbc6a46a81dc8349b66d1acf0368fb6deb8db6d9c559a4e1cb6690494e9695
+  file_page: File:D3DUniversal3WoodenBase.fcstd
+  file_timestamp: '2022-02-01T11:47:56Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: CreativeCommons Attribution-ShareAlike
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

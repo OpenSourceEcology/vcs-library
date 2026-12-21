@@ -1,6 +1,6 @@
 {
   "source_wiki": "wiki.opensourceecology.org",
-  "fetched_at": "2026-12-21T02:12:56Z",
+  "fetched_at": "2026-12-21T03:12:17Z",
   "rightsinfo": {
     "batchcomplete": "",
     "query": {
@@ -2465,6 +2465,3646 @@
       "status": "downloaded",
       "sha256": "193cfe0cc590d19ed0f88ded0f32a9a6dce4a5c959bf40f1d79e78a56207cb6c",
       "bytes": 50187
+    },
+    {
+      "requested_title": "File:DriveChain.fcstd",
+      "local_filename": "lifetrac-drive-chain.FCStd",
+      "page": {
+        "pageid": 45846,
+        "ns": 6,
+        "title": "File:DriveChain.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-03-15T14:07:15Z",
+            "user": "Calligarov",
+            "size": 66890,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/c/ca/DriveChain.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:DriveChain.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=45846",
+            "sha1": "ec7f101980a8e878a9dc958e92562ad8bf1a839c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-15T14:07:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DriveChain",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 247583,
+            "parentid": 247582,
+            "timestamp": "2021-03-15T14:08:34Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\nactual links count: 34 links"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "91de43aa90a4a3f413a5329352290e6020427395d5298dd795240c665e5aba7d",
+      "bytes": 66890
+    },
+    {
+      "requested_title": "File:Throughkeywaysprocket.fcstd",
+      "local_filename": "lifetrac-through-keyway-hub.FCStd",
+      "page": {
+        "pageid": 46323,
+        "ns": 6,
+        "title": "File:Throughkeywaysprocket.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-03-29T01:08:53Z",
+            "user": "Marcin",
+            "size": 100248,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/6/6b/Throughkeywaysprocket.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Throughkeywaysprocket.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=46323",
+            "sha1": "635e0ef00a77cbb1605a1b4285901d41253208c5",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-29T01:08:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Throughkeywaysprocket",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 249178,
+            "parentid": 0,
+            "timestamp": "2021-03-29T01:08:53Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "cc055aabbe1fcdb27de72884bbd45522e7ac05cff0ce1998845618de453366f3",
+      "bytes": 100248
+    },
+    {
+      "requested_title": "File:Trackunittrack.fcstd",
+      "local_filename": "lifetrac-track-loop.FCStd",
+      "page": {
+        "pageid": 44690,
+        "ns": 6,
+        "title": "File:Trackunittrack.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-12-24T23:35:25Z",
+            "user": "Marcin",
+            "size": 287432,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/84/Trackunittrack.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Trackunittrack.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=44690",
+            "sha1": "4b219fe46d4c7248178d861292af13ee004840b1",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-12-24T23:35:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Trackunittrack",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 241127,
+            "parentid": 241121,
+            "timestamp": "2020-12-24T23:35:25Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "5143e41b621d5289281965407b6441179920af93f350a2065fc3b93376337766",
+      "bytes": 287432
+    },
+    {
+      "requested_title": "File:Trackwheel.fcstd",
+      "local_filename": "lifetrac-track-wheel.FCStd",
+      "page": {
+        "pageid": 44421,
+        "ns": 6,
+        "title": "File:Trackwheel.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-12-24T23:24:36Z",
+            "user": "Marcin",
+            "size": 941597,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/19/Trackwheel.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Trackwheel.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=44421",
+            "sha1": "bfaec59e59b13a0e298754c9b21f8da4cd25506f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-12-24T23:24:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Trackwheel",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 246565,
+            "parentid": 246564,
+            "timestamp": "2021-03-01T14:24:57Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\nFurther iterations are at https://gitlab.com/marcin_ose/lifetrac-v20.12/-/blob/master/Track.fcstd .\n\nSee [[Why we put files on Gitlab]]."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "ec610ea69f178c859a426ae6c64f0ede259a6a82c3c92ab2351b48b4a91d4a55",
+      "bytes": 941597
+    },
+    {
+      "requested_title": "File:1inch875DriveShaft.fcstd",
+      "local_filename": "lifetrac-track-drive-shaft.FCStd",
+      "page": {
+        "pageid": 45990,
+        "ns": 6,
+        "title": "File:1inch875DriveShaft.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-04-12T17:56:10Z",
+            "user": "Calligarov",
+            "size": 67436,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/e/e7/1inch875DriveShaft.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:1inch875DriveShaft.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=45990",
+            "sha1": "70378ae50e02a5aa3af5ee1d2166f28d25b312ad",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-04-12T17:56:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1inch875DriveShaft",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 250471,
+            "parentid": 247859,
+            "timestamp": "2021-04-12T17:56:10Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "a5a23e450da13fc8db222e86defa8eb46db5936cbce2429bceeada2f9f574e69",
+      "bytes": 67436
+    },
+    {
+      "requested_title": "File:1inch875IdlerShaft.fcstd",
+      "local_filename": "lifetrac-track-idler-shaft.FCStd",
+      "page": {
+        "pageid": 45942,
+        "ns": 6,
+        "title": "File:1inch875IdlerShaft.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-04-11T14:12:47Z",
+            "user": "Calligarov",
+            "size": 60979,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/e/e3/1inch875IdlerShaft.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:1inch875IdlerShaft.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=45942",
+            "sha1": "0489964f0bfb00c4e3e2fa5272e864e64eeea712",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-04-11T14:12:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1inch875IdlerShaft",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 250399,
+            "parentid": 249061,
+            "timestamp": "2021-04-11T14:12:47Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "f9150d0e53fd5b7406d6de926ea8fa22ce5e786b69f743cfb315080522c25742",
+      "bytes": 60979
+    },
+    {
+      "requested_title": "File:FrameCover.fcstd",
+      "local_filename": "lifetrac-frame-cover.FCStd",
+      "page": {
+        "pageid": 46863,
+        "ns": 6,
+        "title": "File:FrameCover.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-05-09T14:47:59Z",
+            "user": "Calligarov",
+            "size": 6190,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/3/3e/FrameCover.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:FrameCover.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=46863",
+            "sha1": "2884a90aa538f4089096eb7f1f4a3e98dc12198e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-09T14:47:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "FrameCover",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 252120,
+            "parentid": 0,
+            "timestamp": "2021-05-09T14:47:59Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "First upload. cover with basic dimensions, needs to add all the bolts holes and else"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "df34edbaa8b2870a053c837030d5d81d8ddbfbc55a22ed0c023c85ebe9983a5e",
+      "bytes": 6190
+    },
+    {
+      "requested_title": "File:ShaftSprocketCoupler.fcstd",
+      "local_filename": "lifetrac-shaft-sprocket-coupler.FCStd",
+      "page": {
+        "pageid": 45792,
+        "ns": 6,
+        "title": "File:ShaftSprocketCoupler.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-03-21T15:53:08Z",
+            "user": "Calligarov",
+            "size": 4539,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1a/ShaftSprocketCoupler.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:ShaftSprocketCoupler.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=45792",
+            "sha1": "da326f9d91f7cdf463aad8dce6f9fbbc2cfbee2e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-21T15:53:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "ShaftSprocketCoupler",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 248830,
+            "parentid": 248329,
+            "timestamp": "2021-03-27T15:12:42Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\nthe part in the link below is cutted by 1/2 of it's height\n\n=For BOM=\nhttps://www.surpluscenter.com/Power-Transmission/Shaft-Couplers/Keyed-Splined-Hex-1-Piece-Solid-Couplers/16302014-1-1-4-14T-Splined-Coupling-G-G-Mfg-16302014-1-1393.axd"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "2984a1976f8db9d342b7eb8ca65bf7b7ad4dd4615785b593154d996a0c526e96",
+      "bytes": 4539
+    },
+    {
+      "requested_title": "File:TrackSprocketCoupler.fcstd",
+      "local_filename": "lifetrac-track-sprocket-coupler.FCStd",
+      "page": {
+        "pageid": 46533,
+        "ns": 6,
+        "title": "File:TrackSprocketCoupler.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-04-10T18:09:49Z",
+            "user": "Calligarov",
+            "size": 46108,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/13/TrackSprocketCoupler.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:TrackSprocketCoupler.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=46533",
+            "sha1": "0b02cc80b1500849dfe181a16ba577f8871969c6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-04-10T18:09:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TrackSprocketCoupler",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 250220,
+            "parentid": 250215,
+            "timestamp": "2021-04-10T18:20:20Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Parts List=\n*Available tubing\n*[https://www.mcmaster.com/95462A525/ 1 x 1/2\"-20 Bolt]\n\n=Notes=\n*Made using Fasteners v0.3.22 workbenches (Fasteners workbench doesn't have ASME standard)"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "479b6f52220febad8eee523f089153e71e2eb194a2ecd9456671701a07342f29",
+      "bytes": 46108
+    },
+    {
+      "requested_title": "File:PC17.11_auxiliary.fcstd",
+      "local_filename": "power-cube-auxiliary.FCStd",
+      "page": {
+        "pageid": 31021,
+        "ns": 6,
+        "title": "File:PC17.11 auxiliary.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2018-03-05T07:36:41Z",
+            "user": "AbeAnderson",
+            "size": 967712,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/82/PC17.11_auxiliary.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=31021",
+            "sha1": "03acf582ce47be754a8edbe7ffc3fd4bc0641ec6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-05T07:36:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "PC17.11 auxiliary",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 167296,
+            "parentid": 166977,
+            "timestamp": "2018-03-05T07:36:41Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Auxiliary Power Cube v17.11 for LT.  editable."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "ca9f374d5e6f53e123bb07f1915f68fafba156258cd5a92e647fa62c6c671545",
+      "bytes": 967712
+    },
+    {
+      "requested_title": "File:Universal_Axis_Idler_Side_short_version.fcstd",
+      "local_filename": "axis-short-idler-side.FCStd",
+      "page": {
+        "pageid": 28550,
+        "ns": 6,
+        "title": "File:Universal Axis Idler Side short version.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-10-05T00:27:52Z",
+            "user": "Marcin",
+            "size": 94942,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/80/Universal_Axis_Idler_Side_short_version.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Axis_Idler_Side_short_version.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=28550",
+            "sha1": "af0ab15fa32288fdcc78b5d8615e45d86abe4531",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-05T00:27:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Axis Idler Side short version",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 200656,
+            "parentid": 153840,
+            "timestamp": "2019-10-05T00:27:52Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Mar 23, 2017=\n*April 17 is a reversion to the first file, which has the correct 13 mm magnet holes-MJ\n*March 23 version - small holes no longer fit magnets. Need to expand - .3mm?"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "e749c4f629f04a7903bb545094f473319f56d5a7b23911cb421d985dbecadfcd",
+      "bytes": 94942
+    },
+    {
+      "requested_title": "File:Universal_axis_motor_side.fcstd",
+      "local_filename": "axis-long-motor-side.FCStd",
+      "page": {
+        "pageid": 28296,
+        "ns": 6,
+        "title": "File:Universal axis motor side.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-12-05T08:29:09Z",
+            "user": "Marcin",
+            "size": 37107,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/0/08/Universal_axis_motor_side.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_axis_motor_side.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=28296",
+            "sha1": "1ff78883d56ad52e05e9f62c9d7c179d91aa8bac",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-05T08:29:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal axis motor side",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 204688,
+            "parentid": 201128,
+            "timestamp": "2019-12-05T08:29:09Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*'''13 June, 2017''' - first file has sketch, second doesn't. The file shows the clamshell with nutcatchers\n*'''6 April, 2017''' - added 2 more magnet holes.\n*'''5 April, 2017 version by Polemidis is the correct one to download.''' There may be a bug here - the April 5, 2017 version by Marcin should be the same as the former version because it is a copy of the former -  but only the former version is correct and the later version is not correct. The correct version should have motor mount holes be 4 mm to give space for 3 mm bolts to slide right in.\n*March 18, 2017 version reduced the depth of the holes to 4mm - so that m3x25 screws can be used without washers to mount the motor"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "809c8be3887abbeeaa97616463d932bbf762be09e2d9ab5bb8f7ec443b0c7e67",
+      "bytes": 37107
+    },
+    {
+      "requested_title": "File:Lcdmount.fcstd",
+      "local_filename": "d3d-universal-lcd-mount.FCStd",
+      "page": {
+        "pageid": 42544,
+        "ns": 6,
+        "title": "File:Lcdmount.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T12:56:35Z",
+            "user": "Calligarov",
+            "size": 112464,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/be/Lcdmount.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Lcdmount.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42544",
+            "sha1": "65cf7ab673357201e9c43079fe512bc3e3604ddf",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T12:56:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lcdmount",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266014,
+            "parentid": 229536,
+            "timestamp": "2022-02-01T12:56:35Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "415b68dc3ed92ab9cd4e36a9475184a1f0bfe47235eb3736ee78d698bf3113b5",
+      "bytes": 112464
+    },
+    {
+      "requested_title": "File:Uni2bedmountcarriage.fcstd",
+      "local_filename": "d3d-universal-v2-bed-mount-carriage.FCStd",
+      "page": {
+        "pageid": 42940,
+        "ns": 6,
+        "title": "File:Uni2bedmountcarriage.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T12:10:48Z",
+            "user": "Calligarov",
+            "size": 703578,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/2/24/Uni2bedmountcarriage.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Uni2bedmountcarriage.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42940",
+            "sha1": "f8ac751b6fc7817e3c924237d0c1764d31685c81",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T12:10:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Uni2bedmountcarriage",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266010,
+            "parentid": 233160,
+            "timestamp": "2022-02-01T12:10:48Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*'''22:21, 22 August 2020''' is chamfered dumb."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "eaeb45a52c24909700bf3d005c4cc99ad3eb5dc734e710f1863fbe64e5b9fbbc",
+      "bytes": 703578
+    },
+    {
+      "requested_title": "File:Unixaxis.fcstd",
+      "local_filename": "d3d-universal-x-axis.FCStd",
+      "page": {
+        "pageid": 42569,
+        "ns": 6,
+        "title": "File:Unixaxis.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-07-17T02:16:41Z",
+            "user": "Marcin",
+            "size": 258990,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/85/Unixaxis.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Unixaxis.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42569",
+            "sha1": "8acb49cfc85d8e7ca0717ad8dff151ad13668090",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-17T02:16:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unixaxis",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 227946,
+            "parentid": 0,
+            "timestamp": "2020-07-17T02:16:41Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "e6ec8284a22398a52e3e07db24fd9130861031a64380537b1d356a0c9e8e2c60",
+      "bytes": 258990
+    },
+    {
+      "requested_title": "File:Uniyaxis.fcstd",
+      "local_filename": "d3d-universal-y-axis.FCStd",
+      "page": {
+        "pageid": 42566,
+        "ns": 6,
+        "title": "File:Uniyaxis.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-07-17T02:16:11Z",
+            "user": "Marcin",
+            "size": 369312,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/7/70/Uniyaxis.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Uniyaxis.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42566",
+            "sha1": "01abd2ecfc067b7cfbda6192fc0283a21ccaf444",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-17T02:16:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Uniyaxis",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 227942,
+            "parentid": 0,
+            "timestamp": "2020-07-17T02:16:11Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "6b194518df813311428b2521fc363f9b7ab623f18ba830f415214d82eeb3d903",
+      "bytes": 369312
+    },
+    {
+      "requested_title": "File:Unizaxis.fcstd",
+      "local_filename": "d3d-universal-z-axis.FCStd",
+      "page": {
+        "pageid": 42567,
+        "ns": 6,
+        "title": "File:Unizaxis.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-08-12T01:10:04Z",
+            "user": "Marcin",
+            "size": 250282,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/87/Unizaxis.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Unizaxis.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42567",
+            "sha1": "2d72ff599fc96dfd63a56ef5f63f51fe4f5c4b23",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-12T01:10:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unizaxis",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 230226,
+            "parentid": 227943,
+            "timestamp": "2020-08-12T01:10:04Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "1b7ba178607970beefb5483081d0be555a46ff3661c2877e06dff7f45cb9868a",
+      "bytes": 250282
+    },
+    {
+      "requested_title": "File:Basewithmotorside.fcstd",
+      "local_filename": "d3d-universal-base-motor-section.FCStd",
+      "page": {
+        "pageid": 47450,
+        "ns": 6,
+        "title": "File:Basewithmotorside.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-09-08T08:05:12Z",
+            "user": "Kenmakunga",
+            "size": 423646,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/f/f0/Basewithmotorside.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Basewithmotorside.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47450",
+            "sha1": "df6ba00768dedcea25118fe2af9acc18d725aa71",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-08T08:05:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Basewithmotorside",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 260596,
+            "parentid": 260595,
+            "timestamp": "2021-09-08T08:05:12Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "1f75d7dee47971bdfb1e10f0fae343a35dc99ceec397b402ff659814eb144919",
+      "bytes": 423646
+    },
+    {
+      "requested_title": "File:Uni3mainassy.fcstd",
+      "local_filename": "d3d-universal-main-base.FCStd",
+      "page": {
+        "pageid": 47498,
+        "ns": 6,
+        "title": "File:Uni3mainassy.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-26T19:03:44Z",
+            "user": "Marcin",
+            "size": 484088,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/c/c7/Uni3mainassy.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Uni3mainassy.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47498",
+            "sha1": "6db7993dc8e4e873a4e9589c698e89d906e51665",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-26T19:03:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Uni3mainassy",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255722,
+            "parentid": 255719,
+            "timestamp": "2021-06-26T19:03:44Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "3ae0a7ad46bc8d09e686076de245b7fc790d39493c222d28ecbe96d2498746d2",
+      "bytes": 484088
+    },
+    {
+      "requested_title": "File:ExtruderActiveCoolingAndSensor.FCStd",
+      "local_filename": "d3d-universal-extruder-cooling-sensor-mount.FCStd",
+      "page": {
+        "pageid": 37842,
+        "ns": 6,
+        "title": "File:ExtruderActiveCoolingAndSensor.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-01-09T08:56:02Z",
+            "user": "Marcin",
+            "size": 86085,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/a/ac/ExtruderActiveCoolingAndSensor.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:ExtruderActiveCoolingAndSensor.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=37842",
+            "sha1": "79d5907dd5aa408c5ab784afe895f49071a0a975",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-01-09T08:56:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "ExtruderActiveCoolingAndSensor",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 208430,
+            "parentid": 208428,
+            "timestamp": "2020-01-09T08:57:15Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n\n{{Hint|Whenever you see a reupload as the last file, click explicitly on the file before that (second file in version history}}\n*extruder part to channel active cooling fan and hold z probe sensor\n*Note that '''22:36, 5 December 2019''' version stripped build history. It is editable via pocketing and extrusion.\n*'''23:33, 5 December 2019''' is rework on a version that did not have updated fan holes. Returning to stripped down version, which has corrected bolt holes."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "f650c11dfe34269e84ae0cc9f3c77f7572d5fee91d1c63fcdd88f65b2678ef35",
+      "bytes": 86085
+    },
+    {
+      "requested_title": "File:Bedclamp.fcstd",
+      "local_filename": "d3d-universal-bed-clamp.FCStd",
+      "page": {
+        "pageid": 42420,
+        "ns": 6,
+        "title": "File:Bedclamp.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-07-07T18:43:19Z",
+            "user": "Marcin",
+            "size": 352034,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/6/65/Bedclamp.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Bedclamp.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42420",
+            "sha1": "538bede4df30592ef253a21456e27b97570d0883",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-07T18:43:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bedclamp",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 227170,
+            "parentid": 227167,
+            "timestamp": "2020-07-07T18:43:19Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "b7055281c2794c25b0dcf5f8f239ef95145bd630ff6511770b6a8e49e002a341",
+      "bytes": 352034
+    },
+    {
+      "requested_title": "File:Bedspacer.fcstd",
+      "local_filename": "d3d-universal-bed-spacer.FCStd",
+      "page": {
+        "pageid": 40809,
+        "ns": 6,
+        "title": "File:Bedspacer.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-04-24T05:02:19Z",
+            "user": "Marcin",
+            "size": 4685,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/b7/Bedspacer.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Bedspacer.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=40809",
+            "sha1": "9870745c6eac1c14bd1ee936ed24f9d4878cc083",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-24T05:02:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bedspacer",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 218434,
+            "parentid": 0,
+            "timestamp": "2020-04-24T05:02:19Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "512d4a5041dcb727e280eb7b7a0a28f558524542317cbed58fad28434b0d4c4a",
+      "bytes": 4685
+    },
+    {
+      "requested_title": "File:Ztox_Carriage.fcstd",
+      "local_filename": "d3d-universal-z-to-x-carriage.FCStd",
+      "page": {
+        "pageid": 42758,
+        "ns": 6,
+        "title": "File:Ztox Carriage.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-08-05T22:44:09Z",
+            "user": "Marcin",
+            "size": 295731,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/9/9d/Ztox_Carriage.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Ztox_Carriage.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=42758",
+            "sha1": "b0b56f24b694438038405d7a8d2e21ada5a8f13c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-05T22:44:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ztox Carriage",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 229660,
+            "parentid": 229659,
+            "timestamp": "2020-08-05T22:48:55Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*Use this for printing. Combine 2 parts in FreeCAD, or use final Gitlab version."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "31c28eb76e2d2f0bf36d74364cc5f54a27f570c77ec92c11380c6c10e4950cf5",
+      "bytes": 295731
+    },
+    {
+      "requested_title": "File:Baseonepiece.fcstd",
+      "local_filename": "d3d-universal-one-piece-base.FCStd",
+      "page": {
+        "pageid": 47451,
+        "ns": 6,
+        "title": "File:Baseonepiece.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-24T05:51:27Z",
+            "user": "Marcin",
+            "size": 98524,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/f/fb/Baseonepiece.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Baseonepiece.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47451",
+            "sha1": "124c84fe452dde048e6a4ba334aa3f69c3c09912",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-24T05:51:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baseonepiece",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255424,
+            "parentid": 0,
+            "timestamp": "2021-06-24T05:51:27Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "3a1562e19d15e9acfbe212ae72d152ffaf5fff18bd69ab072ef055f868c8b487",
+      "bytes": 98524
+    },
+    {
+      "requested_title": "File:D3D_Universal_Spool_Holder.fcstd",
+      "local_filename": "d3d-universal-spool-holder.FCStd",
+      "page": {
+        "pageid": 38318,
+        "ns": 6,
+        "title": "File:D3D Universal Spool Holder.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-01-12T10:37:20Z",
+            "user": "Marcin",
+            "size": 40365,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/e/ea/D3D_Universal_Spool_Holder.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3D_Universal_Spool_Holder.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=38318",
+            "sha1": "7da06b3a924e4d258f52a0b5003b04c71522fd2a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-01-12T10:37:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3D Universal Spool Holder",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 208762,
+            "parentid": 208722,
+            "timestamp": "2020-01-12T10:37:20Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "9cba65e2f7ec1cda5022303fcd4dd58580376570610cf9c7221c72ffbd643db6",
+      "bytes": 40365
+    },
+    {
+      "requested_title": "File:Heatbed_wirelock.fcstd",
+      "local_filename": "d3d-universal-bed-wire-clamp.FCStd",
+      "page": {
+        "pageid": 35734,
+        "ns": 6,
+        "title": "File:Heatbed wirelock.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-05-03T23:57:02Z",
+            "user": "Marcin",
+            "size": 9119,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/82/Heatbed_wirelock.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Heatbed_wirelock.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=35734",
+            "sha1": "25863554b37af6329aca485e7e7eb1bbfb1a5588",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-03T23:57:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Heatbed wirelock",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 191163,
+            "parentid": 191052,
+            "timestamp": "2019-05-03T23:57:02Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "07733e34118063404c692f2ff3157d75fae2654145ac060b570f5dac222f8656",
+      "bytes": 9119
+    },
+    {
+      "requested_title": "File:Penholderclamp.fcstd",
+      "local_filename": "d3d-universal-pen-holder-clamp.FCStd",
+      "page": {
+        "pageid": 38463,
+        "ns": 6,
+        "title": "File:Penholderclamp.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-12-21T07:14:47Z",
+            "user": "Marcin",
+            "size": 97343,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/a/a8/Penholderclamp.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Penholderclamp.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=38463",
+            "sha1": "6041330b62c498aca0866570467648ae764eaf9d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-21T07:14:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Penholderclamp",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 206334,
+            "parentid": 206218,
+            "timestamp": "2019-12-21T07:14:47Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "35fd6ed80c7f242fd683509179ab9a19a591e496b6d4ce48adb2d1d3138388a2",
+      "bytes": 97343
+    },
+    {
+      "requested_title": "File:Plotterpen.fcstd",
+      "local_filename": "d3d-universal-plotter-pen.FCStd",
+      "page": {
+        "pageid": 37603,
+        "ns": 6,
+        "title": "File:Plotterpen.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-12-20T12:46:21Z",
+            "user": "Marcin",
+            "size": 414644,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/b2/Plotterpen.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Plotterpen.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=37603",
+            "sha1": "02a9c03d289db02e2de641c46c5bb2c968df203c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-20T12:46:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Plotterpen",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 206224,
+            "parentid": 206223,
+            "timestamp": "2019-12-20T12:46:21Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "From [[Ferdi#Thu_Oct_17.2C_2019]]"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "ebd46c858663f393accebb09f713a52aee79af518a16048502de287a43b01a3f",
+      "bytes": 414644
+    },
+    {
+      "requested_title": "File:Spoolholderrod.fcstd",
+      "local_filename": "d3d-universal-rework-spool-holder-rod.FCStd",
+      "page": {
+        "pageid": 38321,
+        "ns": 6,
+        "title": "File:Spoolholderrod.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-12-14T05:22:35Z",
+            "user": "Marcin",
+            "size": 166233,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/2/20/Spoolholderrod.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Spoolholderrod.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=38321",
+            "sha1": "4afbca7791f449647732c1271f528cd71bf1c881",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-14T05:22:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spoolholderrod",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 205479,
+            "parentid": 0,
+            "timestamp": "2019-12-14T05:22:35Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "80d4b587b2346e95f2ecb3f75f60d7ccaaefb082c67eb32852f5107e97f67917",
+      "bytes": 166233
+    },
+    {
+      "requested_title": "File:Wireboxcover_v1904.fcstd",
+      "local_filename": "d3d-universal-wire-box-cover.FCStd",
+      "page": {
+        "pageid": 35739,
+        "ns": 6,
+        "title": "File:Wireboxcover v1904.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-05-03T16:34:05Z",
+            "user": "Marcin",
+            "size": 9138,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/5/56/Wireboxcover_v1904.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Wireboxcover_v1904.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=35739",
+            "sha1": "7e0a40412f5ebfa2e7d6381fe9cabb45386b57fe",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-03T16:34:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wireboxcover v1904",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 191119,
+            "parentid": 191073,
+            "timestamp": "2019-05-03T16:34:05Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Initial file."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "6d217b649793287f9d98aec2d92b416e6109262941494324680141a39fd77819",
+      "bytes": 9138
+    },
+    {
+      "requested_title": "File:BedRod.fcstd",
+      "local_filename": "d3d-universal-bed-rod.FCStd",
+      "page": {
+        "pageid": 49288,
+        "ns": 6,
+        "title": "File:BedRod.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T11:53:25Z",
+            "user": "Calligarov",
+            "size": 2549,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1c/BedRod.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:BedRod.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49288",
+            "sha1": "3ed0dafe4195fd71c9f692c4ec83df227eaac1c0",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T11:53:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BedRod",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266000,
+            "parentid": 0,
+            "timestamp": "2022-02-01T11:53:25Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "f1835f55421b75f31885f6b39cf0a43ce26a00dc3d46025212f8c73c3c91d10d",
+      "bytes": 2549
+    },
+    {
+      "requested_title": "File:D3DUniversal3CarbonFiberBlanket.FCStd",
+      "local_filename": "d3d-universal-bed-carbon-fiber-blanket.FCStd",
+      "page": {
+        "pageid": 49305,
+        "ns": 6,
+        "title": "File:D3DUniversal3CarbonFiberBlanket.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T13:07:12Z",
+            "user": "Calligarov",
+            "size": 2941,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/4/45/D3DUniversal3CarbonFiberBlanket.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3DUniversal3CarbonFiberBlanket.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49305",
+            "sha1": "e228dd08549f61c7f001a26941a303bcef3f6276",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T13:07:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3DUniversal3CarbonFiberBlanket",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266025,
+            "parentid": 0,
+            "timestamp": "2022-02-01T13:07:12Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "44999d3c58acf52a87123e0426c3fd312f9e62eee96bf424d65c121f3f5da7e9",
+      "bytes": 2941
+    },
+    {
+      "requested_title": "File:D3DUniversal3CarbonFiberStrip.FCStd",
+      "local_filename": "d3d-universal-bed-carbon-fiber-strip.FCStd",
+      "page": {
+        "pageid": 49303,
+        "ns": 6,
+        "title": "File:D3DUniversal3CarbonFiberStrip.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T13:06:10Z",
+            "user": "Calligarov",
+            "size": 2985,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/d/df/D3DUniversal3CarbonFiberStrip.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3DUniversal3CarbonFiberStrip.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49303",
+            "sha1": "7f5e83bd2fe9a05cde156b459359680a190c3e34",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T13:06:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3DUniversal3CarbonFiberStrip",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266023,
+            "parentid": 0,
+            "timestamp": "2022-02-01T13:06:10Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "d4a9a3b07a77e13bbf8e07eaf7ad6c1b3edf4946eaddc0d1ae252025151856c0",
+      "bytes": 2985
+    },
+    {
+      "requested_title": "File:D3DUniversal3WoodenBase.fcstd",
+      "local_filename": "d3d-universal-wooden-base.FCStd",
+      "page": {
+        "pageid": 49282,
+        "ns": 6,
+        "title": "File:D3DUniversal3WoodenBase.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T11:47:56Z",
+            "user": "Calligarov",
+            "size": 2959,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/6/69/D3DUniversal3WoodenBase.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3DUniversal3WoodenBase.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49282",
+            "sha1": "bc51c6479669502696ae93f1be209e16eb5decad",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T11:47:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3DUniversal3WoodenBase",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 265994,
+            "parentid": 0,
+            "timestamp": "2022-02-01T11:47:56Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "14fbc6a46a81dc8349b66d1acf0368fb6deb8db6d9c559a4e1cb6690494e9695",
+      "bytes": 2959
+    },
+    {
+      "requested_title": "File:Endclosure.fcstd",
+      "local_filename": "d3d-universal-base-end-closure.FCStd",
+      "page": {
+        "pageid": 48581,
+        "ns": 6,
+        "title": "File:Endclosure.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-10-16T01:23:56Z",
+            "user": "Marcin",
+            "size": 14791,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/7/7d/Endclosure.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Endclosure.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=48581",
+            "sha1": "c714364d83a57d34767370e14e88bc5c1cd36046",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-16T01:23:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Endclosure",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 261366,
+            "parentid": 0,
+            "timestamp": "2021-10-16T01:23:56Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "439769b0b8cf824828d7effc821cd71d63e4783482d55b16578d74bbc47b1a40",
+      "bytes": 14791
+    },
+    {
+      "requested_title": "File:LowerBedPlate.FCStd",
+      "local_filename": "d3d-universal-lower-bed-plate.FCStd",
+      "page": {
+        "pageid": 49284,
+        "ns": 6,
+        "title": "File:LowerBedPlate.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T11:49:31Z",
+            "user": "Calligarov",
+            "size": 7520,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/a/a1/LowerBedPlate.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:LowerBedPlate.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49284",
+            "sha1": "4a80a7f24acde182e8d9436f6e47fbc1b216b50e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T11:49:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "LowerBedPlate",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 265996,
+            "parentid": 0,
+            "timestamp": "2022-02-01T11:49:31Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "338b6f665527ed9b5d6403498cca16c88209e138db067a4e4dfb0ecd7f867e43",
+      "bytes": 7520
+    },
+    {
+      "requested_title": "File:Lowerpartofbase.fcstd",
+      "local_filename": "d3d-universal-lower-base.FCStd",
+      "page": {
+        "pageid": 47449,
+        "ns": 6,
+        "title": "File:Lowerpartofbase.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-24T05:13:15Z",
+            "user": "Marcin",
+            "size": 65198,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1e/Lowerpartofbase.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Lowerpartofbase.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47449",
+            "sha1": "674e3dbba51835469ef11e8acc30a1c1ca2c90f7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-24T05:13:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lowerpartofbase",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255413,
+            "parentid": 255412,
+            "timestamp": "2021-06-24T05:13:15Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "083f148eb25b65abe50e7536f8ebff329231a490306bba4df81da2f933118c4e",
+      "bytes": 65198
+    },
+    {
+      "requested_title": "File:Mainbodyofbase.fcstd",
+      "local_filename": "d3d-universal-main-base-body.FCStd",
+      "page": {
+        "pageid": 47447,
+        "ns": 6,
+        "title": "File:Mainbodyofbase.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-24T05:12:06Z",
+            "user": "Marcin",
+            "size": 91026,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/bf/Mainbodyofbase.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Mainbodyofbase.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47447",
+            "sha1": "c920b1d3c651a41600d8040dae3d73586a9f242d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-24T05:12:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mainbodyofbase",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255409,
+            "parentid": 0,
+            "timestamp": "2021-06-24T05:12:06Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "224f176476a3d2222c21c37daf4e5c29c72a9d80d77448dc78415ca0db1a28bf",
+      "bytes": 91026
+    },
+    {
+      "requested_title": "File:SpoolRod.fcstd",
+      "local_filename": "d3d-universal-v2106-spool-rod.FCStd",
+      "page": {
+        "pageid": 49295,
+        "ns": 6,
+        "title": "File:SpoolRod.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T12:07:37Z",
+            "user": "Calligarov",
+            "size": 2570,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/5/5f/SpoolRod.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:SpoolRod.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49295",
+            "sha1": "6ea9aef607657ffb44764b80447d5d83ba8c6e15",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T12:07:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SpoolRod",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266008,
+            "parentid": 0,
+            "timestamp": "2022-02-01T12:07:38Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "7fb3648d7c462e70216ba46ef4cbe7d473a03e2ef0f43221e04e5a15ed179a25",
+      "bytes": 2570
+    },
+    {
+      "requested_title": "File:UpperBedPlate.FCStd",
+      "local_filename": "d3d-universal-upper-bed-plate.FCStd",
+      "page": {
+        "pageid": 49311,
+        "ns": 6,
+        "title": "File:UpperBedPlate.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T13:11:44Z",
+            "user": "Calligarov",
+            "size": 18233,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/8e/UpperBedPlate.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:UpperBedPlate.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49311",
+            "sha1": "0780e19ab6e3f39129c47c82b5a972238aadf224",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T13:11:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "UpperBedPlate",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266031,
+            "parentid": 0,
+            "timestamp": "2022-02-01T13:11:44Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "5f4bf9a29e55af866a4ff490721918915504fcab45deea3d1567d5b0fbbf436e",
+      "bytes": 18233
+    },
+    {
+      "requested_title": "File:Upperpartofbase.fcstd",
+      "local_filename": "d3d-universal-controller-base.FCStd",
+      "page": {
+        "pageid": 47448,
+        "ns": 6,
+        "title": "File:Upperpartofbase.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2021-06-26T18:50:03Z",
+            "user": "Marcin",
+            "size": 57961,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/1e/Upperpartofbase.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Upperpartofbase.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=47448",
+            "sha1": "46a2be917e9bb35487c758bb9a403c9034b1d3fd",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-26T18:50:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Upperpartofbase",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 255717,
+            "parentid": 255716,
+            "timestamp": "2021-06-26T18:50:03Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "595aceef528698ae8dc41d03cbfbe04d80e894d2e834fce156feca795c63fb00",
+      "bytes": 57961
+    },
+    {
+      "requested_title": "File:XZAxisRod.fcstd",
+      "local_filename": "d3d-universal-xz-rod.FCStd",
+      "page": {
+        "pageid": 49293,
+        "ns": 6,
+        "title": "File:XZAxisRod.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T12:05:56Z",
+            "user": "Calligarov",
+            "size": 2575,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/c/c9/XZAxisRod.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:XZAxisRod.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49293",
+            "sha1": "56517b9553b75ebba1d86f0c1a110b1b244ef705",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T12:05:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "XZAxisRod",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266006,
+            "parentid": 0,
+            "timestamp": "2022-02-01T12:05:56Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "55edd5b6a2a44b02b66022fa8077179455788b1ac06f367d4ccecf99d9dfc25b",
+      "bytes": 2575
+    },
+    {
+      "requested_title": "File:YAxisRod.fcstd",
+      "local_filename": "d3d-universal-y-rod.FCStd",
+      "page": {
+        "pageid": 49290,
+        "ns": 6,
+        "title": "File:YAxisRod.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2022-02-01T11:56:05Z",
+            "user": "Calligarov",
+            "size": 2563,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/6/68/YAxisRod.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:YAxisRod.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=49290",
+            "sha1": "129e5aaae0478e477cedcd5cd3a0b8b68de20116",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-01T11:56:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "YAxisRod",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 266002,
+            "parentid": 0,
+            "timestamp": "2022-02-01T11:56:06Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "355238309a3b88c8caba165c603955ee5577f15acc181d048bfbc959396511a7",
+      "bytes": 2563
+    },
+    {
+      "requested_title": "File:Cementdoser.fcstd",
+      "local_filename": "soil-mixer-cement-doser.FCStd",
+      "page": {
+        "pageid": 38044,
+        "ns": 6,
+        "title": "File:Cementdoser.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-11-25T10:07:32Z",
+            "user": "Marcin",
+            "size": 155794,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/f/f1/Cementdoser.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Cementdoser.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=38044",
+            "sha1": "5bb97595fcd9d592061cb7a1cd85e4cbcbc1d6f4",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-25T10:07:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cementdoser",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 204165,
+            "parentid": 204159,
+            "timestamp": "2019-11-25T10:07:32Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "bf6395a08e607fe816164266e37879f16bdf0f4d3f5b5ca5729f45dbb3c60402",
+      "bytes": 155794
+    },
+    {
+      "requested_title": "File:Hammermillhammer.fcstd",
+      "local_filename": "soil-mixer-hammer.FCStd",
+      "page": {
+        "pageid": 36831,
+        "ns": 6,
+        "title": "File:Hammermillhammer.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-08-26T21:15:43Z",
+            "user": "Marcin",
+            "size": 22197,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/0/08/Hammermillhammer.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Hammermillhammer.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=36831",
+            "sha1": "140a9326d37438a9c0bdda928cd39d8f9ebcaac2",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-08-26T21:15:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hammermillhammer",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 197357,
+            "parentid": 197354,
+            "timestamp": "2019-08-26T21:15:43Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "33b893b1aca624908f74eb575f454476b755f2aab816bc18f299f9576ae4e508",
+      "bytes": 22197
+    },
+    {
+      "requested_title": "File:Leg.fcstd",
+      "local_filename": "soil-mixer-leg.FCStd",
+      "page": {
+        "pageid": 37970,
+        "ns": 6,
+        "title": "File:Leg.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-11-21T08:49:32Z",
+            "user": "Marcin",
+            "size": 15402,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/ba/Leg.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Leg.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=37970",
+            "sha1": "79e0efb3e72fd562cf50b6152c68ada41bcf0a1c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-21T08:49:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Leg",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 203925,
+            "parentid": 203924,
+            "timestamp": "2019-11-21T08:49:32Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "cbbfb48c29bfc3966072b771f1ae0a89ee190761c6e2afd10320b4812cc9f00e",
+      "bytes": 15402
+    },
+    {
+      "requested_title": "File:Hammermildrawer.fcstd",
+      "local_filename": "soil-mixer-loading-drawer.FCStd",
+      "page": {
+        "pageid": 37574,
+        "ns": 6,
+        "title": "File:Hammermildrawer.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-11-17T06:00:22Z",
+            "user": "Marcin",
+            "size": 5998,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/c/c2/Hammermildrawer.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Hammermildrawer.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=37574",
+            "sha1": "a1d9c965b8d2b7d3e9bc8e437cc964ad59da31d6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-17T06:00:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hammermildrawer",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 203734,
+            "parentid": 203733,
+            "timestamp": "2019-11-17T06:00:22Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Version Notes=\n*22:05, 27 October 2019\t is widened in STL as exported from BlocksCAD."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "0223786cff67229ab7db4d3e6dd3d04c7e86d7f7dc6dee2cd3eebd37251b9a44",
+      "bytes": 5998
+    },
+    {
+      "requested_title": "File:Hammermilldisk.fcstd",
+      "local_filename": "soil-mixer-hammer-mill-disk.FCStd",
+      "page": {
+        "pageid": 37070,
+        "ns": 6,
+        "title": "File:Hammermilldisk.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-09-16T15:57:09Z",
+            "user": "Marcin",
+            "size": 32061,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/a/a3/Hammermilldisk.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Hammermilldisk.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=37070",
+            "sha1": "7ef6a1df99c7e5354e1f76aa5fb914d517f209d6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-09-16T15:57:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hammermilldisk",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 198938,
+            "parentid": 0,
+            "timestamp": "2019-09-16T15:57:09Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "a284a13f304046b7be386457e8c205824494258d4573229f4dfa35895d01d012",
+      "bytes": 32061
+    },
+    {
+      "requested_title": "File:D3D_Pro_v23.12_Universal_Frame_Assembly.fcstd",
+      "local_filename": "d3d-pro-universal-frame.FCStd",
+      "page": {
+        "pageid": 53381,
+        "ns": 6,
+        "title": "File:D3D Pro v23.12 Universal Frame Assembly.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-02-02T08:35:14Z",
+            "user": "Alexa",
+            "size": 375641,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/5/59/D3D_Pro_v23.12_Universal_Frame_Assembly.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3D_Pro_v23.12_Universal_Frame_Assembly.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53381",
+            "sha1": "49f98a5a4fa78e19b792f09fe87837f87a3f00e3",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-02T08:35:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3D Pro v23.12 Universal Frame Assembly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 293032,
+            "parentid": 0,
+            "timestamp": "2024-02-02T08:35:14Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "d880b4dae90802be31b04360af1622cb6c9e1c80b585941b86c23cce03456866",
+      "bytes": 375641
+    },
+    {
+      "requested_title": "File:D3D_Pro_v23.12_Universal_Gearless_Extruder.fcstd",
+      "local_filename": "d3d-pro-gearless-extruder.FCStd",
+      "page": {
+        "pageid": 53386,
+        "ns": 6,
+        "title": "File:D3D Pro v23.12 Universal Gearless Extruder.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-02-03T08:10:47Z",
+            "user": "Alexa",
+            "size": 894874,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/0/0b/D3D_Pro_v23.12_Universal_Gearless_Extruder.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3D_Pro_v23.12_Universal_Gearless_Extruder.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53386",
+            "sha1": "85a822198fd94f400ed2f3b1c048421833ee1bcc",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-03T08:10:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3D Pro v23.12 Universal Gearless Extruder",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 293045,
+            "parentid": 0,
+            "timestamp": "2024-02-03T08:10:47Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "24b0c689758085905c20209f6b053375a816831eb56c4048c482d56eacc304a9",
+      "bytes": 894874
+    },
+    {
+      "requested_title": "File:Universal_Frame_Rebar.fcstd",
+      "local_filename": "d3d-pro-frame-rebar.FCStd",
+      "page": {
+        "pageid": 53380,
+        "ns": 6,
+        "title": "File:Universal Frame Rebar.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-02-02T07:44:39Z",
+            "user": "Alexa",
+            "size": 2581,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/c/cf/Universal_Frame_Rebar.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Rebar.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53380",
+            "sha1": "70a5822b2755a771e3cd901d0884ec4a3f6859c6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-02T07:44:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Rebar",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 293029,
+            "parentid": 0,
+            "timestamp": "2024-02-02T07:44:39Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "e789ec7b69222690d3794c62ac95829fa06569d2fd1987258356c2d382b50105",
+      "bytes": 2581
+    },
+    {
+      "requested_title": "File:Universal_Frame_Rebar_Connector.fcstd",
+      "local_filename": "d3d-pro-frame-rebar-connector.FCStd",
+      "page": {
+        "pageid": 53372,
+        "ns": 6,
+        "title": "File:Universal Frame Rebar Connector.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-08-18T06:04:39Z",
+            "user": "Alexa",
+            "size": 178999,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/9/9d/Universal_Frame_Rebar_Connector.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Rebar_Connector.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53372",
+            "sha1": "ad20e2809ceda86fd14ceaac45697ce3578b45e8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-18T06:04:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Rebar Connector",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 299868,
+            "parentid": 293025,
+            "timestamp": "2024-08-18T06:04:39Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "812b12360992aa582008913c1483845e918785037b2deb3a560921946379c904",
+      "bytes": 178999
+    },
+    {
+      "requested_title": "File:Universal_Frame_Rebar_Connector_Left.fcstd",
+      "local_filename": "d3d-pro-frame-rebar-connector-left.FCStd",
+      "page": {
+        "pageid": 53373,
+        "ns": 6,
+        "title": "File:Universal Frame Rebar Connector Left.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-08-18T06:05:02Z",
+            "user": "Alexa",
+            "size": 228870,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/bb/Universal_Frame_Rebar_Connector_Left.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Rebar_Connector_Left.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53373",
+            "sha1": "e41c31c96e264ba4bdf6ba051abb34bb563b0ce7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-18T06:05:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Rebar Connector Left",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 299869,
+            "parentid": 293026,
+            "timestamp": "2024-08-18T06:05:02Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "ee2180c77eeb6e63ceaa7ea7f3950d9b7ada7b77732c16e128ab3e9e39364348",
+      "bytes": 228870
+    },
+    {
+      "requested_title": "File:Universal_Frame_Rebar_Connector_Right.fcstd",
+      "local_filename": "d3d-pro-frame-rebar-connector-right.FCStd",
+      "page": {
+        "pageid": 53374,
+        "ns": 6,
+        "title": "File:Universal Frame Rebar Connector Right.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-08-18T06:05:19Z",
+            "user": "Alexa",
+            "size": 228495,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/b7/Universal_Frame_Rebar_Connector_Right.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Rebar_Connector_Right.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53374",
+            "sha1": "bb6085632777ca5d6233d7a28190655dea0f7c89",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-18T06:05:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Rebar Connector Right",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 299870,
+            "parentid": 293027,
+            "timestamp": "2024-08-18T06:05:19Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "a06c21a82c360496670a12bd9be0604ce996ed624fc35928b2049cb9c8326068",
+      "bytes": 228495
+    },
+    {
+      "requested_title": "File:Universal_Frame_Rebar_Mount.fcstd",
+      "local_filename": "d3d-pro-frame-rebar-mount.FCStd",
+      "page": {
+        "pageid": 53384,
+        "ns": 6,
+        "title": "File:Universal Frame Rebar Mount.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2024-02-03T05:15:03Z",
+            "user": "Alexa",
+            "size": 39436,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/1/10/Universal_Frame_Rebar_Mount.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Rebar_Mount.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53384",
+            "sha1": "497eac3849f4babfaab70c9e3d7e94be2ce6b131",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-03T05:15:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Rebar Mount",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 293040,
+            "parentid": 293039,
+            "timestamp": "2024-02-03T05:15:46Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "First upload is the complete parametric model."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "a34091e421c3b61091981517dca7aa4edca9040ba96a541afc3b0eb2e6f3d0e5",
+      "bytes": 39436
+    },
+    {
+      "requested_title": "File:Universal_Frame_Assembly.fcstd",
+      "local_filename": "d3d-mega-frame.FCStd",
+      "page": {
+        "pageid": 53026,
+        "ns": 6,
+        "title": "File:Universal Frame Assembly.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T19:23:43Z",
+            "user": "Alexa",
+            "size": 878250,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/80/Universal_Frame_Assembly.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Assembly.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53026",
+            "sha1": "b674e3930730a869590b25095f51adfee7d3ca8c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T19:23:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Assembly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290486,
+            "parentid": 290485,
+            "timestamp": "2023-11-18T19:23:43Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Original Assembly"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "11ee6323a66f36bae343e159ee16ec392902ed2078c318bb865fd24155319882",
+      "bytes": 878250
+    },
+    {
+      "requested_title": "File:Universal_Frame_Corner_Assembly.fcstd",
+      "local_filename": "d3d-mega-frame-corner.FCStd",
+      "page": {
+        "pageid": 53018,
+        "ns": 6,
+        "title": "File:Universal Frame Corner Assembly.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T19:22:19Z",
+            "user": "Alexa",
+            "size": 108157,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/f/fa/Universal_Frame_Corner_Assembly.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Corner_Assembly.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53018",
+            "sha1": "e78157d6e9fe411df44dc0332ccf8d6ed9944f51",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T19:22:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Corner Assembly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290484,
+            "parentid": 290481,
+            "timestamp": "2023-11-18T19:22:19Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Original assembly with all parts"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "31bacae55aac3f87992e8dce6f4c2d77d7ad515420fd0f1f8e7b2510b86ec047",
+      "bytes": 108157
+    },
+    {
+      "requested_title": "File:Universal_Frame_Left_Corner_Assembly.fcstd",
+      "local_filename": "d3d-mega-frame-corner-left.FCStd",
+      "page": {
+        "pageid": 53019,
+        "ns": 6,
+        "title": "File:Universal Frame Left Corner Assembly.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T19:20:57Z",
+            "user": "Alexa",
+            "size": 111735,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/b/b9/Universal_Frame_Left_Corner_Assembly.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Left_Corner_Assembly.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53019",
+            "sha1": "74200611fec26851b4e2b1265f3e7b720f5efbdb",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T19:20:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Left Corner Assembly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290482,
+            "parentid": 290469,
+            "timestamp": "2023-11-18T19:20:57Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Original assembly with all parts"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "cf160e61f6a80292506c67d4fef00539752ad68565a31e1abaf3708651e5486e",
+      "bytes": 111735
+    },
+    {
+      "requested_title": "File:Universal_Frame_Right_Corner_Assembly.fcstd",
+      "local_filename": "d3d-mega-frame-corner-right.FCStd",
+      "page": {
+        "pageid": 53020,
+        "ns": 6,
+        "title": "File:Universal Frame Right Corner Assembly.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T19:21:19Z",
+            "user": "Alexa",
+            "size": 115594,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/5/5b/Universal_Frame_Right_Corner_Assembly.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Right_Corner_Assembly.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53020",
+            "sha1": "affed215a909661f6a09826ad8665014db3e1f30",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T19:21:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Right Corner Assembly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290483,
+            "parentid": 290471,
+            "timestamp": "2023-11-18T19:21:19Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "af68576b208128b29a95f29e6ac55c8c57dd8583e1e32f9c65af7e61a6327f91",
+      "bytes": 115594
+    },
+    {
+      "requested_title": "File:Y_Axis_Carriage_Idler_Side.fcstd",
+      "local_filename": "d3d-mega-y-idler-carriage.FCStd",
+      "page": {
+        "pageid": 52264,
+        "ns": 6,
+        "title": "File:Y Axis Carriage Idler Side.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-07-08T04:34:09Z",
+            "user": "Alexa",
+            "size": 595505,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/7/77/Y_Axis_Carriage_Idler_Side.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Y_Axis_Carriage_Idler_Side.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=52264",
+            "sha1": "5c2dadfa7edac2c6c7d0b5476e18dd245566c6cb",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-08T04:34:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Y Axis Carriage Idler Side",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 285442,
+            "parentid": 0,
+            "timestamp": "2023-07-08T04:34:09Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "da10b065a67fcdf861d9da5eebe37f43b0db2a97343b2b95009f704a4f5f5497",
+      "bytes": 595505
+    },
+    {
+      "requested_title": "File:Angle_Iron_36in.fcstd",
+      "local_filename": "d3d-mega-frame-angle-iron.FCStd",
+      "page": {
+        "pageid": 53014,
+        "ns": 6,
+        "title": "File:Angle Iron 36in.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T01:03:11Z",
+            "user": "Alexa",
+            "size": 7338,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/3/37/Angle_Iron_36in.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Angle_Iron_36in.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53014",
+            "sha1": "dd7112110eaf6d064f49f7f60795f63094ad1740",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T01:03:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Angle Iron 36in",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290447,
+            "parentid": 0,
+            "timestamp": "2023-11-18T01:03:11Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "f0ddf32698bd0b5d0f22deedd86447e37a800dd55518eef15f0a02be20c6eaf9",
+      "bytes": 7338
+    },
+    {
+      "requested_title": "File:Rod_42.75in.FCStd",
+      "local_filename": "d3d-mega-axis-rod.FCStd",
+      "page": {
+        "pageid": 53027,
+        "ns": 6,
+        "title": "File:Rod 42.75in.FCStd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T20:10:16Z",
+            "user": "Alexa",
+            "size": 2576,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/3/38/Rod_42.75in.FCStd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Rod_42.75in.FCStd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53027",
+            "sha1": "9aefc27d5c8e6dd15c357e280f49d902760d9aa8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T20:10:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rod 42.75in",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290488,
+            "parentid": 0,
+            "timestamp": "2023-11-18T20:10:16Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "6b152d7d306c2dffc4078a3ed711640f57739f5698754b386d3591557efdbd37",
+      "bytes": 2576
+    },
+    {
+      "requested_title": "File:Universal_Axis_Belt_Peg.fcstd",
+      "local_filename": "d3d-mega-belt-peg.FCStd",
+      "page": {
+        "pageid": 53004,
+        "ns": 6,
+        "title": "File:Universal Axis Belt Peg.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T00:31:11Z",
+            "user": "Alexa",
+            "size": 48711,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/82/Universal_Axis_Belt_Peg.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Axis_Belt_Peg.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53004",
+            "sha1": "a5c2ca85e8b58633c7664a17df77522aa349959f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T00:31:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Axis Belt Peg",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290431,
+            "parentid": 0,
+            "timestamp": "2023-11-18T00:31:11Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "70150f9c287e573c1510d7d5ff0b61eca8f3e522fec837490de55cd945146984",
+      "bytes": 48711
+    },
+    {
+      "requested_title": "File:Universal_Frame_Angle_Iron_Connector.fcstd",
+      "local_filename": "d3d-mega-frame-angle-connector.FCStd",
+      "page": {
+        "pageid": 52256,
+        "ns": 6,
+        "title": "File:Universal Frame Angle Iron Connector.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T01:28:56Z",
+            "user": "Alexa",
+            "size": 90191,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/5/5c/Universal_Frame_Angle_Iron_Connector.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Angle_Iron_Connector.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=52256",
+            "sha1": "a3e66c2a2ce859bc35d6310da5454f9979fd086c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T01:28:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Angle Iron Connector",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290456,
+            "parentid": 285434,
+            "timestamp": "2023-11-18T01:28:56Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "98e1d2c9821b7f4a10b84782afd7222b575c94e4bac9164a995232b19ce45cb3",
+      "bytes": 90191
+    },
+    {
+      "requested_title": "File:Universal_Frame_Angle_Iron_Connector_Left.fcstd",
+      "local_filename": "d3d-mega-frame-angle-connector-left.FCStd",
+      "page": {
+        "pageid": 52257,
+        "ns": 6,
+        "title": "File:Universal Frame Angle Iron Connector Left.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-07-08T04:27:39Z",
+            "user": "Alexa",
+            "size": 80129,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/d/dc/Universal_Frame_Angle_Iron_Connector_Left.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Angle_Iron_Connector_Left.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=52257",
+            "sha1": "781ced81caefa9b35621aaa73c66f270bc139ac5",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-08T04:27:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Angle Iron Connector Left",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 285435,
+            "parentid": 0,
+            "timestamp": "2023-07-08T04:27:39Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "a7209baa67b8923ead64a04b89d658768eb8a9637d36dd89a0fe3f898859c4b5",
+      "bytes": 80129
+    },
+    {
+      "requested_title": "File:Universal_Frame_Angle_Iron_Connector_Right.fcstd",
+      "local_filename": "d3d-mega-frame-angle-connector-right.FCStd",
+      "page": {
+        "pageid": 52258,
+        "ns": 6,
+        "title": "File:Universal Frame Angle Iron Connector Right.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-11-18T01:26:51Z",
+            "user": "Alexa",
+            "size": 97824,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/6/6e/Universal_Frame_Angle_Iron_Connector_Right.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Frame_Angle_Iron_Connector_Right.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=52258",
+            "sha1": "a82acc55f25263f13438a5bbb8bd69845ae7fd61",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-18T01:26:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Universal Frame Angle Iron Connector Right",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 290455,
+            "parentid": 285436,
+            "timestamp": "2023-11-18T01:26:51Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": ""
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "343aaf68e13a303136bb42846e212965cc7ee75964c1cd54e8fd1a6a7041fa97",
+      "bytes": 97824
+    },
+    {
+      "requested_title": "File:Z_Axis_Bottom_Mount.fcstd",
+      "local_filename": "d3d-mega-z-bottom-mount.FCStd",
+      "page": {
+        "pageid": 53083,
+        "ns": 6,
+        "title": "File:Z Axis Bottom Mount.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-12-01T22:45:04Z",
+            "user": "Alexa",
+            "size": 32250,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/7/76/Z_Axis_Bottom_Mount.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Z_Axis_Bottom_Mount.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53083",
+            "sha1": "3823598e693709b4fad8d1fb53489261846e9fdf",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-12-01T22:45:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Z Axis Bottom Mount",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 291052,
+            "parentid": 291051,
+            "timestamp": "2023-12-01T22:45:04Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Full file with sketches"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "351fb1f2eed06d7cc04856b3e708e0402b398015f1e53d54a3d1a82093aba706",
+      "bytes": 32250
+    },
+    {
+      "requested_title": "File:Z_Axis_Top_Mount.fcstd",
+      "local_filename": "d3d-mega-z-top-mount.FCStd",
+      "page": {
+        "pageid": 53082,
+        "ns": 6,
+        "title": "File:Z Axis Top Mount.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2023-12-01T22:43:54Z",
+            "user": "Alexa",
+            "size": 30793,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/3/3a/Z_Axis_Top_Mount.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Z_Axis_Top_Mount.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=53082",
+            "sha1": "29fb79dabe0665175dbac4bafb178108ec0de6a8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-12-01T22:43:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Z Axis Top Mount",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 291050,
+            "parentid": 291049,
+            "timestamp": "2023-12-01T22:43:54Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Full file with sketches"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "dd42e4505b52dd67ff4cfd84ca47fdbe34422845ec2830a8d25e11c833a1f3d0",
+      "bytes": 30793
+    },
+    {
+      "requested_title": "File:D3DPlugCover.fcstd",
+      "local_filename": "universal-controller-plug-cover.FCStd",
+      "page": {
+        "pageid": 35889,
+        "ns": 6,
+        "title": "File:D3DPlugCover.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-05-22T15:02:09Z",
+            "user": "Wneal",
+            "size": 20840,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/8/82/D3DPlugCover.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3DPlugCover.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=35889",
+            "sha1": "39113db48b0994cdafe9cf71bf435868b8de0c2e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-22T15:02:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3DPlugCover",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 192186,
+            "parentid": 0,
+            "timestamp": "2019-05-22T15:02:09Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "Cover for D3D Electric Plug"
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "b7be2e685abd0f4bfc417adb3cde4f06f4b2bcc630514491ed609a634346ec33",
+      "bytes": 20840
+    },
+    {
+      "requested_title": "File:D3DPlugInner.fcstd",
+      "local_filename": "universal-controller-plug-inner.FCStd",
+      "page": {
+        "pageid": 35890,
+        "ns": 6,
+        "title": "File:D3DPlugInner.fcstd",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2019-05-29T23:53:03Z",
+            "user": "Marcin",
+            "size": 73736,
+            "width": 0,
+            "height": 0,
+            "url": "https://wiki.opensourceecology.org/images/e/eb/D3DPlugInner.fcstd",
+            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:D3DPlugInner.fcstd",
+            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=35890",
+            "sha1": "628f4ce655d0791992568bc31c08b6a7caf30d57",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-29T23:53:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "D3DPlugInner",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 192586,
+            "parentid": 192585,
+            "timestamp": "2019-05-29T23:53:43Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=Notes=\n*See small defect in '''18:53, 29 May 2019''' version. STL still prints ok.\n*Inner part of D3D electrical plug."
+              }
+            }
+          }
+        ]
+      },
+      "status": "downloaded",
+      "sha256": "6e4caae4b5b17753a49b82b5debdcd6af9804e8b52dc0488de2568ba27c8dc26",
+      "bytes": 73736
     }
   ],
   "pages": {
@@ -2506,6 +6146,66 @@
                   "contentmodel": "wikitext",
                   "contentformat": "text/x-wiki",
                   "*": "{{hint|Opens up quickly in FreeCAD 19, but FreeCAD 16 is too slow}} \n\n<gallery perrow=6>\n\nFile:D3D Mega v23.05.png|'''D3D Mega v.23.05 Assembly''' - FreeCAD -[https://github.com/AlexandriaLittle/D3D-Mega-v23.05 Github].\n\n</gallery>\n==Part Library==\n<gallery perrow=6>\nFile:Angle_Iron_36in.png|'''Angle Iron 36in''' - FreeCAD -[[File:Angle_Iron_36in.fcstd]]. \n\nFile:M6_Hex_Nut.png|'''M6 Hex Nut''' - FreeCAD -[[File:M6_Hex_Nut.fcstd]]. \n\nFile:M6x10_Set_Screw.png|'''M6x10 Set Screw''' - FreeCAD -[[File:M6x10_Set_Screw.fcstd]]. \n\nFile:Rod_42.75in.png|'''Rod 42.75in''' - FreeCAD -[[File:Rod_42.75in.FCStd]]. \n\nFile:Linear_Bearing_8mm.png|'''Linear Bearing 8mm''' - FreeCAD -[[File:Linear_Bearing_8mm.fcstd]]. \n\nFile:M6x16_Socket_Head_Screw.png|'''M6x16 Socket Head Screw.''' - FreeCAD -[[File:M6x16_Socket_Head_Screw.fcstd]]. \n\nFile:M3x25_Socket_Head_Screw.png|'''M3x25 Socket Head Screw''' - FreeCAD -[[File:M3x25_Socket_Head_Screw.fcstd]]. \n\nFile:M6x40_Socket_Head_Screw.png|'''M6x40 Socket Head Screw''' - FreeCAD -[[File:M6x40_Socket_Head_Screw.fcstd]]. \n\nFile:Universal_Frame_Angle_Iron_Connector.png|'''Universal Frame Angle Iron Connector''' - FreeCad -[[File:Universal_Frame_Angle_Iron_Connector.fcstd]].\n\nFile:Universal_Frame_Angle_Iron_Connector_Left.png|'''Universal Frame Angle Iron Connector Left Mount''' - FreeCad -[[File:Universal_Frame_Angle_Iron_Connector_Left.fcstd]].\n\nFile:Universal_Frame_Angle_Iron_Connector_Right.png|'''Universal Frame Angle Iron Connector Right Mount''' - FreeCad -[[File:Universal_Frame_Angle_Iron_Connector_Right.fcstd]].\n\nFile:Universal_Axis_Idler_Side.png|'''Universal Axis Idler Side''' - FreeCad - [[File:Universal_Axis_Idler_Side.fcstd]].\n\nFile:Universal_Axis_Motor_Side.png|'''Universal Axis Motor Side''' - FreeCad - [[File:Universal_Axis_Motor_Side.fcstd]].\n\nFile:Universal_Axis_Carriage.png|'''Universal Axis Carriage''' - FreeCad - [[File:Universal_Axis_Carriage.fcstd]].\n\nFile:Universal_Axis_Carriage_Closure.png|'''Universal Axis Carriage Closure''' - FreeCad - [[File:Universal_Axis_Carriage_Closure.fcstd]].\n\nFile:Universal_Axis_Belt_Peg.png|'''Universal Axis Belt Peg''' - FreeCad - [[File:Universal_Axis_Belt_Peg.fcstd]].\n\nFile:Universal_Axis_Belt_Pinch.png|'''Universal Axis Belt Pinch''' - FreeCad - [[File:Universal_Axis_Belt_Pinch.fcstd]].\n\nFile:Y_Axis_Carriage_Motor_Side.png|'''Y Axis Carriage Motor Side''' - FreeCad - [[File:Y_Axis_Carriage_Motor_Side.fcstd]].\n\nFile:Y_Axis_Carriage_Idler_Side.png|'''Y Axis Carriage Idler Side''' - FreeCad - [[File:Y_Axis_Carriage_Idler_Side.fcstd]].\n\nFile:Universal_Gearless_Extruder_Main.png|''' Universal Gearless Extruder Main''' - FreeCad - [[File:Universal_Gearless_Extruder_Main.fcstd]].\n\nFile:Universal_Gearless_Extruder_Tensioner.png|'''Universal Gearless Extruder Tensioner''' - FreeCad - [[File:Universal_Gearless_Extruder_Tensioner.fcstd]].\n\nFile:Nema_17_Stepper_Motor.png|'''Nema 17 Stepper Motor''' - FreeCad - [[File:Nema_17_Stepper_Motor.fcstd]].\n\nFile:Flanged_Bearing_M6x12x4.png|'''Flanged Bearing M6x12x4''' - FreeCad - [[File:Flanged_Bearing_M6x12x4.FCStd]].\n\nFile:Z_Axis_Top_Mount.png|'''Z Axis Top Mount''' - FreeCad - [[File:Z_Axis_Top_Mount.fcstd]].\n\nFile:Z_Axis_Bottom_Mount.png|'''Z Axis Bottom Mount''' - FreeCad - [[File:Z_Axis_Bottom_Mount.fcstd]].\n\nFile:.png|''' ''' - FreeCad - [[File:.fcstd]].\n</gallery>\n\n==Assemblies==\n<gallery perrow=6>\n\nFile:Universal_Frame_Corner_Assembly.png|'''Universal Frame Corner Assembly''' - FreeCad - [[File:Universal_Frame_Corner_Assembly.fcstd]].\n\nFile:Universal_Frame_Left_Corner_Assembly.png|'''Universal Frame Left Corner Assembly'''- FreeCad - [[File:Universal_Frame_Left_Corner_Assembly.fcstd]].\n\nFile:Universal_Frame_Right_Corner_Assembly.png|'''Universal Frame Right Corner Assembly'''- FreeCad - [[File:Universal_Frame_Right_Corner_Assembly.fcstd]].\n\t\nFile:Universal_Frame_Assembly.png|'''Universal Frame Assembly'''- FreeCad - [[File:Universal_Frame_Assembly.fcstd]].\n\nFile:Universal_Axis_Assembly.png|'''Universal Axis Assembly'''- FreeCad - [[File:Universal_Axis_Assembly.fcstd]].\n\nFile:.png|'''- FreeCad - [[File:.fcstd]].\n\nFile:.png|'''- FreeCad - [[File:.fcstd]].\n</gallery>\n\n= Links =\n\n[[D3D Mega v23.05]]"
+                }
+              }
+            }
+          ]
+        },
+        "28700": {
+          "pageid": 28700,
+          "ns": 0,
+          "title": "D3D Part Library",
+          "revisions": [
+            {
+              "revid": 322917,
+              "parentid": 237778,
+              "user": "DarrylAlexander",
+              "timestamp": "2026-04-10T14:22:31Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "{{RightTOC}}\n[[File:OSE-D3D-printer-infographic-v1-3b.jpg|500px|D3D 3d Printer Infographic. By Jean-Baptiste Vervaeck.]]\n\n=3D Printer Part Library=\n{{Hint|Newest part library is at [[D3D v19.06]]}}\n\n<gallery perrow=6>\nFile:D3D_frame_assembled_16inch.jpeg|D3D frame 16\": [[File:D3D_frame_assembled_16_inch.FCStd]] Note: 2\" width of metal. Should be updated to 1.5\" width. (4/16)\n\nFile:Motorside.jpg|[[File:check.png]]'''[10] Motor Side of Axis''' - 221k - FreeCAD -[[File:Universal_axis_motor_side.fcstd]]. STL - [[File:Universal axis motor side.stl]]\n\nFile:carriageCAD.jpg|[[File:check.png]]'''[10] Carriage Side''' - 552k - FreeCAD - [[File:Universal_axis_carriage_side.fcstd]]. STL - [[File:Universal_axis_carriage_side.stl]] \n\nFile:idlershort.jpg|[[File:check.png]]'''[10] Short Idler Side''' - 75k - FreeCAD - [[File:Universal_Axis_Idler_Side_short_version.fcstd]]. STL - [[File:Universal_Axis_Idler_Side_short_version.stl]]. \n\nFile:peg85.jpg|[[File:check.png]]'''[10] Belt Holding Peg''' - FreeCAD original size - [[File:peg_8mm_rods.fcstd]]. STL at 85% size, works well - [[File:peg_8mm_rods.stl]]\n\nFile:chain.jpg|[[File:check.png]]'''[2] beginning + [1] end piece + [12] springs of Cable Chain''' - 4 STLs in a zip file - [[File:D3dcablechain.zip]]. \n\nfile:link.jpg|[[File:check.png]]'''[44] Cable Chain Main Link''' - need 44 of these for D3D 16\". [[File:link.fcstd]]. STL - [[File:link.stl]]\n\nFile:chain.jpg|[[File:check.png]]'''Beginning Cable Piece'''  - [[File:D3dcablechain_beginning.stl]]. \n\nFile:chain.jpg|[[File:check.png]]'''End Cable Piece'''  - [[File:d3dcablechain_end.fcstd]]. [[File:D3dcablechain_end.stl]]. \n\n\nFile:endstopholder2.png|'''Endstop holder.'''  - [[File:endstopholder2.fcstd]]. [[File:endstopholder2.stl]]. See [[Open Source Endstop Holder]]\n\nFile:fanholder.png|[[File:check.png]]Fan holder for OSE extruder. Download - [[File:fanholder.fcstd]]. STL - [[File:fanholder.stl]]\n\nFile:extrudersensorholder.png|[[File:titanaeromarcin.fcstd]]  Marcin's Titan Aero sensor holder. STL - [[File:titanaeromarcin.stl]].\n\nFile:spoolholderjoint.jpg|[[File:check.png]]'''Spool Holder.''' File: [[File:spoolholder.stl]] Link for more types of these joints - [https://www.thingiverse.com/thing:2300366]\n\n\nOther:\n\nFile:idlerlong.jpg|[[File:check.png]]'''[0] Long Idler Side''' - 96k - FreeCAD - [[File:Universal_axis_idler_side.fcstd]]. STL - [[File:Universal_Axis_Idler_Side_long.stl]]. \n\nFile:endstop.jpg|'''Endstop.''' - FreeCAD - [[File:D3D End Stop Switch.fcstd]]\n\nFile:d3dframe_freecad.jpg|'''Frame''' - FreeCAD -[[File:d3dframe.fcstd]]. STL - not 3d printer. Another version will be 3D printed.\n\nFile:yaxispartcount.jpg|'''Right Y Axis''' - FreeCAD - [[File:D3D_Right_Y_Axis.fcstd]]. \n\nFile:M6x18-screw.png|'''M6x18 Axis Hex Bolt''' - FreeCAD - [[File:m6x18.fcstd]]. '''Marcin plz confirm'' \n\nFile:m6x30.jpg|[[File:check.png]]'''M6x30 Axis Hex Bolt''' - FreeCAD - [[File:m6x30.fcstd]]. 30 mm version connecting X axis to Y axis. '''EDITED after Marcin's confirmation'''\n\nFile:Axis hex nut.jpeg|'''Axis Hex Nut''' - FreeCAD - [[File:Axis hex nut freecad.fcstd]].\n\nFile:Neodymium magnet.jpeg|'''Magnet''' - FreeCAD - [[File:Neodymium magnet freecad.fcstd]]. ''' Magnet updated to 12mm\u00d73mm\n\nFile:idlerbearing.jpg|[[File:check.png]]'''Flanged Bearing''' - goes on the idler 3D printed piece.  FreeCAD - [[File:pulley.fcstd]]. \n\n-----------------------------------------------------------------------------\nFile:extender.jpg|[[File:check.png]]'''Flanged Bearing''' - goes on the idler 3D printed piece.  FreeCAD - [[File:pulley.fcstd]]. \n\n\nFile:Carriage linear bearing.jpeg|[[File:check.png]]'''Carriage Linear Bearing''' - FreeCAD - [[File:Carriage linear bearing freecad.fcstd]] [[File:Carriage linear bearing.stl]]\n\nFile:Nema 17 stepper motor.jpeg|[[File:check.png]]'''Nema 17 Stepper Motor''' - FreeCAD - [[File:Nema 17 stepper motor freecad.fcstd]].\n\n\nFile:8mm belt x axis.jpeg|'''X Axis Belt''' - FreeCAD - [[File:8mm belt x axis freecad.fcstd]]. '''Belt needs to be 6 mm wide, 2mm pitch (GT2 belt)'''\n\nFile:previewfilename.jpg|'''Part name''' - FreeCAD - [[File:freecadfilename.fcstd]].\n\nFile:GT2_pulley.png|'''GT2 Pulley''' Freecad - [[File:GT2_pulley.fcstd]] [[File:GT2 pulley.stl]].\n\nFile:3drintedpulley.jpg|'''3D Printed Pulley + 3D Printed LinearBearing''' These are not the same as the files above. FreeCAD - [[File:3dppulley.stl]]. [[File:3dlinbearing.stl]]\n\n\n\n</gallery>\n\n==Deprecated==\n<gallery perrow=6>\nFile:endstopholder.jpg|[[File:check.png]] '''[2] Endstop Holder. Used prior to [[D3D v19.02]]''' [[File:D3D_End_stop_interface.fcstd]] \u00bd cube bumps, [[File:D3D_End_stop_interface.stl]].\n\nFile:extruderholder.jpg|[[File:check.png]] '''[1] D3D Extruder Holder.''' [[File:Motor interface.fcstd]] , [[File:Motor interface.stl]]. Notes: used prior to Prusa i3 mk2 extruder and Titan Aero.\n\nFile:sensholder.jpg|[[File:check.png]]'''Sensor Holder.''' - Generated in [[BlocksCAD]]. STL - [[File:sensholder.stl]] [[File:D3D Extruder Z Sensor Holder.fcstd]]\n</gallery>\n\n=Introduction=\nConditions of satisfaction for complete CAD for a given project means that we have a complete part library:\n*'''Parts''' - for building Modules, for producing Fabrication Drawings\n*'''Modules''' - Made of multiple parts, these are sub-assemblies of the Final Assemlby. These are used for Exploded Part Animations, Language Agnostic Instructionals (LAIs), and other work.\n*'''Final Assembly''' - The completed build. for Exploded Part Animations, LAIs. Note that the Final Assembly may have to use Simplified Assets in some cases to remain workable\n*'''Simplified Assets''': Parts, Modules, Assemblies - these are versions with details removed. Some may be grouped to facilitate handling. In some cases they are drawn from scratch as only abstract, blocky models - to save significantly on file size.\n*'''File Size Requirements''' - all assets meet File Size Requirements for that particular asset type. Files can't be so large that FreeCAD can't open them or work with them effectively. \n*'''File Organization''' - Spreadsheet of all Assets (both Simlified and Complete assets) is available\n*'''Construction Best Practices''' - procedures for effective part building in FreeCAD are followed for each file.\n*'''File Build Documentation''' - Each file is documented for how to create that file, so novices can get up to speed in making modifications. A short video with voiceover is the best way to document a part build. This is important because this creates design literacy in the general populace.\n\n=5/16\" or 8 mm Rod Version=\n\n=D3D 16\" Version=\n{{Hint|Once all the parts here are stable, we will create a FreeCAD D3D Workbench which includes a drag-and-drop of every part within FreeCAD}}\n=Part Index=\nSee [[D3D Integration]], [[Emmanouil Log]], [[Jose Log]], [[Cedric Log]] for all the source files, and [[D3D_Instructional_videos_for_April,_29th,2017_Workshop]] for exploded part animations, and [[D3D Language Agnostic Instructionals]] for further documentation.\n\nIndex:\n\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1M2w62M2R3VroZmcR0L6eSjr3apw92zMDun4ZXwcj1Zo/pubhtml?widget=true&amp;headers=false\" height=500 width=800></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1M2w62M2R3VroZmcR0L6eSjr3apw92zMDun4ZXwcj1Zo/edit#gid=0 edit]\n\nSmall version for small machines such as 3D printer, small laser cutter, and CNC circuit mill\n\n=Assembly Index=\n\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1Pp0usXthLFDFZHVzcIYodTiYgx4IRWtfv3cv652prfw/pubhtml?widget=true&amp;headers=false\" height=400 width=800></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1Pp0usXthLFDFZHVzcIYodTiYgx4IRWtfv3cv652prfw/edit#gid=0 edit]\n\n\n\n=Simplified Modules - For Use in Modeling=\nTODO: ADD SHORT IDLER VERSIONS OF EACH\n<gallery perrow=6>\nFile:D3D_circuit_mill_X_axis.jpeg|Single x axis: [[File:D3D Circuit Mill X Axis.fcstd]]\n\nFile:D3D_circuit_mill_Y_axis.jpeg|Single y axis: [[File:D3D Circuit Mill Y Axis.fcstd]]\n\nFile:D3D_circuit_mill_Z_axis.jpeg|Single z axis: [[File:D3D Circuit Mill Z Axis.fcstd]]\n\nFile:simplecarriage.png|Simplified carriage: [[File:Universal_axis_carriage_side.fcstd]]. (This one is in the spreadsheet above)\n\n</gallery>\n\n=D3D 13\"=\n[[File:downholder.stl]]. [[File:Downholder.fcstd]].\n\n=Subparts=\n<gallery>\nFile:20 tooth pulley.jpeg|'''20 Tooth Timing Pulley''' - FreeCAD - [[File:20 tooth pulley freecad.fcstd]]. This is an extruder driver gear, not 20 tooth pulley. See [[D3D BOM]] 2 Week BOM for the correct part.\n</gallery>\n\n==Extruder==\n\nSee [[D3D Extruder]]\n\n=D3D Mini=\n<gallery perrow=6>\nFile:topExtrudermount.jpg|'''Top extruder Mount''' - FreeCAD - [[File:D3D Mini Sub-Assembly Extruder Top Mount.fcstd]]. STL -  [[File:miniexthold.stl]]\n\n</gallery>\n\n=Deprecated=\n<gallery perrow=6>\n\nFile:OSE-D3D-printer-infographic-v1-3b.jpg|'''Motor Side, short''' - [[File:Universal Axis Motor Side short version.fcstd]].\n\nFile:Idler side printed axis half.jpeg|'''Idler Side Axis Full Size''' - FreeCAD - [[File:Idler side printed axis half freecad.fcstd]]. STL - [[File:Idler side printed axis half freecad.stl]].'''This probably needs to be converted to the file from Manolis Log with a version history?'''\n\nFile:frameext.jpg|'''Frame Extender''' - FreeCAD by [[Emmanouil Log]] - [[File:D3D Axis Extension.fcstd]]. STL - [[File:D3D_Axis_Extension.stl]] . Extender does not work well, as it is difficult to make it parallel to frame side.  \n\n\n</gallery>\n\n=Bigger Pictures=\n[[File:yaxispartcount.jpg]]\n\n=See Also=\n* [[D3D Extruder]]\n\n[[Category:D3D]]\n[[category:3D Printer]]\n[[Category:Part Library]]"
+                }
+              }
+            }
+          ]
+        },
+        "53371": {
+          "pageid": 53371,
+          "ns": 0,
+          "title": "D3D Pro v23.12 3D CAD",
+          "revisions": [
+            {
+              "revid": 293213,
+              "parentid": 293210,
+              "user": "Eric",
+              "timestamp": "2024-02-11T21:45:08Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "==Naming conventions==\nFollowing steps at [[FreeCAD BOM Generator]] to set up a naming scheme for the printer. There are over 300 individual parts in this printer and every one of them will eventually have a place here on the wiki. Proper part organization is key!\n\n===Prefixes===\n* UF - Universal Frame\n* UC - Universal Controller\n* UE - Universal Extruder\n* HB - Heated Bed\n* FH - Filament Holder\n* X1 - X Axis\n* Y1 - Y1 Axis\n* Y2 - Y2 Axis\n* Z1 - Z1 Axis\n* Z2 - Z2 Axis\n\n===Names===\nPart names should follow these rules:\n* Names are all one word followed by a unique number\n* Use CamelCase writing (capitalize each word for better readability)\n* Measurements are all in mm\n* Prefix + Part Type + Size (screw size, LxWxH, etc) + other important distinctions + SPACE + Unique number\n\nExamples:\nA screw in the extruder could be named UECapScrewM3x20 001\nThe top plate in the heated bed could be named HBSteelPlate220x220x3.175 001\n\n\n\n==Part Library==\n<gallery perrow=6>\nFile:D3D_Pro_v23.12_Assembly.png|'''D3D Pro v23.12 Assembly''' - FreeCad - Github [https://github.com/AlexandriaLittle/D3D-Pro-v23.12/blob/main/D3D%20Pro%20v23.12%20Assembly.fcstd]. [https://github.com/AlexandriaLittle/D3D-Pro-v23.12/tree/main].\n</gallery>\n\n\n===Fasteners===\n<gallery perrow=6>\n\nFile:M3x25_Socket_Head_Screw.png|'''M3x25 Socket Head Screw''' - FreeCAD -[[File:M3x25_Socket_Head_Screw.fcstd]]. \n\nFile:M6_Hex_Nut.png|'''M6 Hex Nut''' - FreeCAD -[[File:M6_Hex_Nut.fcstd]]. \n\nFile:M6x10_Set_Screw.png|'''M6x10 Set Screw''' - FreeCAD -[[File:M6x10_Set_Screw.fcstd]]. \n\nFile:M6x16_Socket_Head_Screw.png|'''M6x16 Socket Head Screw.''' - FreeCAD -[[File:M6x16_Socket_Head_Screw.fcstd]]. \n\nFile:M6x40_Socket_Head_Screw.png|'''M6x40 Socket Head Screw''' - FreeCAD -[[File:M6x40_Socket_Head_Screw.fcstd]]. \n\n</gallery>\n\n===Universal Frame===\n====Parts====\n\n<gallery perrow=6>\nFile:Universal_Frame_Rebar_Connector.png|'''Universal Frame Rebar Connector''' - FreeCad - [[File:Universal_Frame_Rebar_Connector.fcstd]].\n\nFile:Universal_Frame_Rebar_Connector_Left.png|'''Universal Frame Rebar Connector Left''' - FreeCad - [[File:Universal_Frame_Rebar_Connector_Left.fcstd]].\n\nFile:Universal_Frame_Rebar_Connector_Right.png|'''Universal Frame Rebar Connector Right''' - FreeCad - [[File:Universal_Frame_Rebar_Connector_Right.fcstd]].\n\nFile:Universal_Frame_Rebar_Mount.png|'''Universal Frame Rebar Mount''' - FreeCad - [[File:Universal_Frame_Rebar_Mount.fcstd]].\n\nFile:Rebar_12.2mmx300mm.png|'''Universal Frame Rebar''' - FreeCad - [[File:Universal_Frame_Rebar.fcstd]].\n</gallery>\n\n====Modules====\n<gallery perrow=6>\nFile:D3D_Pro_v23.12_Universal_Frame_Assembly.png|'''D3D Pro v23.12 Universal Frame Assembly''' - FreeCad - [[File:D3D_Pro_v23.12_Universal_Frame_Assembly.fcstd]].\n</gallery>\n\n===Universal Axis===\n====Parts====\n====Modules====\n\n\n===Universal Controller===\n====Parts====\n====Modules====\n\n\n===Universal Gearless Extruder===\n====Parts====\n====Modules====\n<gallery perrow=6>\nFile:D3D_Pro_v23.12_Universal_Gearless_Extruder.png|'''D3D Pro v23.12 Universal Gearless Extruder''' - FreeCad - [[File:D3D_Pro_v23.12_Universal_Gearless_Extruder.fcstd]].\n</gallery>\n\n===Heated Bed===\n====Parts====\n====Modules====\n\n\n\n<nowiki>\nItem Template: \n\nFile:.png|''' ''' - FreeCad - [[File:.fcstd]].\n\n\n\nGallery Template:\n\n<gallery perrow=6>\n\n</gallery>\n</nowiki>\n\n==See Also==\n[[D3D Pro v23.12]]\n\n[[Category: D3D]] [[Category: D3D Pro v23.12]]"
+                }
+              }
+            }
+          ]
+        },
+        "47486": {
+          "pageid": 47486,
+          "ns": 0,
+          "title": "D3D Universal v21.06 3D CAD",
+          "revisions": [
+            {
+              "revid": 279153,
+              "parentid": 279152,
+              "user": "Marcin",
+              "timestamp": "2023-01-10T16:34:15Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "{{Hint| Change from [[D3D Universal 2]] is integrating the Z motor piece into base and splitting base into 3 parts for printability on another D3D Universal. Files include a one-piece base that still needs a 12\" bed for printing, but this is broken into 2 pieces in the next files. See FreeCAD by [[Vincenzo]]}}\n\n*Complete as one piece - [[File:baseonepiece.fcstd]]\n*Main body of base - [[File:mainbodyofbase.fcstd]]\n*Upper part - [[File:upperpartofbase.fcstd]] - controller side\n*Lower part - [[File:lowerpartofbase.fcstd]] - with non-integrated Z axis\n*No arms - just bases \n*Modified one piece - [[File:basemodifiedonepiece.fcstd]]\n\n==Part Library - D3D Universal 3==\n\n'''Visual History:''' \n\n\n[[File:D3D_Universal_3_v.21.06.png|100px]][[File:uni3mainassy2.png|100px]][[File:uni3mainassy.png|100px]][[File:uni2basepart3.png|100px]][[File:uni2basepart2.png|100px]][[File:uni2idlerbasetrimmed.png|100px]][[File:uni2idlerbase.png|100px]][[File:uni2motorbase.png|100px]]\n\n\n'''Gallery:'''\n\n<gallery perrow=6>\n\nendclosure.png|'''End closure''' - FreeCAD - [[File:endclosure.fcstd]] - STL - [[File:endclosure.stl]]\n\n\nuni3mainassy2.png|'''Main base assembly''' - FreeCAD - [[File:uni3mainassy.fcstd]] - STL - [[File:uni3mainassy.stl]]\n\nuni3mainassy.png|'''Part 1 assembly with motorpiece.''' - FreeCAD - [[File:basewithmotorside.fcstd]] - STL - [[File:uni2basepart1.stl]]\n\nuni2basepart3.png|'''Universal 3 Controller Part of Base''' - FreeCAD - [[File:Upperpartofbase.fcstd]] - STL - [[File:uni2basepart2.stl]]\n\nuni2idlerbase.png|'''Universal 3 Idler Base''' - FreeCAD - [[File:uni2idlerbase.fcstd]] - STL - [[File:uni2idlerbase.stl]]\n\nuni2motorbase.png|'''Universal 3 Motor Base''' - FreeCAD - [[File:uni2motorbase.fcstd]] - STL - [[File:uni2motorbase.stl]]\n\n</gallery>\n\n<gallery perrow=6>\n\nFile:D3D_Universal_3_v.21.06.png| '''D3D Universal 3 Assembly.''' [[File:D3D Universal 3 v.21.06 Link.FCStd]]. Full file on Gitlab - [https://gitlab.com/calligarov/d3d-universal-3-v21.06/-/blob/main/D3D%20Universal%203%20v.21.06.FCStd]\n\nFile:universal2assy8.png|'''D3D Universal v2 Assembly.''' [[File:universal2assy.fcstd]]. Full file on Gitlab - [https://gitlab.com/marcin_ose/d3d-universal-v2/-/blob/master/uni_remake.fcstd]\n\nFile:New spoolholder.png| '''D3D Universal Rework Spool Holder '''- FreeCAD - [[File:D3D Universal Spool Holder.fcstd]]. STL - [[File:D3D Universal Spool Holder.stl]]\n\nFile:bedclamp2.png|Bed clamp. [[File:bedclamp.fcstd]]. STL - [[File:bedclamp.stl]] \n\nFile:beltpinch6.png|'''Beltpinch.''' [[File:beltpinch.fcstd]]. STL: [[File:beltpinch.stl]]\n\nFile:newbeltpeg4.png|'''New belt peg.''' [[File:newbeltpeg.fcstd]]. STL: [[File:newbeltpeg.stl]]\n\nFile:uni2bedmountcarriage4.png|'''D3D Universal 2 bed mount carriage.''' [[File:uni2bedmountcarriage.fcstd]]. STL: [[File:uni2bedemountcarriage.stl]]. Update with set screw correction - Gitlab - [https://gitlab.com/marcin_ose/d3d-universal-v2/-/blob/master/update_bed_carriage.fcstd]\n\nFile:ztox_Complete.png|'''D3D Universal Z to X Carriage.''' Overall: [[File:ztox.fcstd]] initial, and [https://gitlab.com/marcin_ose/d3d-universal-v2/-/blob/master/z_to_x.fcstd Gitlab final].  Carriage part - [[File:ztox_Carriage.fcstd]]. Motor part - [[File:ztox_Motor.fcstd]]. STL - [[File:ztox.stl]]\n\nFile:newclosure.png|'''Carriage closure.''' [[File:carraigeclosure.fcstd]]. STL - [[File:carriageclosure.stl]] \n\nFile:carriageholeswidened.png|Simplified Universal Axis carriage: [[File:simplified_carriage_side.fcstd]]. STL - [[File:Simplified_carriage_side.stl]] \n\nFile:idlerplugged.png|'''One piece idler.''' - FreeCAD -[[File:newidler.fcstd]]. STL - [[File:newidler.stl]]\n\nFile:bespacer.png|'''Bed spacer.''' File: [[File:bedspacer.fcstd]] [[File:bedspacer.stl]]\n\nFile:updatedmotor.png|'''Simplified Universal Axis Motor Side''' - FreeCAD -[[File:simplified_motor_side.fcstd]]. Full size at Gitlab - [https://gitlab.com/marcin_ose/universal-axis-2/-/blob/master/new_motor_piece.fcstd]. STL - [[File:simplified motor side.stl]]\n\nFile:LCDmountupdatechamf.png|'''LCD Mount.''' [[File:lcdmount.fcstd]]. STL  - [[File:lcdmount.stl]]. \n\nFile:autoparallelredone.png|'''Auto parallel piece.''' Can be used on Y for auto parallel, Z for equal bottoming. And for holding endstops. File: [[File:autoparallel.fcstd]] [[File:autoparallel.stl]]\n\nFile:remakeelectronics.png|'''D3D Universal electronics.''' [[File:unielectronics.fcstd]]. \n\nFile:remakezaxis.png|'''D3D Universal Z axis.''' [[File:unizaxis.fcstd]]. \n\nFile:remakeyaxis.png|'''D3D Unviersal Y axis.''' [[File:uniyaxis.fcstd]]. \n\nFile:remakexaxis.png|'''D3D Universal X axis.''' [[File:unixaxis.fcstd]]. \n\nFile:endstop.jpg|'''Endstop.''' - FreeCAD - [[File:D3D End Stop Switch.fcstd]].\n\nFile:ScrewM6x18.png| '''Screw M6x18''' [[File:ScrewM6x18.FCStd]].\n\nFile:SetScrewM6x10.png| '''Set Screw M6x10''' [[File:SetScrewM6x10.FCStd]].\n\nFile:R7SLampHolder.png| '''Lamp holder''' for R7S halogen lamps [[File:R7SLampHolder.FCStd]].\n\nFile:ScrewM3x25.png| '''Screw M3x25''' [[File:ScrewM3x25.FCStd]].\n\nFile:R7SLamp.png| '''R7S Halogen lamp''' [[File:R7SLamp.FCStd]].\n\nFile:ScrewM6x25.png| '''Screw M6x25''' [[File:ScrewM6x25.FCStd]].\n\nFile:NutM6.png| '''Nut M6''' [[File:NutM6.FCStd]].\n\nFile:ScrewM3x8.png| '''Screw M3x8''' [[File:ScrewM3x8.FCStd]].\n\nFile:ScrewM3x18.png| '''Screw M3x18''' [[File:ScrewM3x18.FCStd]].\n\nFile:ScrewM3x30.png| '''Screw M3x30''' [[File:ScrewM3x30.FCStd]].\n\nFile:SelfTappingScrewM3x13.png| '''Self Tapping Screw M2.9x13''' [[File:SelfTappingScrewM3x13.FCStd]].\n\nFile:ScrewM4x30.png| '''Screw M4x30''' [[File:ScrewM4x30.FCStd]].\n\nFile:D3DUniversal3WoodenBase.png| '''Wooden Base''' [[File:D3DUniversal3WoodenBase.fcstd]].\n\nFile:LowerBedPlate.png| '''Lower Bed Plate''' [[File:LowerBedPlate.FCStd]].\n\nFile:EMTConduit.png| '''EMT Conduit''' for Heated Bed [[File:EMTConduit.fcstd]].\n\nFile:BedRod.png| '''Bed Holding Rod''' [[File:BedRod.fcstd]].\n\nFile:YAxisRod.png| '''Y Axis Rod''' [[File:YAxisRod.fcstd]].\n\nFile:Pulley.png| '''GT2 Belt Pulley''', 20 teeth, 6mm wide, 5mm bore [[File:Pulley.fcstd]].\n\nFile:XZAxisRod.png| '''X Axis''' and '''Z Axis Rod''' [[File:XZAxisRod.fcstd]].\n\nFile:SpoolRod.png| '''Spool Holding Rod''' [[File:SpoolRod.fcstd]].\n\nFile:RJ4JP 01 08LinearBearings.png| '''RJ4JP-01-08 Linear Bearings''' [[File:RJ4JP-01-08LinearBearings.fcstd]].\n\nFile:MF126ZZBearings.png| '''MF126ZZ Bearings''' [[File:MF126ZZBearings.fcstd]].\n\nFile:YBelt.png| '''Y Axis Belt''' [[File:YBelt.FCStd]].\n\nFile:D3DUniversal3CarbonFiberStrip.png| '''Carbon Fiber Strip''' [[File:D3DUniversal3CarbonFiberStrip.FCStd]].\n\nFile:D3DUniversal3CarbonFiberBlanket.png| '''Carbon Fiber Blanket''' [[File:D3DUniversal3CarbonFiberBlanket.FCStd]].\n\nFile:PEISurface.png| '''PEI Printing Surface''' [[File:PEISurface.fcstd]].\n\nFile:DoubleSidedTape.png| '''Double Sided Adhesive Tape''' [[File:DoubleSidedTape.fcstd]].\n\nFile:UpperBedPlate.png| '''Upper Bed Plate''' [[File:UpperBedPlate.FCStd]].\n\nFile:XZBelt.png| '''X Axis''' and '''Z Axis Belt''' [[File:XZBelt.FCStd]]\n\n</gallery>\n\n==Extruder==\nFrom [[D3D_Universal_3D_CAD#Printer_Extruder_-_Universal_Gearless_Extruder]]. Missing: Volcano nozzle.\n\n<gallery perrow=6>\n\nFile:Finalextruder.png|'''Extruder assembly''' - Gitlab - [https://gitlab.com/marcin_ose/d3d-universal/blob/master/SimpleExtruder.FCStd]. FreeCAD - [[File:simpleextruderassy.fcstd]]\n\nFile:mainextruderpart.png|'''Main extruder part.''' - Gitlab - [https://gitlab.com/marcin_ose/d3d-universal/blob/master/ExtruderMotorBracket.FCStd]. FreeCAD - [[File:mainextruderpart.fcstd]]. STL - [[File:extruder_main.stl]]\n\nFile:ExtrCoolSensPltr.png|'''Extruder Active Cooling with Sensor Mount + Plotter Mount''' [[File:ExtrCoolSensPlt.fcstd]]. STL - Cooling/Sensor/Plotter Mount - [[File:ExtrCoolSensPlt.stl]]\n\nFile:tensioner.png|'''Spring tensioner''' -[[File:SpringTensioner.FCStd]]. STL - [[File:Tensioner.stl]]\n\nFile:extruderspring.png|Extruder Spring for [[Simple Extruder]]. Buy + spec - [https://www.mcmaster.com/94125k616]. FreeCAD file - [[File:extruderspring.fcstd]]\n\nFile:HeatSinkJig.png|'''Jig to cut the heat sink''' -[[File:HeaterSinkJig.FCStd]]\n\nFile:fixedsink.png|'''heat sink''' -[[File:HeatSink.FCStd]]. Technical drawing - [[File:Heatsinktechdraw.FCSTD]]\n\nFile:Heatsinktechdraw.jpg|'''heat sink''' - Technical drawing.\n\n\nFile:volcanoheaterblock.png|'''Volcano heater block'''. [[File:volcanoheaterblock.fcstd]].\nFile:5015blower.jpg|[[File:5015blower.fcstd]] '''5015 Blower''' - positionally correct for D3D Universal.\n\nFile:8mmsensor.jpg|8 mm sensor. Download - [[File:8mmsensor.fcstd]]\n\nFile:608Bearing.png|608 skateboard 8x22x7 mm Bearing. Download - [[File:608Bearing.FCStd]]\n\nFile:40x10fan.png|'''40x10mm fan''' [[File:40x10fan.fcstd]] \n\nFile:steppermotor.png| '''Stepper Motor'''[[File:steppermotor.fcstd]]\n\nFile:steppermotor2.png| '''Stepper Motor from Faceplate'''[[File:Nema17face.fcstd]]\n\nFile:drivegear.png| '''Drive Gear'''[[File:drivegear.fcstd]]\n\nFile:3heatbreak.png| '''3 mm heat break.'''[[File:3heatbreak.fcstd]]. Re-Source - [https://gitlab.com/marcin_ose/titan-aero-cad/blob/master/Titan_Aero_Mirrored.fcstd]\n\nFile:heatsink.png| '''4040 heatsink.'''[[File:heatsink.fcstd]]\n\n</gallery>\n\n=Links=\n*[[D3D Universal v21.06]]\n\n[[Category: D3D]]"
                 }
               }
             }
@@ -2651,6 +6351,26 @@
             }
           ]
         },
+        "31388": {
+          "pageid": 31388,
+          "ns": 0,
+          "title": "Power Cube v18.01",
+          "revisions": [
+            {
+              "revid": 175503,
+              "parentid": 175502,
+              "user": "AbeAnderson",
+              "timestamp": "2018-07-24T19:33:12Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "=Concept=\nPower Cube v18.01 is designed as the [[LifeTrac v17.10]] auxiliary power source. There are two types of power cubes for LT 17.10. First, is the main PC with a large tank and then this smaller Auxiliary PC which is connected to the Main tank on [[Power Cube v17.11]] by hoses in order to increase power modularity.\n\n=Working Documents=\n==Development Spreadsheet==\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vSft01UPb5fEBW6RAJolG6KDL16-d23ntm2nxP_T-_1g5uzmYvoawlEjWF7rrKuPUivy7nDhjSTtUVC/pubhtml?widget=true&amp;headers=false\" width=\"540\" height=\"480\"></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1Y3mnDo3gNi2-OrdrrmILmlIr6i0l6xJOi-jZsefcEu0/edit#gid=1 edit]\n\n<html><iframe width=\"700\" height=\"370\" src=\"https://osedev.org/graph/weekly/burndown/Power%20Cube%20v18?start=3/11/2018\"></iframe></html>\n\n==Research and Development==\n==Bill Of Materials==\n*BOM - https://docs.google.com/spreadsheets/d/1Mn-gLtyFIvPSJoTa2MrcucyJWfvXI-Rn-r-vA5UjXLc/edit#gid=1327173174\n===VBOM===\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vSSiNwHkBny4np8_FjUZX_Y9bMjnCJHIQpoMEp3h2oHgjfpVuserI4RWXzryfhg_FWQWRU2El8LzVAg/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"299\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1JAJVo08fn_JM10XkAiXRJlDSApTchUWRJcKrTGJEUi0/edit#slide=id.g2445af3d00_2_11 edit]\n\n\n===BOM===\n<html><iframe width=\"700\" height=\"370\" src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTzzrTMSgKZ0c7IwVJDJcaaNgKeYqwa03LirJyLsm7AiB5Zb9-KNBtVQyqZSPL-nlKFof-cAVBd09Il/pubhtml?widget=true&amp;headers=false\"></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1xG62MDsPZwWVFKE65qoy4irwOYy2Igo7C1LVDBbbbm8/edit#gid=1327173174 edit]\n\n==Index==\n==CAD==\n*{{Hint|New repo for CAD is at https://github.com/Witz0/OSE-Power-Cube/tree/master/Power%20Cube%20v17.11 by Abe Anderson}}\n*[[File:PC17.11 auxiliary.fcstd]]\nNote due to the timing of work history and the relation to [[Power Cube v17.11]] the file naming convention is used is confusing; per the CAD file history \"Power Cube v17.12\" could have been used, but versions were not differentiated for wiki and file management until Jan 2018.\n\n=Build Instructions=\n==Language Agnostic Instructionals==\n==Workshop Logistics==\n=Links=\n*[[Power Cube Library]]\n*[[Power Cube v17.11]]\n\n[[Category:Power_Cube]]"
+                }
+              }
+            }
+          ]
+        },
         "36363": {
           "pageid": 36363,
           "ns": 0,
@@ -2706,6 +6426,26 @@
                   "contentmodel": "wikitext",
                   "contentformat": "text/x-wiki",
                   "*": "=Intro=\n\n*The Universal Axis is a modular and scalable (easy to 200 lb tool force at 10 micron precision, larger with modifications on the basic system) CNC axis which can be used to create cartesian CNC machines. We have so far prototyped 8 mm, 1\", and 2\" rod versions of this. The core of the axis is belt drive and linear motion rods where carriages are pulled on the rods. The axis system may be used for the X, Y, and Z axes of cartesian robot system. The system is scalable to any size and number of axes. Rotary axes may also be used with this system The system uses a combination of 3D printed parts, metal plates, and belt-driven shafts. Applications include 3D printers, CNC torch tables, heavy duty CNC machines, and many other production machines.\n*Both the belts, drive pulleys, and linear bearings may be 3D printed. This remains as future work.\n*Force limits - the universal axis does 50 lb precision force (10 micron resolution using 16 microstepping and 1/2\" diameter pulleys) per 15 mm wide high precision GT2 belt strand with nema 23 motors. So in practice we can safely get up to 600 lb of precision drive force if we use 2-sided drive (like Y1 + Y2), 2 motors per axis, 3 belts per axis. Screws can be used for higher force. If we want more than 600 lb force with belts, we could use belts other than the tiny GT2 belts.\n*Applications - precision machining, automation, digital fabrication construction sets. A generic platform for precision motion and linear actuation.\n\n=Development=\nSee [[Universal Axis Development Template]]\n\n=5/16\" Universal Axis=\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FOpenSourceEcology%2Fposts%2F10155894534671562&width=500\" width=\"500\" height=\"627\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe>\n</html>\n\nThere are 14 unique parts in the Universal Axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214642693518175&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n==Limits==\nWe have built up to a [[2 Meter Tall 3D Printer]] and a 1 cubic meter 3D printer using the 8 mm (5/16\") Universal Axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214641316923761&width=500\" width=\"500\" height=\"286\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe>\n\n<iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10214642618796307&width=500\" width=\"500\" height=\"378\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n[[File:bigprinter1.jpg|400px]][[File:bigprinter2.jpg|400px]]\n\n=Simplification - From Clamshell to 1 Piece=\nSee [[Universal Axis v20.07]]\n\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vRVNldLElDQ4NTypy1GdPkb0Tmhlqnd2biVQjC0BlQn8PIRB1u1tvPG-cm6rA4mfoszOEPQwfpOtPX-/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"389\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1ZH0dTISmnQu0vlXQQMYBwqfh46cd1GQU-juZtYSLgVk/edit#slide=id.g76c4f098416ebf98_0 edit]\n\n==Part Library==\nSee [[Universal Axis v20.07 3D CAD]]\n\n=Applications of 5/16\" or 8 mm Universal Axis So Far=\n*3D printer - see our [[3D Printer Manual]]\n*[[Fluid Handling Robot]]\n*Circuit mill - see [[D3D CNC Circuit Mill]]\n\n=1\" Universal Axis=\nSee [[1\" Universal Axis]]\n\nSo far it was used to prototope a CNC Torch Table in 2018:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10211318810383174&width=500\" width=\"500\" height=\"665\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe>\n</html>\n\nIt interoperates with the 8 mm axis:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10219080932751382&width=500\" width=\"500\" height=\"380\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\nWe also built the CNC torch table in 2019 - [[CNC Torch Table v19.10]], and in 2021 - [[CNC Torch Table v21.08]].\n\n=2\" Universal Axis=\n\nSee [[2\" Universal Axis]].\n\n=Universal Axis Development Directions=\n==Current Work - Universal Axis Designer in FreeCAD==\nSee [[Universal Axis Designer in FreeCAD]].\n\n==Future Work==\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vTDSE5kz6mCBWHvE_M_mGbQO09LQe_qfYb-EK2eQWckLLv0X89SHdDzquoTLfcLn62CvMA0uUxJJ93O/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"480\" height=\"389\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1gHjcSqbcNGggoVvP1Q0APM8QPSZyzIxVICaPf9lugg0/edit#slide=id.g45ed589c64_0_0 edit]\n\n=Example of CNC Circuit Mill Configuration, 5/16\" Axis=\n\n'''See full documentation at [[D3D CNC Circuit Mill]]\n\n=Intro=\n\nThe following is a 5/16\" or 8 mm version of the universal CNC axis described at http://opensourceecology.org/3d-printer-construction-set-workshop/\n\nLarger axes will also be built, up to 2\" for heavy duty CNC machining, with plastic parts sandwiched between metal plate as a plastic/metal composite structure. See calculations for beam deflection at [[Heavy_Duty_CNC_Construction_Set]].\n\n=Universal Axis - Working Document=\n\n*P1 - Visual Linked BOM (VLBOM)\n*P2 - [https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/edit#slide=id.g1841d4b58e_0_0 extruder stepper motor mounting]\n\n<html><iframe src=\"https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/embed?start=false&loop=false&delayms=3000\" frameborder=\"0\" width=\"960\" height=\"569\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/edit#slide=id.g179696dfe2_4_0 edit]\n\n=Concept=\n\n<html><iframe src=\"http://opensourceecology.org/3d-printer-construction-set-workshop/\" height=500 width=1000\n></iframe></html>\n\n=WebGL=\n\n[http://3dcontent.be/axis_8mm_rods/axis_8mm_rods.html Source]\n\n<html><iframe src=\"http://3dcontent.be/axis_8mm_rods/axis_8mm_rods.html\" height=600 width=1000></iframe></html>\n\n=Build=\n\n== Intro ==\n\nThe following section is a guide to building the universal CNC Axis. The [[Universal_CNC_Axis#Testing|testing]] section is an optional section to follow.\n\nFor supplementary build instructions, see [https://alexandrialittle.github.io/d3d-pro/#_assemble_universal_x_axis_module Assemble Universal X Axis Module] for building the D3D Pro.\n\n== Prerequisites ==\n\nIt is assumed that all the parts for the universal axis have been sourced and are ready to be assembled. See the [[Universal_CNC_Axis#BOM|BOM]] for sourcing information.\n\n== Apply exploded diagram ==\n\nOpen up the [https://docs.google.com/presentation/d/1c16frI1XSWUaqCRtWsGnv5-GaXvNl6P6fXIkUY72CdA/present?token=AC4w5VjmBIbZUTdrJg_EyuDta4GBMUK3Zg%3A1771173838235&includes_info_params=1&cros_files=false&nded=false&eisi=CM_42Nv425IDFYI5oAAdedkpEQ#slide=id.g1b2636f4ef_1_8 exploded view] of the universal axis. Use this as a reference point to aid with the build.\n\nYou will need the following parts from the [[Universal_CNC_Axis#BOM|BOM]].\n\n;Parts\n:1x GT2 belt\n:2x Idler Side (short)\n:2x Carriage Side\n:2x End stop Motor Side\n:2x Chrome rods\n:4x Linear bearings\n:2x Pegs\n:1x GT2 pulley\n:15x M6 nuts\n:2x 6x12x4mm flanged bearings\n:1x Nema 17 stepper motor\n:11x M6x18 socket bolts\n:4x M3x25 phillips screws\n\n===  Steps ===\n\n# Prepare linear bearings by filing the holes until they slide along the rods freely but as snug as possible.\n# Place bottom side of idler, motor and carriage on a flat surface with the bolts poking through.\n# Insert the linear bearings into the carriage.\n# Place the rods in the outer holes and through the carriage linear bearings.\n# Place the flanged bearing against each other on the bottom side of the idler with the bolt poking through the middle. The flanged ends should be facing outwards.\n# Place the GT2 belt around the rounded middle of the flanged bearings.\n# Place the side M6 nuts into the slots.\n# Place the idler top on top of the bottom idler, sandwiching the flanged bearings and the rods but not the belt. tighten M6 nuts to the three bolts of the idler.\n# Run the belt through the belt holes in the carriage and tighten the M6 nuts to the four bolts of the carriage, sandwiching the rods but not the belt.\n# Loosely place the GT2 belt into the motor side, leaving a gap for the pulley.\n# Place the M6 side nuts into the slots.\n# Tighten the M6 nuts to the four bolts of the motor side.\n# Place the GT2 pulley onto the motor shaft so that the ridged side of the pulley is facing the motor. You might have to lightly file the hole and/or tap it to get on with a tight fit. It should move with the shaft.\n# Place the motor on top of the motor side. the shaft should go through the hole and through the loose GT2 belt hole so that the belt is around the pulley. If it doesn't line up, you need to adjust the pulley until it does.\n# Line up the holes of the motor with the holes of the motor side and attach with the M3x25 phillips screws.\n# Check all bolts are tight and tighten any loose ones.\n# To tension the belt with the pegs, follow the YouTube video in the section [[Universal_CNC_Axis#Belt Tensioning|Belt Tensioning]].\n\nThe Universal Axis is now assembled and is ready for testing.\n\n==Carriage==\n\nFrom Michel Dhoore in Belgium in 2016. Early prototype using larger carriage pieces for larger machines.\n\n[[File:carriage.jpg]]\n\n==Frame==\n\n<html><iframe src=\"https://www.facebook.com/marcin.jakubowski.378/posts/10209786489356106\"></iframe></html>\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10209786477675814&width=500\" width=\"500\" height=\"387\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n==Axis==\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10209786464555486&width=500\" width=\"500\" height=\"603\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n=Testing=\n\nThe following section is a guide to testing the Universal CNC Axis.\n\n==Introduction==\n\nThe test rig can be used to test any compatible stepper motor, not just the Universal Axis. \n\nTesting the universal axis helps to make sure that the parts all work together as expected ensuring that the axis is ready for assembly into a machine. Testing helps to identify any issues with the axis early on in the process, allowing for easier troubleshooting and fixing.\n\nThis circuit is based on the projects by [https://howtomechatronics.com/tutorials/arduino/how-to-control-stepper-motor-with-a4988-driver-and-arduino/ Dejan] and [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ paulhurleyuk]. The code is based on the one by [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ paulhurleyuk] with a slight modification.\n\n==Prerequisites==\n\nOne fully assembled universal axis, as per the [[Universal_CNC_Axis#Build|Build]] section.\n\n==Test rig BOM==\n\n;Parts\n: 1 x Arduino Uno\n: 1 x A4988 stepper motor driver\n: 1 x 12v 2a power supply\n: 1 x stepper motor connecting cable\n: 1 x breadboard\n: 1 x 100 uf capacitor\n: 1 x arduino power cable\n: 15 x jumper wires\n: 1 x power jack\n: 1 x Multimeter\n\n==Steps==\n\n# Connect the A4988 stepper motor driver to the breadboard.\n# Connect the motor wires to the A4988 stepper motor driver as per the tutorials [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ step 2 circuit diagram]. Check the datasheet of the stepper motor to make sure the pairs are for the same coil in the motor.\n# Connect the motor to the wires.\n# Connect the wires on the other side of the A4988 stepper motor driver to the Arduino Uno as per the tutorials [https://www.instructables.com/Drive-a-Stepper-Motor-with-an-Arduino-and-a-A4988-/ step 2 circuit diagram].\n# Connect the Arduino Uno to a PC and upload the [[Universal_CNC_Axis#Sketch for testing|sketch]] to it.\n# With power to the Arduino Uno on and the power of the motor off, setup the multimeter to measure the voltage across the A4988 stepper motor driver. Adjust the potentiometer on the A4988 stepper motor driver until the voltage is ~1.12v.\n# Disconnect the power to the Arduino Uno.\n# Create a power connection from the power supply to the A4988 stepper motor driver. Make sure to connect the positive and negative wires correctly.\n# Connect the power supply to the circuit.\n# Turn on the Arduino Uno power first and then turn on the motor power. The motor should start moving.\n# If the motor didn't move, check all the connections and make sure they match the circuit diagram. Check the power jack with the multimeter to make sure the power is making it to the circuit.\n# If the motor is still not moving, check it's datasheet and adjust the potentiometer on the A4988 stepper motor driver to the correct voltage for the motor.\n\nOnce you have the motor moving and the carriage moves along the belt, you have successfully tested the universal axis and it is ready for assembly into a machine.\n\n===Sketch for testing===\n\n<pre>\n// Run a A4998 Stepstick from an Arduino UNO.\n// Paul Hurley Aug 2015\nint x; \n#define BAUD (9600)\n\nvoid setup() \n{\n  Serial.begin(BAUD);\n  pinMode(6,OUTPUT); // Enable\n  pinMode(5,OUTPUT); // Step\n  pinMode(4,OUTPUT); // Dir\n  digitalWrite(6,LOW); // Set Enable low\n}\n\nvoid loop() \n{\n  digitalWrite(6,LOW); // Set Enable low\n  digitalWrite(4,HIGH); // Set Dir high\n  Serial.println(\"Loop 200 steps (1 rev)\");\n  for(x = 0; x < 200; x++) // Loop 200 times\n  {\n    digitalWrite(5,HIGH); // Output high\n    delayMicroseconds(500); // Wait\n    digitalWrite(5,LOW); // Output low\n    delayMicroseconds(500); // Wait\n  }\n  Serial.println(\"Pause\");\n  delay(1000); // pause one second\n}\n</pre>\n\n=BOM=\n\n[https://docs.google.com/spreadsheets/d/1WqNz_uBYTf9nK-bkwNKWl3srjdSCVLt-cPeqmIL6o34/edit#gid=742607793 edit]\n\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/1WqNz_uBYTf9nK-bkwNKWl3srjdSCVLt-cPeqmIL6o34/pubhtml?widget=true&amp;headers=false\" height=500 width=800></iframe></html>\n\n=Order=\n\n[[File:3dpcsamazon.jpg]]\n\n[[File:3dpcsmcmaster.jpg]]\n\n==Frame Parts==\n\n[[File:frame3dpcs.jpg|500px]]\n\n=CAD=\n==FreeCAD and STL Files for Printing==\nSee [[3D Printer Part Library]] for all printer parts.\n==Originals from 2016 by Michel Dhoore==\n\n*[[File:universal8mmaxis.zip]]\n\nThis file has the carriage belt tensioners, not shown below.\n\n==Universal Axis with Magnet Holes 2017==\n\n{{Hint|Under development Feb 2017}}\n*[[File:universal axis carriage side.fcstd]]. [[File:universal axis carriage side.stl]].\n*[[File:universal axis idler side.fcstd]]. [[File:universal axis idler side.stl]]\n*c\n*If using 6x10x3 mm flanged bearings (See BOM), then need a 1 mm spacer: [[File:idlerspacer.fcstd]]. [[File:idlerspacer.stl]]\n\n=Fabrication=\n\n*Print time - 3hr27min for the idler end -\n\n[[File:8mmidlerprint.jpg]]\n\n==Belt Tensioning==\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/8krl-v2gcQw\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></html>\n\n=One Axis Attached to Frame=\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10208727003469621&width=500\" width=\"500\" height=\"503\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\"></iframe></html>\n\n=See Also=\n\n*[[Open Source Digital Fabrication Construction Set]]\n\n=Communications=\n*[[Rene Mueller]]\n\n=Industry Standards=\n*This one appears to be open source - [http://mtm.cba.mit.edu/machines/stages/], but has about 4x the unique count and lacks scalability and right angle connection ability.\n\n=Links=\n*[[3D Printer Manual]] - first application of the Universal Axis\n*'''OSE Germany appears to be doing non-coordinated development on this for their [[Universal Prototyping Kit]]. [https://wiki.opensourceecology.de/Erg%C3%A4nzungs-Set_Lineartrieb#Kugellager-F.C3.BChrung]\n*[[3D Printer Design Evolution]]\n*3DP Construction Set workshops - December 2016 - [http://opensourceecology.org/3d-printer-construction-set-workshop/]\n*'''[[1\" Universal Axis]]'''\n*'''[[2\" Universal Axis]]'''\n*[[Open Source Digital Fabrication Construction Set]]"
+                }
+              }
+            }
+          ]
+        },
+        "28758": {
+          "pageid": 28758,
+          "ns": 0,
+          "title": "Universal Controller",
+          "revisions": [
+            {
+              "revid": 265539,
+              "parentid": 265538,
+              "user": "Eric",
+              "timestamp": "2022-01-23T00:21:31Z",
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "{{Hint|The Universal Controller is a LCD-screen equipped controller that is capable of controlling 3D printers, CNC machines, welders, filament makers, automated machines, or any other applications where a microcontroller runs different actuators, sensors, or power elements. It is a platform consisting of RAMPS, LCD screen, power supply, power outlet, and power handling SSRs, and can be connected to external stepper drivers, solenoid valves, or other power elements. Equipped with an Arduino Mega, it can be used to control just about anything that requires a 100 kHz or lower control signal. See 2019 work on this at [[OSE Design Manual - Universal Machine Controller]]}}\n=About the Universal Controller - Design and Uses=\nThe Universal Controller consists of a 3D printed mounting panel, which holds all the components. This panel is printed with a 90 degree bend, and is straightened with a heat gun as shown in [[4D Printing]]. The main components for the D3D Pro 3D printer are 5:\n\n#GFCI - safety device, which shuts off the circuit if any short is detected.\n#24V power supply - provides power to stepper motors and electronics\n#RAMPS control board - the brain of the controller\n#LCD display - allows for controlling the machine with an SD card, without using a wire computer connection\n#Solid State Relay - switches power to the heatbed.\n\nThen, a 5V wall wort powers the RAMPS control board. A plug connected to the GFCI feeds the heat bed and power supply.\n\nSee below for all the connection details, observing that the earliest Universal Controller was built in 2019, and the current version has only a small change. We replaced the small 5v regulator circuit with a 5V wall wort to allow for a simpler build - where a standard USB cable is used to feed power into the Arduino Mega board of the RAMPS controller. Note also that the controller runs at 24V - so a small modification on the RAMPS board must be made as shown at [[RAMPS on 24V]].\n\nThe controller is ''Universal'' because it can control a stepper motor of any size - by using external stepper drivers instead of the on-board RAMPS drivers. To use external drivers, remove the on-baord drivers, and connect the Step, Direction, and Enable signals (3 wires) to the external drivers. This allows for a simple, robust solution for motor drive with a controller that is deployed using common, off-the-shelf parts - at the lowest cost possible. Because the Universal Controller has all components accessible - it can be serviced in minutes by diagnosing and replacing parts as needed. This allows for lifetime design, with minimal down time.\n\n=Build Video=\nFrom Irvin Inzurriaga. Note that this uses the [[Titan Aero]] extruder. Since this 2020 build, we have upgraded to the OSE [[Universal Gearless Extruder]] and began shipping all OSE printers with the Universal Gearless Extruder starting in the second half of 2020.\n\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/hWzM90JEi8Q\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></html>\n\n=Development=\n\n\n{| class=\"wikitable\"\n|+ Development Template\n! \n! Description\n! Link to Work Product\n! %\n\n|-\n! scope=row | \n| '''DESIGN''' ||  ||  \n\n|-\n! scope=row | 1\n| [[Requirements + Value Proposition]] ||   [[Universal Controller Requirements + Value Proposition]]  || 0\n\n|-\n! scope=row | 2\n| [[Industry_Standards]] || [[Universal Controller Industry Standards]] || 0\n\n|-\n! scope=row | 3\n| [[Conceptual Design]] || [[Universal Controller Conceptual Design]] || 0\n\n|-\n! scope=row | 4\n| [[Module Breakdown]] || [[Universal Controller Module Breakdown]]  || 0\n\n|-\n! scope=row | 5\n| [[Design Guide]] || [[Universal Controller Design Guide]] || 0\n\n|-\n! scope=row | \n| '''TECHNICAL DESIGN''' ||  ||  \n\n|-\n! scope=row | 6\n| [[3D CAD]] || [[Universal Controller 3D CAD]] || 0\n\n|-\n! scope=row | 7\n| [[Basic Calculations|Calculations]] || [[Universal Controller Calculations]] || 0\n\n|-\n! scope=row | 8\n| [[Electronics Design]] || [[Universal Controller Electronics Design]] || 0\n\n|-\n! scope=row | 9\n| [[Wiring and Plumbing]] || [[Universal Controller Wiring and Plumbing]] || 0\n\n|-\n! scope=row | 10\n| [[Software]] || [[Universal Controller Software]] || 0\n\n|-\n! scope=row | \n| '''BILL OF MATERIALS ||  ||\n\n|-\n! scope=row | 11\n| [[Proper BOM|BOM]] || [[Universal Controller BOM]] || 0\n\n|-\n! scope=row | 12\n| [[vBOM]] || [[Universal Controller vBOM]] || 0\n\n|-\n! scope=row | 13\n| [[CAM Files]] || [[Universal Controller CAM Files]] || 0\n\n|-\n! scope=row | 14\n| [[Cut List]] || [[Universal Controller Cut List]] || 0\n\n|-\n! scope=row | \n| '''BUILD''' || || \n\n|-\n! scope=row | 15\n| [[Build Instructions]] || [[Universal Controller Build Instructions]] || 0\n\n|-\n! scope=row | 16\n| [[Fabrication Drawings]] || [[Universal Controller Fabrication Drawings]] || 0\n\n|-\n! scope=row | 17\n| [[Exploded Part Diagram]] || [[Universal Controller Exploded Part Diagram]] || 0\n\n|-\n! scope=row | 18\n| [[Production Engineering]] || [[Universal Controller Production Engineering]] || 0\n\n|-\n! scope=row | \n| '''LIFECYCLE DESIGN''' || || \n\n|-\n! scope=row | 19\n| [[Build Pictures and Video]] || [[Universal Controller Build Pictures and Video]] || 0\n\n|-\n! scope=row | 20\n| [[Data Collection]] || [[Universal Controller Data Collection]] || 0\n\n|-\n! scope=row | 21\n| [[Future Work]] || [[Universal Controller Future Work]] || 0\n\n|-\n! scope=row | 22\n| [[Troubleshooting and Repair]] || [[Universal Controller Troubleshooting and Repair]] || 0\n\n|}\n\n=With External Stepper Drivers=\n[[File:uc.jpg|300px]]\n\nAs used in the [[CNC Torch Table v19.10]]:\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D10217912083610884%26set%3Da.2106813187074%26type%3D3&width=500\" width=\"500\" height=\"286\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n=Used in OSE Machines=\n*[[D3D_v20.04.27]] and older printer models\n*[[CNC Torch Table v19.10]]\n*Intended for use in the [[CEB Press]], with weatherproof enclosure.\n*[[D3D CNC Circuit Mill]]\n*Variant is currently used in [[D3D Universal 2]]\n*[[D3D Pro 2]]\n*[[D3D Pro 3]]\n\n=Working Doc=\n<html><iframe src=\"https://docs.google.com/presentation/d/e/2PACX-1vRUjPtSIStGUt4-SFQreMWmfKU8-_hjrOlRHJLMuxwihRyKVPIXAatiBMdlvkD81dTIIufFTdnOtbwN/embed?start=false&loop=false&delayms=3000#2\" frameborder=\"0\" width=\"480\" height=\"375\" allowfullscreen=\"true\" mozallowfullscreen=\"true\" webkitallowfullscreen=\"true\"></iframe></html>\n\n[https://docs.google.com/presentation/d/16I2jMREySnsTjOTz8ABAvylG7d5vs_cHHJHL6qs2T5U/edit#slide=id.g5c3be0cf03_0_0 edit]\n\n=CAD=\n\nSee [[D3D v19.06]] for complete machine.\n\n\nSee more at [[3D Printer Control Panel]]\n\n[[File:framev1902.png|100px]][[File:powersupply_v1904.png|100px]][[File:RAMPS14_v1904.png|100px]][[File:stepperdriver_v1904.png|100px]][[File:ssr_v1904.png|100px]][[File:smartcontroller_v1904.png|100px]][[File:gfci_v1904.png|100px]][[File:controlpanel_v1904.png|100px]][[File:controlpanel+frame_v1904.png|100px]][[File:controlpanel+panel_v1904.png|100px]][[File:controlpanelproper_v1904.png|100px]][[File:controlpanelwithmounts_v1904.png|100px]][[File:wirecover_v1904.png|100px]][[File:panelonly_v1904.png|100px]][[File:bentpanel_v1904.png|100px]][[File:Heatbed_wirelock.png|100px]][[File:finalcontrolpanel.png|100px]][[File:ontrolpanelseated.png|100px]]\n[[File:D3DPlugInner.png|100px]]\n[[File:D3DPlugCover.png|100px]]\n\n<gallery perrow=6>\nFile:controlpanelwithmounts_v1904.png|'''Control Panel''' - FreeCAD -[[File:controlpanel_v1904.fcstd]].  Bent panel STL - [[File:Bentpanel_v1904.stl]]\n\nFile:powersupply_v1904.png|'''D3D v19.04 Power Supply''' - FreeCAD -[[File:powersupply_v1904.fcstd]]\n\nFile:RAMPS14_v1904.png|'''RAMPS 1.4''' - FreeCAD -[[File:RAMPS14_v1904.fcstd]]. Full detailed file - 4MB - [https://github.com/OpenSourceEcology/RAMPS_1.4/blob/master/RAMPS.fcstd]\n\nFile:stepperdriver_v1904.png|'''Stepper driver''' - FreeCAD -[[File:stepperdriver_v1904.fcstd]]. File for detailed LCD controller and endstop can be found at [https://grabcad.com/library/gadgets3d-starter-pack-ramps-1-4-elettronics-for-3d-printers-1]\n\nFile:ssr_v1904.png|'''Solid state relay''' - FreeCAD -[[File:ssr_v1904.fcstd]]. Source: [https://grabcad.com/library/ssr-40-da-1]. See [[Fotek SSR]]. Dimensions verified with Amazon source.\n\nFile:smartcontroller_v1904.png|'''Reprap Discount Smart Controller''' - FreeCAD -[[File:smartcontroller_v1904.fcstd]]. Source: [https://grabcad.com/library/full-graphic-smart-controller-1].\n\nFile:gfci_v1904.png|'''Ground Fault Connection Interrupt (GFCI) outlet''' - FreeCAD -[[File:gfci_v1904.fcstd]]. CAD source at McMaster Carr: [https://www.mcmaster.com/gfcis]. May not represent actual GFCI.\n\nFile:wirecover_v1904.png|'''Wire box cover.''' - FreeCAD -[[File:wireboxcover_v1904.fcstd]]. \n\n\nFile:Heatbed_wirelock.png|'''Power cord wire clamp''' - FreeCAD -[[File:Heatbed wirelock.fcstd]].\n\nFile:D3DPlugInner.png|'''Inner part of D3D Electric Plug''' - FreeCAD [[File:D3DPlugInner.fcstd]]. STL - [[File:D3DPlugInner.stl]]\nFile:D3DPlugCover.png|'''Outer cover of D3D Electric Plug''' - FreeCAD [[File:D3DPlugCover.fcstd]]. STL file is scaled to 105% already - [[File:D3DPlugCover.stl]]\n</gallery>\n\n=BOM=\n<html><iframe src=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTKYLRjFxGMSRE7wuQD0reu-WQMopqddoVdlgS3QNoEfYiVEmVVdOhTjFTRT0jBtHBLZk__GJnBYF7B/pubhtml?widget=true&amp;headers=false\" height=500 width=900></iframe></html>\n\n[https://docs.google.com/spreadsheets/d/1Cd9IFWemcdsGVF-ZjUjlGAutV-hHVUxjSCZadBiUJp0/edit#gid=0 edit]\n\n=Video - from June 2019 STEAM Camp=\n*Connect Power Cord to the GFCI on the Control Panel - [https://drive.google.com/drive/folders/1ZRZDaOsyJex-eOKjf2QqtyDj6Gbs97yg]\n\n<html><iframe width=\"280\" height=\"200\" src=\"https://www.youtube.com/embed/_sJFUxSjDJ8\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></html>\n\n==Converting RAMPS to 24V==\n\n<html><iframe width=\"280\" height=\"200\" src=\"https://www.youtube.com/embed/XPv0Sl-MG8E\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></html>\n\n=Detailed Wiring Pictures=\nSee Google Photos [https://photos.google.com/share/AF1QipMDeSR0Ok68l3x-JdNt0MgsE1zqXcrg2B3B4_jqHjz4SXyxeoanohJDksOoTMdBYw?key=RU13empkSVlHSG94MDFQb2l5d1B4WEZsTERuMThB] for basic controller with small drivers.\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10221848289733577&width=500&show_text=true&height=486&appId\" width=\"500\" height=\"486\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe></html>\n\n=Build=\n\nSee [[4D Printing]]:\n\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/UcqkHa4DVMs\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</html>\n\n==From 2019 STEAM Camp - Video by Adrian Sinclair==\nhttps://drive.google.com/drive/folders/1ZRZDaOsyJex-eOKjf2QqtyDj6Gbs97yg?usp=sharing\n\n==October 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10217369190838904&width=500\" width=\"500\" height=\"670\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n==July 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216748084471633&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe>\n</html>\n\n==June 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216339473616617&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216339515817672&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n=Build=\n\nSee [[4D Printing]]:\n\n<html><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/UcqkHa4DVMs\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</html>\n\n==From 2019 STEAM Camp - Video by Adrian Sinclair==\nhttps://drive.google.com/drive/folders/1ZRZDaOsyJex-eOKjf2QqtyDj6Gbs97yg?usp=sharing\n\n==October 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10217369190838904&width=500\" width=\"500\" height=\"670\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n==July 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216748084471633&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe>\n</html>\n\n==June 2019==\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216339473616617&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n<html><iframe src=\"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmarcin.jakubowski.378%2Fposts%2F10216339515817672&width=500\" width=\"500\" height=\"708\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowTransparency=\"true\" allow=\"encrypted-media\"></iframe></html>\n\n=Links=\n*[[Arduino]]\n*[[Arduino Environment]]\n*[[ArduinoIDE]]\n*[[Arduino Beginner Resources]]\n*[[Arduino Tutorial]]\n*[[RAMPS on 24V]]\n*2019 work - [[OSE_Design_Manual_-_Universal_Machine_Controller]]. See also [[STEAM Camp Recordings]].\n*Old work - [[Universal Controller 2017]]\n\n[[Category: Universal Controller]] [[Category: 3D Printing]]"
                 }
               }
             }

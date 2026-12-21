@@ -1,0 +1,11 @@
+{
+  "source_sha256": "d4a9a3b07a77e13bbf8e07eaf7ad6c1b3edf4946eaddc0d1ae252025151856c0",
+  "objects": [
+    {
+      "source_object": "Box",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

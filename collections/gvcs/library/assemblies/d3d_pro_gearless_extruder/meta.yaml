@@ -1,0 +1,34 @@
+id: d3d_pro_gearless_extruder
+layer: assembly
+title: D3D Pro gearless extruder assembly
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Pro
+variant: v23.12
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Pro_v23.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 293213
+  source_timestamp: '2024-02-11T21:45:08Z'
+  original_filename: ose-wiki/d3d-pro-gearless-extruder.FCStd
+  source_sha256: 24b0c689758085905c20209f6b053375a816831eb56c4048c482d56eacc304a9
+  file_page: File:D3D Pro v23.12 Universal Gearless Extruder.fcstd
+  file_timestamp: '2024-02-03T08:10:47Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

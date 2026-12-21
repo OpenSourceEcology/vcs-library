@@ -1,0 +1,11 @@
+{
+  "source_sha256": "f9150d0e53fd5b7406d6de926ea8fa22ce5e786b69f743cfb315080522c25742",
+  "objects": [
+    {
+      "source_object": "Cut",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

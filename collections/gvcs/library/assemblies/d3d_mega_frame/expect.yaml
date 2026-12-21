@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 40.11663188073431
+    y:
+    - 0
+    - 41.484554015748024
+    z:
+    - 0
+    - 39.71966566953144
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Universal Frame Assembly Simple
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

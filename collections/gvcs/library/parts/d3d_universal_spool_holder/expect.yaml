@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 4.634392533102761
+    y:
+    - 0
+    - 1.3385826771653566
+    z:
+    - 0
+    - 1.3125458051902124
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Fillet002
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

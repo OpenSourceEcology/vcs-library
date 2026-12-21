@@ -1,0 +1,36 @@
+id: axis_long_motor_side
+layer: part
+title: Universal Axis long motor side for 8 mm rods
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Universal Axis
+variant: 8 mm axis source
+description: The D3D Part Library links this long motor-side model in its 8 mm Axis
+  material.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Part_Library
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 322917
+  source_timestamp: '2026-04-10T14:22:31Z'
+  original_filename: ose-wiki/axis-long-motor-side.FCStd
+  source_sha256: 809c8be3887abbeeaa97616463d932bbf762be09e2d9ab5bb8f7ec443b0c7e67
+  file_page: File:Universal axis motor side.fcstd
+  file_timestamp: '2019-12-05T08:29:09Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The filenames differ only
+  in case. The geometries differ. Select Universal_axis_motor_side.fcstd by exact
+  case and verify its planned SHA-256.

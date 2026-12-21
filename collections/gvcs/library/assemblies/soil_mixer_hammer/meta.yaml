@@ -1,0 +1,34 @@
+id: soil_mixer_hammer
+layer: assembly
+title: Soil Mixer hammer assembly
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Soil Mixer
+variant: '2019'
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 249255
+  source_timestamp: '2021-03-30T01:51:37Z'
+  original_filename: ose-wiki/soil-mixer-hammer.FCStd
+  source_sha256: 33b893b1aca624908f74eb575f454476b755f2aab816bc18f299f9576ae4e508
+  file_page: File:Hammermillhammer.fcstd
+  file_timestamp: '2019-08-26T21:15:43Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

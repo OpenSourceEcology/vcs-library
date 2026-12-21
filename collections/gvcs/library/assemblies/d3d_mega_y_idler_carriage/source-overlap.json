@@ -1,0 +1,11 @@
+{
+  "source_sha256": "da10b065a67fcdf861d9da5eebe37f43b0db2a97343b2b95009f704a4f5f5497",
+  "objects": [
+    {
+      "source_object": "Compound",
+      "solid_count": 5,
+      "intersecting_pairs": 5,
+      "max_common_volume_mm3": 12704.762187964987
+    }
+  ]
+}

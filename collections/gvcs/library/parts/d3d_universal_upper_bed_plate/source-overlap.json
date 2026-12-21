@@ -1,0 +1,11 @@
+{
+  "source_sha256": "5f4bf9a29e55af866a4ff490721918915504fcab45deea3d1567d5b0fbbf436e",
+  "objects": [
+    {
+      "source_object": "Fusion",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

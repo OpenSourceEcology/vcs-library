@@ -1,0 +1,34 @@
+id: soil_mixer_leg
+layer: assembly
+title: Soil Mixer leg
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Soil Mixer
+variant: '2019'
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 249255
+  source_timestamp: '2021-03-30T01:51:37Z'
+  original_filename: ose-wiki/soil-mixer-leg.FCStd
+  source_sha256: cbbfb48c29bfc3966072b771f1ae0a89ee190761c6e2afd10320b4812cc9f00e
+  file_page: File:Leg.fcstd
+  file_timestamp: '2019-11-21T08:49:32Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

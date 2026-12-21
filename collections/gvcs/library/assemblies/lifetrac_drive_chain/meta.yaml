@@ -1,0 +1,33 @@
+id: lifetrac_drive_chain
+layer: assembly
+title: LifeTrac drive chain loop
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-drive-chain.FCStd
+  source_sha256: 91de43aa90a4a3f413a5329352290e6020427395d5298dd795240c665e5aba7d
+  file_page: File:DriveChain.fcstd
+  file_timestamp: '2021-03-15T14:07:15Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: CreativeCommons Attribution-ShareAlike
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

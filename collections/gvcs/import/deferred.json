@@ -1,5 +1,5 @@
 {
- "about": "Reviewed entries held back from their batch because the source geometry does not pass extraction. Not loaded by the scripts (the scripts read batch-*.json only).",
+ "about": "Reviewed entries held back from their batch because the source geometry does not pass extraction or the entry needs a closer look. Not loaded by the scripts (the scripts read batch-*.json only).",
  "entries": [
   {
    "id": "power_cube_1711",
@@ -22,7 +22,7 @@
    "wiki_page": "Power Cube v17.11",
    "why": "This is the latest inspected main Power Cube with frame, power and plumbing groups.",
    "risk": "108 visible top-level solids may need export and browser review. The plumbing extends well beyond the frame and determines the measured overall box. Verify plumbing and loose-component placements before using the box as installed dimensions.",
-   "deferred_reason": "FreeCAD 1.1.3 reports source object Group002 as an invalid shape; the extractor refuses invalid or open shapes. Needs a repaired export or a per-solid extraction rule."
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Group002. Needs a repaired export or a per-solid extraction rule."
   },
   {
    "id": "ceb_press_6_layout",
@@ -45,7 +45,7 @@
    "wiki_page": "CEB Press 6 - Overall Machine - 3D CAD",
    "why": "The overall-machine page links a model with the frame, hopper, drawer and cylinder groups.",
    "risk": "Embedded license says “All rights reserved.” 203 visible top-level solids may need export and browser review. CEB CAD Assembly Constrained calls this file unconstrained and inaccurate. The v16.09 page also links this history-bearing file, so the exact revision of the saved geometry is unverified.",
-   "deferred_reason": "FreeCAD 1.1.3 reports source object Group035 as an invalid shape; the extractor refuses invalid or open shapes. Needs a repaired export or a per-solid extraction rule."
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Group035. Needs a repaired export or a per-solid extraction rule."
   },
   {
    "id": "axis_2007_belt_peg",
@@ -90,6 +90,253 @@
    "why": "The D3D Mega v23.05 gallery links this Universal Axis motor side, saved as one object with two solids.",
    "risk": "Embedded license says “All rights reserved.” The legacy 8 mm source differs only by filename capitalization. Select Universal_Axis_Motor_Side.fcstd by exact case and verify its planned SHA-256.",
    "deferred_reason": "The source object Compound001 holds two solids that intersect (1 pair, largest common volume 407.823 mm3, FreeCAD 1.1.3). A part entry must not self-intersect."
+  },
+  {
+   "id": "power_cube_v1902_tank",
+   "layer": "assembly",
+   "source_intersections": "review",
+   "family": "Power Cube",
+   "variant": "v19.02",
+   "title": "Power Cube v19.02 hydraulic tank and plumbing",
+   "source_file": "Power_Cube_v19.02.fcstd",
+   "sha256": "0b280a08b19fa17b22b68600792f471e3a4e9b2a743a38759c947bbb4cbf2adf",
+   "solids": 33,
+   "bbox_mm": [
+    -254.0,
+    -504.825,
+    -863.6,
+    1117.6,
+    1673.225,
+    1174.75
+   ],
+   "wiki_page": "Open Source Golf Cart",
+   "why": "The golf cart page identifies this visible frame and plumbing model as the hydraulic tank.",
+   "risk": "Embedded license says “All rights reserved.” A visible shape has negative signed volume.",
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Clone079. The inspection gives it a volume of −26,153.829 mm3. Needs a repaired export or a per-solid extraction rule."
+  },
+  {
+   "id": "d3d_universal_electronics",
+   "layer": "assembly",
+   "source_intersections": "review",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal electronics assembly",
+   "source_file": "Unielectronics.fcstd",
+   "sha256": "425af2d25e1ced72dce5856c975dbc66691ad5ed0bd7c60a45849d48f85fdac4",
+   "solids": 19,
+   "bbox_mm": [
+    -54.055,
+    -275.635,
+    0.641,
+    57.013,
+    -2.247,
+    104.117
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD provides this unit as a separate assembly for layout and build review.",
+   "risk": "Embedded license says “All rights reserved.” FreeCAD flagged visible geometry as invalid.",
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Compound001. Needs a repaired export or a per-solid extraction rule."
+  },
+  {
+   "id": "d3d_universal_modified_base",
+   "layer": "assembly",
+   "source_intersections": "review",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal modified one-piece base",
+   "source_file": "Basemodifiedonepiece.fcstd",
+   "sha256": "a7666a159a2c9e7e7683bfa19b5fcdedc0bc239c41b7de74e3b7b9b6d8b52d75",
+   "solids": 4,
+   "bbox_mm": [
+    -160.315,
+    -241.031,
+    -0.036,
+    63.733,
+    58.969,
+    51.55
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD provides this unit as a separate assembly for layout and build review.",
+   "risk": "Embedded license says “All rights reserved.” FreeCAD flagged visible geometry as invalid.",
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Compound001. Needs a repaired export or a per-solid extraction rule."
+  },
+  {
+   "id": "d3d_mega_y_motor_carriage",
+   "layer": "assembly",
+   "source_intersections": "review",
+   "family": "D3D Mega",
+   "variant": "v23.05",
+   "title": "D3D Mega Y-axis motor carriage",
+   "source_file": "Y_Axis_Carriage_Motor_Side.fcstd",
+   "sha256": "96ab52c98e52927520ce29a4aeafe6fab60bc6554a6d5c0124d2926d1651be47",
+   "solids": 15,
+   "bbox_mm": [
+    -26.019,
+    -69.185,
+    -12.0,
+    45.691,
+    38.0,
+    12.0
+   ],
+   "wiki_page": "D3D Mega v23.05 3D CAD",
+   "why": "The linked CAD provides this unit as a separate assembly for layout and build review.",
+   "risk": "Embedded license says “All rights reserved.”",
+   "deferred_reason": "The extractor requires a valid, closed shape with positive volume (FreeCAD 1.1.3) and refuses source object Compound. Needs a repaired export or a per-solid extraction rule."
+  },
+  {
+   "id": "d3d_universal_z_to_x_motor_part",
+   "layer": "part",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal Z-to-X motor part",
+   "source_file": "Ztox_Motor.fcstd",
+   "sha256": "ee9f6dbae6324b1978c2dfa087aabf267dee4848000738f02212dd70e497fa7a",
+   "solids": 3,
+   "bbox_mm": [
+    -8.319,
+    -54.0,
+    64.325,
+    50.025,
+    44.829,
+    127.557
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "Embedded license says “All rights reserved.”",
+   "deferred_reason": "The file shows three visible top-level solids (source objects Pad001, Pocket111 and Pad049) and the part overlap check fails. A part entry must not self-intersect; which solid is the part needs a look at the model."
+  },
+  {
+   "id": "d3d_universal_idler_base",
+   "layer": "part",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal idler base",
+   "source_file": "Uni2idlerbase.fcstd",
+   "sha256": "c7a5d2c508abc666a55a4541888b41e67f0440196a56f5da17b1487fcadc1c8f",
+   "solids": 4,
+   "bbox_mm": [
+    -39.926,
+    -33.902,
+    -20.668,
+    26.396,
+    34.182,
+    11.029
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "Embedded license says “All rights reserved.”",
+   "deferred_reason": "The source object Compound holds four solids that intersect (3 pairs, largest common volume 12118.4 mm3, FreeCAD 1.1.3). A part entry must not self-intersect."
+  },
+  {
+   "id": "d3d_universal_motor_base",
+   "layer": "part",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal motor base",
+   "source_file": "Uni2motorbase.fcstd",
+   "sha256": "cb3569e33cf6c446a438f47154b579c60ed9dbcacc9aa140b3d331901837fdcd",
+   "solids": 3,
+   "bbox_mm": [
+    -42.134,
+    -34.008,
+    -20.668,
+    19.354,
+    34.182,
+    11.005
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "Embedded license says “All rights reserved.”",
+   "deferred_reason": "The source object Compound holds three solids that intersect (3 pairs, largest common volume 3804.7 mm3, FreeCAD 1.1.3). A part entry must not self-intersect."
+  },
+  {
+   "id": "axis_downholder",
+   "layer": "part",
+   "family": "Universal Axis",
+   "variant": "D3D 13-inch gallery",
+   "title": "D3D 13-inch downholder",
+   "source_file": "Downholder.fcstd",
+   "sha256": "15a03bcab8e22e5806f04b992f2009751a9b2d797cc3f4b6afa8c2cbf5036919",
+   "solids": 1,
+   "bbox_mm": [
+    146.139,
+    125.664,
+    248.241,
+    196.266,
+    177.664,
+    305.594
+   ],
+   "wiki_page": "D3D Part Library",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "Embedded license says “All rights reserved.”",
+   "deferred_reason": "The D3D Part Library lists Downholder.fcstd under “D3D 13″”, not the Universal Axis. Held until the family is verified."
+  },
+  {
+   "id": "d3d_universal_router_toolhead",
+   "layer": "assembly",
+   "source_intersections": "review",
+   "family": "D3D Universal",
+   "variant": "Rework",
+   "title": "D3D Universal pen and mill mount with sensor holder",
+   "source_file": "RouterToolhead.FCStd",
+   "sha256": "f584a670f840d3981cc9848ffff16836cb9d72bc7a1faf3521c13a87f9b676df",
+   "solids": 2,
+   "bbox_mm": [
+    -31.816,
+    -79.0,
+    -28.0,
+    56.655,
+    45.0,
+    4.0
+   ],
+   "wiki_page": "D3D Universal with Dual Z-Axis 3D CAD",
+   "why": "The gallery identifies the two-solid source as a pen holder and mill mount that includes a sensor holder.",
+   "risk": "Embedded license says “All rights reserved.” Chris Caswell Log reports close fit on a standard D3D and questions whether the motor needs more secure retention.",
+   "deferred_reason": "The two solids are two stages of one mount (the body before and after a cut), not an assembly. Needs a single finished mount export, imported as a part."
+  },
+  {
+   "id": "d3d_universal_xz_belt",
+   "layer": "part",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal X and Z axis belt",
+   "source_file": "XZBelt.FCStd",
+   "sha256": "1362279244c5e3c4222b39471d1bcba58617da519aa93bebe6648004d92d0195",
+   "solids": 362,
+   "bbox_mm": [
+    -149.007,
+    -19.728,
+    -0.0,
+    148.061,
+    8.061,
+    6.0
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "362 visible top-level solids may need export and browser review.",
+   "deferred_reason": "Segmented belt model, 362 solids: neighbouring units overlap by up to 2.959 mm3, below the gate tolerance. Held until the rule for sub-threshold overlap in a part is decided."
+  },
+  {
+   "id": "d3d_universal_y_belt",
+   "layer": "part",
+   "family": "D3D Universal",
+   "variant": "v21.06",
+   "title": "D3D Universal Y-axis belt",
+   "source_file": "YBelt.FCStd",
+   "sha256": "e0e97860d719b07ca12930452cf453dc0e70c1606717c78b3686d2a8be19a855",
+   "solids": 426,
+   "bbox_mm": [
+    -175.502,
+    -19.872,
+    -0.0,
+    174.565,
+    8.061,
+    6.0
+   ],
+   "wiki_page": "D3D Universal v21.06 3D CAD",
+   "why": "The linked CAD makes this individual component available for fabrication and fit review.",
+   "risk": "426 visible top-level solids may need export and browser review.",
+   "deferred_reason": "Segmented belt model, 426 solids: neighbouring units overlap by up to 2.992 mm3, below the gate tolerance. Held until the rule for sub-threshold overlap in a part is decided."
   }
  ]
 }

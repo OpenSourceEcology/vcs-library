@@ -1,0 +1,34 @@
+id: lifetrac_through_keyway_hub
+layer: assembly
+title: LifeTrac through-keyway hub with track drive sprocket
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-through-keyway-hub.FCStd
+  source_sha256: cc055aabbe1fcdb27de72884bbd45522e7ac05cff0ce1998845618de453366f3
+  file_page: File:Throughkeywaysprocket.fcstd
+  file_timestamp: '2021-03-29T01:08:53Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

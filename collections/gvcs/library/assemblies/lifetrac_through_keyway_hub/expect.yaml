@@ -1,0 +1,22 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 9.77788
+    y:
+    - 0
+    - 9.77788
+    z:
+    - 0
+    - 2.004117452421049
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 2
+  roles:
+  - pattern: Sprocket 1
+    count: 1
+  - pattern: Pocket002
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

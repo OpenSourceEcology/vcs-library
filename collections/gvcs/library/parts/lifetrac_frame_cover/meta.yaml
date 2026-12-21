@@ -1,0 +1,33 @@
+id: lifetrac_frame_cover
+layer: part
+title: LifeTrac frame cover
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-frame-cover.FCStd
+  source_sha256: df34edbaa8b2870a053c837030d5d81d8ddbfbc55a22ed0c023c85ebe9983a5e
+  file_page: File:FrameCover.fcstd
+  file_timestamp: '2021-05-09T14:47:59Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: CreativeCommons Attribution-ShareAlike
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

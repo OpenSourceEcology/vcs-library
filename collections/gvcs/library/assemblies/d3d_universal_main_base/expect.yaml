@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 4.797741299212605
+    y:
+    - 0
+    - 11.233510677298819
+    z:
+    - 0
+    - 2.0309365748031523
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Main base assy
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

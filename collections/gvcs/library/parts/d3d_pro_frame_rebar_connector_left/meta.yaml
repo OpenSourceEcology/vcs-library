@@ -1,0 +1,37 @@
+id: d3d_pro_frame_rebar_connector_left
+layer: part
+title: D3D Pro left frame rebar connector
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Pro
+variant: v23.12
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Pro_v23.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 293213
+  source_timestamp: '2024-02-11T21:45:08Z'
+  original_filename: ose-wiki/d3d-pro-frame-rebar-connector-left.FCStd
+  source_sha256: ee2180c77eeb6e63ceaa7ea7f3950d9b7ada7b77732c16e128ab3e9e39364348
+  file_page: File:Universal Frame Rebar Connector Left.fcstd
+  file_timestamp: '2024-08-18T06:05:02Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The gallery labels separate
+  left and right connectors, and the files have matching volumes and permuted spans.
+  A possible duplicate remains pending rotation-only shape comparison and confirmation
+  that one part serves both positions.

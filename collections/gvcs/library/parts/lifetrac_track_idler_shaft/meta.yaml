@@ -1,0 +1,33 @@
+id: lifetrac_track_idler_shaft
+layer: part
+title: LifeTrac track idler shaft
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-track-idler-shaft.FCStd
+  source_sha256: f9150d0e53fd5b7406d6de926ea8fa22ce5e786b69f743cfb315080522c25742
+  file_page: File:1inch875IdlerShaft.fcstd
+  file_timestamp: '2021-04-11T14:12:47Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: CreativeCommons Attribution-ShareAlike
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null

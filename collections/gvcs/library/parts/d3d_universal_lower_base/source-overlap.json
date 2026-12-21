@@ -1,0 +1,11 @@
+{
+  "source_sha256": "083f148eb25b65abe50e7536f8ebff329231a490306bba4df81da2f933118c4e",
+  "objects": [
+    {
+      "source_object": "Pad001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

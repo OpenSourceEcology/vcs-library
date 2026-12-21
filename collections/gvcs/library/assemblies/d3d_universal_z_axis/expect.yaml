@@ -1,0 +1,28 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 2.9845931671007047
+    y:
+    - 0
+    - 0.9489550569796174
+    z:
+    - 0
+    - 11.942059749724017
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 5
+  roles:
+  - pattern: Z Rods002
+    count: 1
+  - pattern: Z Rods003
+    count: 1
+  - pattern: Z Carriage002
+    count: 1
+  - pattern: Z Motor001
+    count: 1
+  - pattern: Z Idler001
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

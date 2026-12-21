@@ -1,0 +1,34 @@
+id: d3d_universal_lcd_mount
+layer: assembly
+title: D3D Universal LCD mount
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: v21.06
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_v21.06_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 279153
+  source_timestamp: '2023-01-10T16:34:15Z'
+  original_filename: ose-wiki/d3d-universal-lcd-mount.FCStd
+  source_sha256: 415b68dc3ed92ab9cd4e36a9475184a1f0bfe47235eb3736ee78d698bf3113b5
+  file_page: File:Lcdmount.fcstd
+  file_timestamp: '2022-02-01T12:56:35Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

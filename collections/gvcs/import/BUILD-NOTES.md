@@ -55,3 +55,18 @@
 - Showing `review_notes` and the two licence fields on the machines page is a change in Iconic CAD.
 - 34 of the 36 new source files carry "All rights reserved" in FreeCAD's licence field beside the wiki's
   CC BY-SA notice. Entries keep both and stay `license_review: pending` until OSE says which applies.
+
+## Batch 2
+
+- Data only: no script changed. `import/batch-2.json` takes 70 entries from the reviewed plan; two empty `variant`
+  fields became "version not stated", and fixed-source assemblies carry `source_intersections: review`.
+- Eleven of the plan's 81 batch 2 entries are in `import/deferred.json`, each with its reason: four the extractor
+  refuses (it requires a valid, closed shape with positive volume), two parts whose source compound self-intersects,
+  one part with three overlapping visible solids, one two-stage model that is not an assembly, one whose machine
+  family is unverified, and two segmented belts with overlap below the gate tolerance.
+- Titles, variants and notes were corrected after a second review (`batch-2-review` findings applied as data edits).
+- Two files reach the wiki under more than one name with the same SHA-256: `Downholder.fcstd` is also
+  `Bottomholder.fcstd`, and `Universal_Frame_Angle_Iron_Connector_Left.fcstd` is also `Leftcorner.fcstd`.
+- `seed_library.py` and `fetch_sources.py` do not remove the files of an entry that left the batch files; the gate
+  then stops with "Entry missing from import batches". The runbook says what to delete by hand.
+- The library now has 114 entries. Release gate build `f063930234bf1428` passed all four phases with FreeCAD 1.1.3.

@@ -1,0 +1,35 @@
+id: d3d_universal_z_axis
+layer: assembly
+title: D3D Universal Z-axis layout with overlapping rod sets
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: v21.06
+description: The linked CAD provides this unit as a separate assembly for layout and
+  build review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_v21.06_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 279153
+  source_timestamp: '2023-01-10T16:34:15Z'
+  original_filename: ose-wiki/d3d-universal-z-axis.FCStd
+  source_sha256: 1b7ba178607970beefb5483081d0be555a46ff3661c2877e06dff7f45cb9868a
+  file_page: File:Unizaxis.fcstd
+  file_timestamp: '2020-08-12T01:10:04Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” Verify which rod pair to
+  use.

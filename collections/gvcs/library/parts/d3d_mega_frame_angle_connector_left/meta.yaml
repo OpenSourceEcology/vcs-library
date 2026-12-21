@@ -1,0 +1,34 @@
+id: d3d_mega_frame_angle_connector_left
+layer: part
+title: D3D Mega left frame angle connector
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Mega
+variant: v23.05
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Mega_v23.05_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 291012
+  source_timestamp: '2023-12-01T05:22:17Z'
+  original_filename: ose-wiki/d3d-mega-frame-angle-connector-left.FCStd
+  source_sha256: a7209baa67b8923ead64a04b89d658768eb8a9637d36dd89a0fe3f898859c4b5
+  file_page: File:Universal Frame Angle Iron Connector Left.fcstd
+  file_timestamp: '2023-07-08T04:27:39Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

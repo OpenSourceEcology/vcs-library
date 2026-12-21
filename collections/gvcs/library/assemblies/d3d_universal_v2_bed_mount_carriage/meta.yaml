@@ -1,0 +1,35 @@
+id: d3d_universal_v2_bed_mount_carriage
+layer: assembly
+title: D3D Universal v2 bed mount carriage
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: v2
+description: The gallery explicitly captions this model as the D3D Universal 2 bed
+  mount carriage.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Calligarov
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_v21.06_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 279153
+  source_timestamp: '2023-01-10T16:34:15Z'
+  original_filename: ose-wiki/d3d-universal-v2-bed-mount-carriage.FCStd
+  source_sha256: eaeb45a52c24909700bf3d005c4cc99ad3eb5dc734e710f1863fbe64e5b9fbbc
+  file_page: File:Uni2bedmountcarriage.fcstd
+  file_timestamp: '2022-02-01T12:10:48Z'
+  uploader: Calligarov
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The CAD page links a set-screw
+  correction elsewhere. Compatibility with the v3 bed is unverified.

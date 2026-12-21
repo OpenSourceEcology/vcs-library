@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 1.5236220472440947
+    y:
+    - 0
+    - 1.968503937007874
+    z:
+    - 0
+    - 2.204724409448819
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Pocket001
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

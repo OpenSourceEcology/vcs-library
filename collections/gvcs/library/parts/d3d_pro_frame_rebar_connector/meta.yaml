@@ -1,0 +1,34 @@
+id: d3d_pro_frame_rebar_connector
+layer: part
+title: D3D Pro frame rebar connector
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Pro
+variant: v23.12
+description: The linked CAD makes this individual component available for fabrication
+  and fit review.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Pro_v23.12_3D_CAD
+  source_wiki: wiki.opensourceecology.org
+  source_revision: 293213
+  source_timestamp: '2024-02-11T21:45:08Z'
+  original_filename: ose-wiki/d3d-pro-frame-rebar-connector.FCStd
+  source_sha256: 812b12360992aa582008913c1483845e918785037b2deb3a560921946379c904
+  file_page: File:Universal Frame Rebar Connector.fcstd
+  file_timestamp: '2024-08-18T06:04:39Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

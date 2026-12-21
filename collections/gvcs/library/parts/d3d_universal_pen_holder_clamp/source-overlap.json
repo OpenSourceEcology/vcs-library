@@ -1,0 +1,11 @@
+{
+  "source_sha256": "35fd6ed80c7f242fd683509179ab9a19a591e496b6d4ce48adb2d1d3138388a2",
+  "objects": [
+    {
+      "source_object": "Pocket005",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

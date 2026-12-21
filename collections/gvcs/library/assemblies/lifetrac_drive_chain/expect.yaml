@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 9.80872751575618
+    y:
+    - 0
+    - 1.0416000000000036
+    z:
+    - 0
+    - 16.082530155534972
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: PathArray
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

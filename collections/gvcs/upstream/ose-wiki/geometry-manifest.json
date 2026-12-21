@@ -486,6 +486,84 @@
     ]
   },
   {
+    "source_file": "axis-long-motor-side.FCStd",
+    "source_sha256": "809c8be3887abbeeaa97616463d932bbf762be09e2d9ab5bb8f7ec443b0c7e67",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket009",
+        "source_object": "Pocket009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-long-motor-side/part_001.brp",
+        "sha256": "a255fe0ee48f634f6d18cb5a5930e994b3cc8bc621d77e5752f2b0374df72fe1",
+        "volume_mm3": 29451.03956748792,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -32.000000000000185,
+      -33.0,
+      -1.286498124835963e-15,
+      27.5,
+      33.0,
+      12.0
+    ],
+    "bounds_mm": [
+      59.500000000000185,
+      66.0,
+      12.000000000000002
+    ]
+  },
+  {
+    "source_file": "axis-short-idler-side.FCStd",
+    "source_sha256": "e749c4f629f04a7903bb545094f473319f56d5a7b23911cb421d985dbecadfcd",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket",
+        "source_object": "Pocket",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-short-idler-side/part_001.brp",
+        "sha256": "cad21f03d723aca27a1188a9901ccc3041e714d9e3afa664ab6e62abc0922735",
+        "volume_mm3": 13248.51953684905,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -11.000000000000007,
+      -33.0,
+      -9.500000000000004,
+      15.000000000000005,
+      33.0,
+      2.5000000000000027
+    ],
+    "bounds_mm": [
+      26.000000000000014,
+      66.0,
+      12.000000000000007
+    ]
+  },
+  {
     "source_file": "ceb-drawer-guide.FCStd",
     "source_sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a",
     "parts": [
@@ -1629,6 +1707,1194 @@
     ]
   },
   {
+    "source_file": "d3d-mega-axis-rod.FCStd",
+    "source_sha256": "6b152d7d306c2dffc4078a3ed711640f57739f5698754b386d3591557efdbd37",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Rod 42.75in",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-axis-rod/part_001.brp",
+        "sha256": "ae8dc625d3161eca707cacf9dbe392a3cbd46b5f6defd38bc3b4e32339ff434e",
+        "volume_mm3": 54580.77412640766,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -4.0,
+      -4.0,
+      0.0,
+      4.0,
+      4.0,
+      1085.85
+    ],
+    "bounds_mm": [
+      8.0,
+      8.0,
+      1085.85
+    ]
+  },
+  {
+    "source_file": "d3d-mega-belt-peg.FCStd",
+    "source_sha256": "70150f9c287e573c1510d7d5ff0b61eca8f3e522fec837490de55cd945146984",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fusion",
+        "source_object": "Fusion",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-belt-peg/part_001.brp",
+        "sha256": "fcb47b7ad43383242ed4593f229baca6e852fbe3d833246dc7171f18b1985307",
+        "volume_mm3": 2082.144446502186,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fusion",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -4.0000000000000036,
+      -7.036084003647504,
+      -7.036084003647499,
+      22.0,
+      7.036084003647506,
+      7.036084003647511
+    ],
+    "bounds_mm": [
+      26.000000000000004,
+      14.07216800729501,
+      14.07216800729501
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-angle-connector-left.FCStd",
+    "source_sha256": "a7209baa67b8923ead64a04b89d658768eb8a9637d36dd89a0fe3f898859c4b5",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Leftcorner",
+        "source_object": "Compound001001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-angle-connector-left/part_001.brp",
+        "sha256": "d356d922b59164efb617ff16175c9cc7e5c82413e9e85f649b81b8494a286d18",
+        "volume_mm3": 146904.77881073856,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound001001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -34.90122200000002,
+      -32.0282830970522,
+      -43.10122488532563,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      106.3578505743859,
+      85.09000892943075,
+      90.09122484515193
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-angle-connector-right.FCStd",
+    "source_sha256": "343aaf68e13a303136bb42846e212965cc7ee75964c1cd54e8fd1a6a7041fa97",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Angle Iron Connector Right",
+        "source_object": "Fillet002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-angle-connector-right/part_001.brp",
+        "sha256": "89367fe03882959dd174e9518c65a50431f20b20545210ea32ceafb19d41c150",
+        "volume_mm3": 147104.48166197038,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -18.606623716863112,
+      -32.0282830970522,
+      -60.10383599999987,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      90.063252291249,
+      85.09000892943075,
+      107.09383595982618
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-angle-connector.FCStd",
+    "source_sha256": "98e1d2c9821b7f4a10b84782afd7222b575c94e4bac9164a995232b19ce45cb3",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Angle Iron Connector",
+        "source_object": "Fillet002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-angle-connector/part_001.brp",
+        "sha256": "f5b9880e4202a47fea328ede64df206537492fc3229738e1c667bb71620b9988",
+        "volume_mm3": 139021.09350502078,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -13.6353201225336,
+      -32.0282830970522,
+      -38.10122490904629,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      85.09194869691949,
+      85.09000892943075,
+      85.09122486887259
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-angle-iron.FCStd",
+    "source_sha256": "f0ddf32698bd0b5d0f22deedd86447e37a800dd55518eef15f0a02be20c6eaf9",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Angle",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-angle-iron/part_001.brp",
+        "sha256": "209040db78090352e2e6fd0fd1030ee5ce641c8342699c287940243239be4499",
+        "volume_mm3": 212007.64049999992,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      38.1,
+      38.1,
+      914.4
+    ],
+    "bounds_mm": [
+      38.1,
+      38.1,
+      914.4
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-corner-left.FCStd",
+    "source_sha256": "cf160e61f6a80292506c67d4fef00539752ad68565a31e1abaf3708651e5486e",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Left Corner Assembly Simple",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-corner-left/part_001.brp",
+        "sha256": "4b7f3769be33fbc94c618b1fbe18e85f1a20d81e14afeb7b19dcf5c890016d2a",
+        "volume_mm3": 148639.6274535979,
+        "solid_count": 7,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 7,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 40.79159303663986
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -34.90122200000002,
+      -32.0282830970522,
+      -43.10122488532563,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      106.3578505743859,
+      85.09000892943075,
+      90.09122484515193
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-corner-right.FCStd",
+    "source_sha256": "af68576b208128b29a95f29e6ac55c8c57dd8583e1e32f9c65af7e61a6327f91",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Right Corner Assembly Simple",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-corner-right/part_001.brp",
+        "sha256": "3adf0a0192c3cb3c8efd83e71f561fa1358bd01aba26965881995fa62c9ee98d",
+        "volume_mm3": 148839.30726889317,
+        "solid_count": 7,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 7,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 40.79159303663986
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -18.606623716863112,
+      -32.0282830970522,
+      -60.10383599999987,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      90.063252291249,
+      85.09000892943075,
+      107.09383595982618
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame-corner.FCStd",
+    "source_sha256": "31bacae55aac3f87992e8dce6f4c2d77d7ad515420fd0f1f8e7b2510b86ec047",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Corner Assembly Simple",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame-corner/part_001.brp",
+        "sha256": "8ce861e7b32c9e1645409bf8bf23e3433a4ef2b27d8214be5dd35a683c88f1cc",
+        "volume_mm3": 140755.9734878566,
+        "solid_count": 7,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 7,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 40.79159303663986
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -13.6353201225336,
+      -32.0282830970522,
+      -38.10122490904629,
+      71.45662857438589,
+      53.06172583237854,
+      46.9899999598263
+    ],
+    "bounds_mm": [
+      85.09194869691949,
+      85.09000892943075,
+      85.09122486887259
+    ]
+  },
+  {
+    "source_file": "d3d-mega-frame.FCStd",
+    "source_sha256": "11ee6323a66f36bae343e159ee16ec392902ed2078c318bb865fd24155319882",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Assembly Simple",
+        "source_object": "Compound017",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-frame/part_001.brp",
+        "sha256": "185f6bd71d1251f9d6b7676bd5c020def97654316d4fa1b7e4b3c16f97f2cfd8",
+        "volume_mm3": 3701731.5921178446,
+        "solid_count": 68,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 68,
+          "intersecting_pairs": 46,
+          "max_common_volume_mm3": 1335.3298575579686
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -18.991224885325625,
+      -54.10383599999987,
+      -38.10122490904629,
+      999.9712248853257,
+      999.6038359999999,
+      970.7782830970522
+    ],
+    "bounds_mm": [
+      1018.9624497706513,
+      1053.7076719999998,
+      1008.8795080060985
+    ]
+  },
+  {
+    "source_file": "d3d-mega-y-idler-carriage.FCStd",
+    "source_sha256": "da10b065a67fcdf861d9da5eebe37f43b0db2a97343b2b95009f704a4f5f5497",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Carriage 1",
+        "source_object": "Compound/Part__Mirroring001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-mega-y-idler-carriage/part_001.brp",
+        "sha256": "e074c4103ac8a746b66e4d798e0c30ca37be6b019f6ff440e20a8117156ed495",
+        "volume_mm3": 98.82696420052966,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 12704.762187964987
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Pad",
+        "source_object": "Compound/Pad",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-mega-y-idler-carriage/part_002.brp",
+        "sha256": "7b805d0612c3d5732629cba45a8b566110af03975913d77439a1f17c0ab3bc2c",
+        "volume_mm3": 14531.846287151473,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 12704.762187964987
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Carriage 4",
+        "source_object": "Compound/Pocket008",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-mega-y-idler-carriage/part_003.brp",
+        "sha256": "6497e297bb894c09932507d6624be019a519e3634511fe855eedc25fff737066",
+        "volume_mm3": 23730.784343955835,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 12704.762187964987
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Carriage 3",
+        "source_object": "Compound/Pocket007",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-mega-y-idler-carriage/part_004.brp",
+        "sha256": "bd6ce0b4c3ae5609358d95f86f91760e76b3c8b33864ef921aa3d28fff3e8623",
+        "volume_mm3": 23716.29549069025,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 12704.762187964987
+        }
+      },
+      {
+        "id": "part_005",
+        "label": "Carriage Top Y Idler Side001",
+        "source_object": "Compound/Pocket009",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-mega-y-idler-carriage/part_005.brp",
+        "sha256": "e49763139118199e76c4c48d3d871e86452978eeff8fd5e8d767c756bdd9526d",
+        "volume_mm3": 12704.762187964996,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 12704.762187964987
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -26.032784462000013,
+      -37.9999999999995,
+      -14.381360000000056,
+      48.96721553800002,
+      54.70619200000127,
+      14.61864000000004
+    ],
+    "bounds_mm": [
+      75.00000000000003,
+      92.70619200000078,
+      29.000000000000096
+    ]
+  },
+  {
+    "source_file": "d3d-mega-z-bottom-mount.FCStd",
+    "source_sha256": "351fb1f2eed06d7cc04856b3e708e0402b398015f1e53d54a3d1a82093aba706",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Z_Axis_Bottom_Mount_Simple",
+        "source_object": "Fillet",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-z-bottom-mount/part_001.brp",
+        "sha256": "7679ec6e229b9c3462e127166aee3feb3459da0e6383ae8cd05f6228bdf8d720",
+        "volume_mm3": 47871.66417895921,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -3.552713678800501e-15,
+      -68.0,
+      -25.99999999999999,
+      56.000000000000014,
+      56.5,
+      4.000000000000017
+    ],
+    "bounds_mm": [
+      56.000000000000014,
+      124.5,
+      30.000000000000007
+    ]
+  },
+  {
+    "source_file": "d3d-mega-z-top-mount.FCStd",
+    "source_sha256": "dd42e4505b52dd67ff4cfd84ca47fdbe34422845ec2830a8d25e11c833a1f3d0",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Z_Axis_Top_Mount_Simple",
+        "source_object": "Pocket002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-mega-z-top-mount/part_001.brp",
+        "sha256": "452730cf4e9afef3788e9958ebb3a6f32fb4800ee94557b5504d589751bbed44",
+        "volume_mm3": 30212.606991426113,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -7.899145298298038e-15,
+      -67.99999999999999,
+      -13.000000000000002,
+      48.00000000000003,
+      56.49999999999998,
+      4.000000000000021
+    ],
+    "bounds_mm": [
+      48.000000000000036,
+      124.49999999999997,
+      17.00000000000002
+    ]
+  },
+  {
+    "source_file": "d3d-pro-frame-rebar-connector-left.FCStd",
+    "source_sha256": "ee2180c77eeb6e63ceaa7ea7f3950d9b7ada7b77732c16e128ab3e9e39364348",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Cut",
+        "source_object": "Compound/Cut",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-pro-frame-rebar-connector-left/part_001.brp",
+        "sha256": "45bedd630f1da3614adaf1b4476801a3eac0bb145e44060b6a1cb6b8f97ebd40",
+        "volume_mm3": 6746.098530656806,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Pocket005",
+        "source_object": "Compound/Pocket005",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-pro-frame-rebar-connector-left/part_002.brp",
+        "sha256": "3cd208b0857f435bc2eaab7514b335c60513650b62a3e0e34157b0b9529953e7",
+        "volume_mm3": 145464.56276632982,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -1.4210854715202004e-14,
+      -5.000000000000001,
+      -17.53000000000003,
+      85.0,
+      85.0,
+      85.0
+    ],
+    "bounds_mm": [
+      85.00000000000001,
+      90.0,
+      102.53000000000003
+    ]
+  },
+  {
+    "source_file": "d3d-pro-frame-rebar-connector-right.FCStd",
+    "source_sha256": "a06c21a82c360496670a12bd9be0604ce996ed624fc35928b2049cb9c8326068",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Cut",
+        "source_object": "Compound/Cut",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-pro-frame-rebar-connector-right/part_001.brp",
+        "sha256": "21c0515295b707d8cc0e2ac3999b2b1752eebd99eb1f81dcf15f64fefd23f325",
+        "volume_mm3": 6746.098530656807,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Pocket005",
+        "source_object": "Compound/Pocket005",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-pro-frame-rebar-connector-right/part_002.brp",
+        "sha256": "8e52901b2bd61389d3939cf15992538ab9d9b2ccbb4352126db7b265bc6bf087",
+        "volume_mm3": 145464.5627663299,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -5.5511151231258e-15,
+      -17.53000000000003,
+      -4.999999999999999,
+      85.0,
+      85.0,
+      85.0
+    ],
+    "bounds_mm": [
+      85.0,
+      102.53000000000003,
+      90.0
+    ]
+  },
+  {
+    "source_file": "d3d-pro-frame-rebar-connector.FCStd",
+    "source_sha256": "812b12360992aa582008913c1483845e918785037b2deb3a560921946379c904",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame Rebar Connector",
+        "source_object": "Pocket005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-pro-frame-rebar-connector/part_001.brp",
+        "sha256": "293baf33fa53af5798289a02a2ff800986f550408f18e036b62c786114f6706f",
+        "volume_mm3": 145464.56276633003,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket005",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -5.5511151231258e-15,
+      -7.105427357601002e-15,
+      -3.88578058618806e-15,
+      85.0,
+      85.0,
+      85.0
+    ],
+    "bounds_mm": [
+      85.0,
+      85.0,
+      85.0
+    ]
+  },
+  {
+    "source_file": "d3d-pro-frame-rebar-mount.FCStd",
+    "source_sha256": "a34091e421c3b61091981517dca7aa4edca9040ba96a541afc3b0eb2e6f3d0e5",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket001",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-pro-frame-rebar-mount/part_001.brp",
+        "sha256": "cb4b27ffb771f8dd533cba38105694e7476ad2f123cfbe05895bdc4c834de53b",
+        "volume_mm3": 43294.62998175478,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -16.35,
+      -38.65,
+      -28.0,
+      22.35,
+      11.350000000000003,
+      28.0
+    ],
+    "bounds_mm": [
+      38.7,
+      50.0,
+      56.0
+    ]
+  },
+  {
+    "source_file": "d3d-pro-frame-rebar.FCStd",
+    "source_sha256": "e789ec7b69222690d3794c62ac95829fa06569d2fd1987258356c2d382b50105",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Rebar",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-pro-frame-rebar/part_001.brp",
+        "sha256": "baafbe424e8e30e19323cc20b5f306d71b596bd7f0314bc61ba7060cb66e4536",
+        "volume_mm3": 38003.060932312364,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -6.35,
+      -6.35,
+      0.0,
+      6.35,
+      6.35,
+      300.0
+    ],
+    "bounds_mm": [
+      12.7,
+      12.7,
+      300.0
+    ]
+  },
+  {
+    "source_file": "d3d-pro-gearless-extruder.FCStd",
+    "source_sha256": "24b0c689758085905c20209f6b053375a816831eb56c4048c482d56eacc304a9",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Gearless Extruder",
+        "source_object": "Group",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-pro-gearless-extruder/part_001.brp",
+        "sha256": "e3bb9264e9a738206822375daff9431bd8d9ff18876e4a888e044d560356fd8a",
+        "volume_mm3": 254869.53626022142,
+        "solid_count": 30,
+        "source_object_overlap": {
+          "source_object": "Group",
+          "solid_count": 30,
+          "intersecting_pairs": 10,
+          "max_common_volume_mm3": 402.1238596594936
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -69.51714993261,
+      -55.3319851307221,
+      -87.02292247828119,
+      36.5,
+      31.868528,
+      46.000000000000014
+    ],
+    "bounds_mm": [
+      106.01714993261,
+      87.2005131307221,
+      133.0229224782812
+    ]
+  },
+  {
+    "source_file": "d3d-pro-universal-frame.FCStd",
+    "source_sha256": "d880b4dae90802be31b04360af1622cb6c9e1c80b585941b86c23cce03456866",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Frame",
+        "source_object": "Group004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-pro-universal-frame/part_001.brp",
+        "sha256": "0b048be47600e66ff0e90a6bf31cb1a8ee10e2e101593720481dc54bc3e968c7",
+        "volume_mm3": 1323669.1705844745,
+        "solid_count": 68,
+        "source_object_overlap": {
+          "source_object": "Group004",
+          "solid_count": 68,
+          "intersecting_pairs": 35,
+          "max_common_volume_mm3": 182.39836231933188
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -17.530000000000044,
+      -5.000000000000006,
+      -3.6637359812630284e-15,
+      383.53000000000003,
+      371.0,
+      366.0
+    ],
+    "bounds_mm": [
+      401.06000000000006,
+      376.0,
+      366.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-base-end-closure.FCStd",
+    "source_sha256": "439769b0b8cf824828d7effc821cd71d63e4783482d55b16578d74bbc47b1a40",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Belt closure",
+        "source_object": "Pad003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-base-end-closure/part_001.brp",
+        "sha256": "c1317cc626fb2a7c1221867c6ec622fd6d945ca36c0ccba89c87643548a6a664",
+        "volume_mm3": 6652.996296269652,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      227.149689,
+      -23.890182,
+      0.0,
+      290.563354,
+      0.13941399999999998,
+      5.08
+    ],
+    "bounds_mm": [
+      63.41366500000001,
+      24.029595999999998,
+      5.08
+    ]
+  },
+  {
+    "source_file": "d3d-universal-base-motor-section.FCStd",
+    "source_sha256": "1f75d7dee47971bdfb1e10f0fae343a35dc99ceec397b402ff659814eb144919",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound006",
+        "source_object": "Compound002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-base-motor-section/part_001.brp",
+        "sha256": "439c8271a2fdc153c18f6abd3e1c02aaad2300d96c723b9d5a8ea65c08bc2270",
+        "volume_mm3": 133927.75876994492,
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound002",
+          "solid_count": 3,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 407.8229156050034
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -58.51923403500021,
+      -91.53148598670049,
+      0.0,
+      64.16134596500002,
+      44.299798033,
+      56.197965013840076
+    ],
+    "bounds_mm": [
+      122.68058000000023,
+      135.8312840197005,
+      56.197965013840076
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-carbon-fiber-blanket.FCStd",
+    "source_sha256": "44999d3c58acf52a87123e0426c3fd312f9e62eee96bf424d65c121f3f5da7e9",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "D3DUniversal3CarbonFiberBlanket",
+        "source_object": "Box",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-carbon-fiber-blanket/part_001.brp",
+        "sha256": "e05a6250f8ccccacda3f573b8ac8f198fb3e811f38be42a349df75073bc67bec",
+        "volume_mm3": 58800.0,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Box",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -70.0,
+      -70.0,
+      0.0,
+      70.0,
+      70.0,
+      3.0
+    ],
+    "bounds_mm": [
+      140.0,
+      140.0,
+      3.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-carbon-fiber-strip.FCStd",
+    "source_sha256": "d4a9a3b07a77e13bbf8e07eaf7ad6c1b3edf4946eaddc0d1ae252025151856c0",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "D3DUniversal3CarbonFiberStrip",
+        "source_object": "Box",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-carbon-fiber-strip/part_001.brp",
+        "sha256": "64ff290bfa2c9a21febf8087423bc0426031a2aef9e33ca5534e357cac4bf26a",
+        "volume_mm3": 7741.919999999999,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Box",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -12.7,
+      -50.8,
+      0.0,
+      12.7,
+      50.8,
+      3.0
+    ],
+    "bounds_mm": [
+      25.4,
+      101.6,
+      3.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-clamp.FCStd",
+    "source_sha256": "b7055281c2794c25b0dcf5f8f239ef95145bd630ff6511770b6a8e49e002a341",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad003",
+        "source_object": "Pad003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-clamp/part_001.brp",
+        "sha256": "fdbad6bf1ac7bd23c13e90bd502d0c95aff81bd9e4eda014b596e70d98ddffcd",
+        "volume_mm3": 6043.1420051792975,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -9.003582000000002,
+      -2.644614000000001,
+      -2.069920952595988,
+      24.376706506338834,
+      16.965965000000004,
+      16.0
+    ],
+    "bounds_mm": [
+      33.380288506338836,
+      19.610579000000005,
+      18.06992095259599
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-rod.FCStd",
+    "source_sha256": "f1835f55421b75f31885f6b39cf0a43ce26a00dc3d46025212f8c73c3c91d10d",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "BedRod",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-rod/part_001.brp",
+        "sha256": "5b3e11e251da5c455bc3340b446a8ff7992a850c548ec52d73ff77b92353fb5f",
+        "volume_mm3": 9550.441666912975,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -4.0,
+      -4.0,
+      0.0,
+      4.0,
+      4.0,
+      190.0
+    ],
+    "bounds_mm": [
+      8.0,
+      8.0,
+      190.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-spacer.FCStd",
+    "source_sha256": "512d4a5041dcb727e280eb7b7a0a28f558524542317cbed58fad28434b0d4c4a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-spacer/part_001.brp",
+        "sha256": "2679ee775a33d53772c41ff48c68c64575de1133b6477ceb6b26a0485025579b",
+        "volume_mm3": 863.9379797371934,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -9.0,
+      -9.0,
+      0.0,
+      9.0,
+      9.0,
+      4.0
+    ],
+    "bounds_mm": [
+      18.0,
+      18.0,
+      4.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-bed-wire-clamp.FCStd",
+    "source_sha256": "07733e34118063404c692f2ff3157d75fae2654145ac060b570f5dac222f8656",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket001",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-bed-wire-clamp/part_001.brp",
+        "sha256": "82842de6e23e0e681d3572b0d240928eb8b5f0f7f6cdbdd2b12ed5be8f86a530",
+        "volume_mm3": 3697.1771306825835,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -31.31339641933049,
+      -32.28906230404562,
+      -0.05229439652667062,
+      -21.625698697325607,
+      0.887949311497465,
+      17.364234580984363
+    ],
+    "bounds_mm": [
+      9.687697722004884,
+      33.17701161554309,
+      17.41652897751103
+    ]
+  },
+  {
     "source_file": "d3d-universal-carriage-side-motor.FCStd",
     "source_sha256": "2d84951acc6f9c5c6fadf16d9e55b2ab2f30ab9381da40f7f537c1177331d772",
     "parts": [
@@ -1665,6 +2931,45 @@
       79.30252827069302,
       74.00000381469721,
       52.04543846191694
+    ]
+  },
+  {
+    "source_file": "d3d-universal-controller-base.FCStd",
+    "source_sha256": "595aceef528698ae8dc41d03cbfbe04d80e894d2e834fce156feca795c63fb00",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Part 2",
+        "source_object": "Pocket002001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-controller-base/part_001.brp",
+        "sha256": "07e715905432b5b89df143225b0a30ba0229a41a4e40f72221bad556cb32377d",
+        "volume_mm3": 57649.865373850436,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket002001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -56.09995303500034,
+      -241.03137317039,
+      -0.03578900000000207,
+      63.73260896500001,
+      -100.24542998669983,
+      38.076366
+    ],
+    "bounds_mm": [
+      119.83256200000035,
+      140.78594318369016,
+      38.112155
     ]
   },
   {
@@ -1746,6 +3051,45 @@
     ]
   },
   {
+    "source_file": "d3d-universal-extruder-cooling-sensor-mount.FCStd",
+    "source_sha256": "f650c11dfe34269e84ae0cc9f3c77f7572d5fee91d1c63fcdd88f65b2678ef35",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Sensor Holder002",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-extruder-cooling-sensor-mount/part_001.brp",
+        "sha256": "0f49284178dff4826329930f6a832db1264daa51eca4bc5bd26e98257b3ebd88",
+        "volume_mm3": 30093.41023334807,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -67.01603159956278,
+      -51.96353746259871,
+      -87.02292247828119,
+      -19.016027689703833,
+      31.663662919216666,
+      17.002532912582257
+    ],
+    "bounds_mm": [
+      48.00000390985895,
+      83.62720038181537,
+      104.02545539086344
+    ]
+  },
+  {
     "source_file": "d3d-universal-gearless-extruder-main.FCStd",
     "source_sha256": "f04170fe226932ed36f24f34bf5c8733380973eb958ebd2dec23196f24ad32a2",
     "parts": [
@@ -1821,6 +3165,382 @@
       51.22566656295322,
       28.000000000000004,
       18.000000000000004
+    ]
+  },
+  {
+    "source_file": "d3d-universal-lcd-mount.FCStd",
+    "source_sha256": "415b68dc3ed92ab9cd4e36a9475184a1f0bfe47235eb3736ee78d698bf3113b5",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Mount Vertical Gussets003",
+        "source_object": "Compound/Pad039",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-lcd-mount/part_001.brp",
+        "sha256": "5994060c17063afa4efa0a4929c3a865cf35cfd435c59f5360f2288f0a9b925c",
+        "volume_mm3": 1137.548230000001,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 11,
+          "intersecting_pairs": 17,
+          "max_common_volume_mm3": 435.2784682392395
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Mount Gussets004",
+        "source_object": "Compound/Pad041",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-lcd-mount/part_002.brp",
+        "sha256": "177a572423e7edbab7468a4e4cdc5881ded1238ae5f21ed9b6e302b55c8b1109",
+        "volume_mm3": 854.2986368050827,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 11,
+          "intersecting_pairs": 17,
+          "max_common_volume_mm3": 435.2784682392395
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Fillet001",
+        "source_object": "Compound/Fillet001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-lcd-mount/part_003.brp",
+        "sha256": "4275a2ab5c12f52f1e5d3317e39a62eed40de163e5e5f4266f23ae48f4296802",
+        "volume_mm3": 2285.5667856743003,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 11,
+          "intersecting_pairs": 17,
+          "max_common_volume_mm3": 435.2784682392395
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Fillet003",
+        "source_object": "Compound/Fillet003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-lcd-mount/part_004.brp",
+        "sha256": "f707738996f16c322d127e9eba565027c118d64005fde7b2d5827e1ed77a6ee4",
+        "volume_mm3": 7402.667719943986,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 11,
+          "intersecting_pairs": 17,
+          "max_common_volume_mm3": 435.2784682392395
+        }
+      },
+      {
+        "id": "part_005",
+        "label": "Fillet005",
+        "source_object": "Compound/Fillet005",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-lcd-mount/part_005.brp",
+        "sha256": "d6f3882caf1c990d5bb4440deb1c242cbe7772ab020b49e6cf7b088b51435076",
+        "volume_mm3": 3037.280616581562,
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 11,
+          "intersecting_pairs": 17,
+          "max_common_volume_mm3": 435.2784682392395
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -47.89385503200037,
+      -249.20348187909306,
+      0.32643801222897384,
+      53.135609371508366,
+      -241.20348187907993,
+      104.61153261603036
+    ],
+    "bounds_mm": [
+      101.02946440350874,
+      8.00000000001313,
+      104.28509460380138
+    ]
+  },
+  {
+    "source_file": "d3d-universal-lower-base.FCStd",
+    "source_sha256": "083f148eb25b65abe50e7536f8ebff329231a490306bba4df81da2f933118c4e",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad001",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-lower-base/part_001.brp",
+        "sha256": "382510ad8827886fb92f1718a551685e08d3ed43d16a93c7ce0b8b1b5a1cd205",
+        "volume_mm3": 160914.20909124205,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -71.53638503500002,
+      -91.53148598670049,
+      -3.375077994860476e-14,
+      63.73260896500002,
+      58.96862682961034,
+      58.0
+    ],
+    "bounds_mm": [
+      135.26899400000005,
+      150.50011281631083,
+      58.000000000000036
+    ]
+  },
+  {
+    "source_file": "d3d-universal-lower-bed-plate.FCStd",
+    "source_sha256": "338b6f665527ed9b5d6403498cca16c88209e138db067a4e4dfb0ecd7f867e43",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "LowerBedPlate",
+        "source_object": "Cut",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-lower-bed-plate/part_001.brp",
+        "sha256": "e51605bfd6ca9c83767f32177fa729c9a0f8a096709dd91554293ee36b6f4320",
+        "volume_mm3": 37409.161065788314,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      0.0,
+      0.0,
+      -1.1102230246251565e-16,
+      153.0,
+      153.0,
+      1.6
+    ],
+    "bounds_mm": [
+      153.0,
+      153.0,
+      1.6
+    ]
+  },
+  {
+    "source_file": "d3d-universal-main-base-body.FCStd",
+    "source_sha256": "224f176476a3d2222c21c37daf4e5c29c72a9d80d77448dc78415ca0db1a28bf",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket097003",
+        "source_object": "Pocket097002001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-main-base-body/part_001.brp",
+        "sha256": "4ce54ae13b990f6df4955258901376a4fce99d1f5bff7577bce98bd3a9b59d09",
+        "volume_mm3": 264413.93556452804,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket097002001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -71.53857936405197,
+      -241.03137317039,
+      -0.03578900000000207,
+      63.732608965000004,
+      58.96862682961034,
+      58.0
+    ],
+    "bounds_mm": [
+      135.27118832905197,
+      300.00000000000034,
+      58.035789
+    ]
+  },
+  {
+    "source_file": "d3d-universal-main-base.FCStd",
+    "source_sha256": "3ae0a7ad46bc8d09e686076de245b7fc790d39493c222d28ecbe96d2498746d2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Main base assy",
+        "source_object": "Compound001002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-main-base/part_001.brp",
+        "sha256": "6bcbe804f28c6cb5757c82e69fe1d9237d41f75256cf345fa44544d5c41292d5",
+        "volume_mm3": 144165.98983806276,
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "Compound001002",
+          "solid_count": 6,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 819.6472117050455
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -58.13002003500015,
+      -241.03137317039,
+      -0.03578900000000207,
+      63.73260896500002,
+      44.29979803300001,
+      51.55000000000007
+    ],
+    "bounds_mm": [
+      121.86262900000017,
+      285.33117120339,
+      51.58578900000007
+    ]
+  },
+  {
+    "source_file": "d3d-universal-one-piece-base.FCStd",
+    "source_sha256": "3a1562e19d15e9acfbe212ae72d152ffaf5fff18bd69ab072ef055f868c8b487",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Base",
+        "source_object": "Pocket097001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-one-piece-base/part_001.brp",
+        "sha256": "befd5593240e7826120360211bb3ae7117cb5c71230d3d6c844163d6986a477c",
+        "volume_mm3": 347824.6592505294,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket097001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -160.31496285131038,
+      -241.03137317039,
+      -0.03578900000000207,
+      63.732608965000004,
+      58.96862682961034,
+      58.0
+    ],
+    "bounds_mm": [
+      224.04757181631038,
+      300.00000000000034,
+      58.035789
+    ]
+  },
+  {
+    "source_file": "d3d-universal-pen-holder-clamp.FCStd",
+    "source_sha256": "35fd6ed80c7f242fd683509179ab9a19a591e496b6d4ce48adb2d1d3138388a2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket005",
+        "source_object": "Pocket005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-pen-holder-clamp/part_001.brp",
+        "sha256": "2b4b1d5c1416a386914f3f5297b908fa53ebed6b6eb21fc4f12b71186f793527",
+        "volume_mm3": 9298.388781139753,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket005",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -16.694794,
+      -48.570892,
+      0.0,
+      32.7112433182125,
+      -7.328225,
+      22.000223
+    ],
+    "bounds_mm": [
+      49.406037318212505,
+      41.242667,
+      22.000223
+    ]
+  },
+  {
+    "source_file": "d3d-universal-plotter-pen.FCStd",
+    "source_sha256": "ebd46c858663f393accebb09f713a52aee79af518a16048502de287a43b01a3f",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad012",
+        "source_object": "Pad012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-plotter-pen/part_001.brp",
+        "sha256": "e524b6ec4b0fb326ebada60cabb50f368b23198a93ed47e0b838f8482cb3da01",
+        "volume_mm3": 32063.90832679119,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -37.501545,
+      -16.585786437626908,
+      -4.263256414560601e-14,
+      37.5,
+      69.808182,
+      40.124547321881344
+    ],
+    "bounds_mm": [
+      75.001545,
+      86.39396843762691,
+      40.12454732188139
     ]
   },
   {
@@ -1993,6 +3713,45 @@
       72.46122741699091,
       84.36852800000099,
       106.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-rework-spool-holder-rod.FCStd",
+    "source_sha256": "80d4b587b2346e95f2ecb3f75f60d7ccaaefb082c67eb32852f5107e97f67917",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fillet003",
+        "source_object": "Fillet003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-spool-holder-rod/part_001.brp",
+        "sha256": "c75dc1e21c7b3f4d5bd71afda71df189cde82e64a4ea9a9a7f6610c27f68a7a6",
+        "volume_mm3": 8125.7069048800395,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -10.82392200292394,
+      -38.00000000000001,
+      -10.823922002924094,
+      10.82392200292394,
+      78.0,
+      10.823922002923787
+    ],
+    "bounds_mm": [
+      21.64784400584788,
+      116.0,
+      21.64784400584788
     ]
   },
   {
@@ -2408,6 +4167,295 @@
     ]
   },
   {
+    "source_file": "d3d-universal-spool-holder.FCStd",
+    "source_sha256": "9cba65e2f7ec1cda5022303fcd4dd58580376570610cf9c7221c72ffbd643db6",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fillet002",
+        "source_object": "Fillet002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-spool-holder/part_001.brp",
+        "sha256": "3ed4420cd6a4d77b763f90140dc91f0deb676fda13305ffc2def1f326bbd00be",
+        "volume_mm3": 29400.33406288773,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      227.23042299999997,
+      -33.999999999999496,
+      326.3146269667362,
+      344.9439933408101,
+      5.590135094668478e-13,
+      359.6532904185676
+    ],
+    "bounds_mm": [
+      117.71357034081012,
+      34.00000000000006,
+      33.338663451831394
+    ]
+  },
+  {
+    "source_file": "d3d-universal-upper-bed-plate.FCStd",
+    "source_sha256": "5f4bf9a29e55af866a4ff490721918915504fcab45deea3d1567d5b0fbbf436e",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "UpperBedPlate",
+        "source_object": "Fusion",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-upper-bed-plate/part_001.brp",
+        "sha256": "7bbdfd12e722287e7476e2c8326cb800481b0d70577ab8dba8fb733bf64234e8",
+        "volume_mm3": 37834.55139077728,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fusion",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      153.0,
+      153.0,
+      7.300000000000001
+    ],
+    "bounds_mm": [
+      153.0,
+      153.0,
+      7.300000000000001
+    ]
+  },
+  {
+    "source_file": "d3d-universal-v2-bed-mount-carriage.FCStd",
+    "source_sha256": "eaeb45a52c24909700bf3d005c4cc99ad3eb5dc734e710f1863fbe64e5b9fbbc",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket014001",
+        "source_object": "Compound/Pocket014001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-v2-bed-mount-carriage/part_001.brp",
+        "sha256": "c809b81450a26a1eb7764e3a48aebe111ad2124b76b2a9bee71a9d5df23c7989",
+        "volume_mm3": 58922.829217554485,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Carriage 002",
+        "source_object": "Compound/Pocket011001",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/d3d-universal-v2-bed-mount-carriage/part_002.brp",
+        "sha256": "331eeb0a8cde2e84a5b9d42f888f1b4893bd669a4d772e8fd8f9f104f16dee22",
+        "volume_mm3": 23699.017328646358,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -35.49158959851583,
+      -51.84556900000003,
+      -12.000008821487874,
+      28.98203400000004,
+      51.64134200000124,
+      45.724808377067625
+    ],
+    "bounds_mm": [
+      64.47362359851587,
+      103.48691100000127,
+      57.7248171985555
+    ]
+  },
+  {
+    "source_file": "d3d-universal-v2106-spool-rod.FCStd",
+    "source_sha256": "7fb3648d7c462e70216ba46ef4cbe7d473a03e2ef0f43221e04e5a15ed179a25",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "SpoolRod",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-v2106-spool-rod/part_001.brp",
+        "sha256": "a77c13050882c77ecaa1d86372ca67f571bdf9ccdcf192adebea3a9173f3af5b",
+        "volume_mm3": 8796.459430051425,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -4.0,
+      -4.0,
+      0.0,
+      4.0,
+      4.0,
+      175.0
+    ],
+    "bounds_mm": [
+      8.0,
+      8.0,
+      175.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-wire-box-cover.FCStd",
+    "source_sha256": "6d217b649793287f9d98aec2d92b416e6109262941494324680141a39fd77819",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Electric Cover",
+        "source_object": "Compound003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-wire-box-cover/part_001.brp",
+        "sha256": "1b4dc3098588092a1dfa0c3b2f3db1bb47ee9e2033ee5b8cb3ae83d36af959b0",
+        "volume_mm3": 13990.358590993907,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound003",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -244.8097660084746,
+      -30.204435348479507,
+      53.58189750379998,
+      -176.844267296,
+      6.795564651520509,
+      125.57033550379998
+    ],
+    "bounds_mm": [
+      67.96549871247461,
+      37.000000000000014,
+      71.988438
+    ]
+  },
+  {
+    "source_file": "d3d-universal-wooden-base.FCStd",
+    "source_sha256": "14fbc6a46a81dc8349b66d1acf0368fb6deb8db6d9c559a4e1cb6690494e9695",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "D3DUniversal3WoodenBase",
+        "source_object": "Box",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-wooden-base/part_001.brp",
+        "sha256": "4f90740c9ede64d4d96abf05f26a6d6fc272e9de98bcf2cd13edce56235d9ce5",
+        "volume_mm3": 4216784.0,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Box",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -143.0,
+      -194.0,
+      0.0,
+      143.0,
+      194.0,
+      38.0
+    ],
+    "bounds_mm": [
+      286.0,
+      388.0,
+      38.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-x-axis.FCStd",
+    "source_sha256": "e6ec8284a22398a52e3e07db24fd9130861031a64380537b1d356a0c9e8e2c60",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "X Axis",
+        "source_object": "Group002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-x-axis/part_001.brp",
+        "sha256": "21f5f1d339048eb185128c68c64e251a9c427337c020d121fd15781c9479f705",
+        "volume_mm3": 163700.75090667303,
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "Group002",
+          "solid_count": 6,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 1.9019925047651678
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -262.471710076647,
+      -66.92226395998601,
+      58.378334929856,
+      39.0,
+      21.433643999993,
+      111.41659743677802
+    ],
+    "bounds_mm": [
+      301.471710076647,
+      88.355907959979,
+      53.03826250692202
+    ]
+  },
+  {
     "source_file": "d3d-universal-xz-motor-bracket.FCStd",
     "source_sha256": "024b907624e93136f0857f9bd696cdb5b04fbe0be6cfbcc58e69fd26ae2a7355",
     "parts": [
@@ -2444,6 +4492,84 @@
       47.00000000000015,
       90.0,
       59.50000000000003
+    ]
+  },
+  {
+    "source_file": "d3d-universal-xz-rod.FCStd",
+    "source_sha256": "55edd5b6a2a44b02b66022fa8077179455788b1ac06f367d4ccecf99d9dfc25b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "XZAxisRod",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-xz-rod/part_001.brp",
+        "sha256": "7b8605f9d41b9013e5cff241a7fda95e76491dc0dc102eb14accd1bf7aff7af7",
+        "volume_mm3": 15330.972149518198,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -4.0,
+      -4.0,
+      0.0,
+      4.0,
+      4.0,
+      305.0
+    ],
+    "bounds_mm": [
+      8.0,
+      8.0,
+      305.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-y-axis.FCStd",
+    "source_sha256": "6b194518df813311428b2521fc363f9b7ab623f18ba830f415214d82eeb3d903",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Y Axis",
+        "source_object": "Group003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-y-axis/part_001.brp",
+        "sha256": "2e4817d9768c065358b4d29b96483295cb1ab45122106b207f0a7ca17034e2db",
+        "volume_mm3": 381080.84980215196,
+        "solid_count": 13,
+        "source_object_overlap": {
+          "source_object": "Group003",
+          "solid_count": 13,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 67500.00000000006
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -196.67600181554258,
+      -241.20348103782703,
+      10.986994509217393,
+      -46.66075512474615,
+      100.00000000000003,
+      57.41603481554254
+    ],
+    "bounds_mm": [
+      150.01524669079643,
+      341.20348103782703,
+      46.42904030632515
     ]
   },
   {
@@ -2522,6 +4648,242 @@
       59.5,
       90.0,
       16.000000000000007
+    ]
+  },
+  {
+    "source_file": "d3d-universal-y-rod.FCStd",
+    "source_sha256": "355238309a3b88c8caba165c603955ee5577f15acc181d048bfbc959396511a7",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "YAxisRod",
+        "source_object": "Cylinder",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-y-rod/part_001.brp",
+        "sha256": "aa779f2f3b1c55998c8764b362df106e1580b0d923d9edf9be9b138f55a3e4a5",
+        "volume_mm3": 17894.51175484747,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Vincenzo Calligaro",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      -4.0,
+      -4.0,
+      0.0,
+      4.0,
+      4.0,
+      356.0
+    ],
+    "bounds_mm": [
+      8.0,
+      8.0,
+      356.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-z-axis.FCStd",
+    "source_sha256": "1b7ba178607970beefb5483081d0be555a46ff3661c2877e06dff7f45cb9868a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Z Rods002",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-axis/part_001.brp",
+        "sha256": "4186f3a6b7d149a19241ddafdd2624a61be8103bd8775e3d90450d8286e430c3",
+        "volume_mm3": 30159.289474462035,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Z Rods003",
+        "source_object": "Pad046",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-axis/part_002.brp",
+        "sha256": "0606617482ef6bc91eec9401e86c5778332a186680a22cf34a76a34014420fc2",
+        "volume_mm3": 30159.289474462043,
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Pad046",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Z Carriage002",
+        "source_object": "Pocket083",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-axis/part_003.brp",
+        "sha256": "f1c29099e66afad61d258f573fd5f21dc3fee95d184c22fe00da1a83a0ed9b51",
+        "volume_mm3": 55493.65534003512,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket083",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Z Motor001",
+        "source_object": "Pocket082",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-axis/part_004.brp",
+        "sha256": "9a91aa218664ab65ac788a15c0485a48bf7e89630dc2e67a3fb8a1f87d2cdfa7",
+        "volume_mm3": 46307.012264799996,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket082",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_005",
+        "label": "Z Idler001",
+        "source_object": "Pocket081",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-axis/part_005.brp",
+        "sha256": "69b5928dfad86d9a53a6dbd6a8f532289474aebc0258f87b462b59d774c4e936",
+        "volume_mm3": 27266.81687814091,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket081",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -36.92192916093858,
+      20.846507766183002,
+      13.88653206431,
+      38.88673728341931,
+      44.94996621346528,
+      317.2148497073
+    ],
+    "bounds_mm": [
+      75.8086664443579,
+      24.10345844728228,
+      303.32831764299
+    ]
+  },
+  {
+    "source_file": "d3d-universal-z-to-x-carriage.FCStd",
+    "source_sha256": "31c28eb76e2d2f0bf36d74364cc5f54a27f570c77ec92c11380c6c10e4950cf5",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Carriage 2",
+        "source_object": "Pocket012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-to-x-carriage/part_001.brp",
+        "sha256": "2e006166d6b65542242279c612c0658757fa9a31484ed855a3db99abe11d8743",
+        "volume_mm3": 23694.62313472806,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Fillet001",
+        "source_object": "Fillet001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-z-to-x-carriage/part_002.brp",
+        "sha256": "f8e8c874a3162a73c8364aec68a0d1673c2b544152607b23dca1fb3dc290a916",
+        "volume_mm3": 23645.911112455975,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -36.91793997126094,
+      20.87916586846596,
+      64.32741054883805,
+      39.08206518332747,
+      44.879183511454876,
+      114.8282070192241
+    ],
+    "bounds_mm": [
+      76.00000515458842,
+      24.000017642988915,
+      50.50079647038605
+    ]
+  },
+  {
+    "source_file": "lifetrac-drive-chain.FCStd",
+    "source_sha256": "91de43aa90a4a3f413a5329352290e6020427395d5298dd795240c665e5aba7d",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "PathArray",
+        "source_object": "PathArray",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-drive-chain/part_001.brp",
+        "sha256": "c7f0c985216864046398b203663738a019c23c67b7ca0e3a91e1fc106278c942",
+        "volume_mm3": 594965.6753999719,
+        "solid_count": 34,
+        "source_object_overlap": {
+          "source_object": "PathArray",
+          "solid_count": 34,
+          "intersecting_pairs": 16,
+          "max_common_volume_mm3": 7563.221187372178
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -124.57083015012493,
+      -13.22832000000003,
+      -284.28904742874585,
+      124.57084875008204,
+      13.228320000000064,
+      124.20721852184245
+    ],
+    "bounds_mm": [
+      249.14167890020695,
+      26.456640000000093,
+      408.4962659505883
     ]
   },
   {
@@ -2724,6 +5086,45 @@
     ]
   },
   {
+    "source_file": "lifetrac-frame-cover.FCStd",
+    "source_sha256": "df34edbaa8b2870a053c837030d5d81d8ddbfbc55a22ed0c023c85ebe9983a5e",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "BaseCover",
+        "source_object": "Extrude",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-frame-cover/part_001.brp",
+        "sha256": "33401174c08a26839e05b546d4bcdbe8fd5801eed0717d26a679ee534c1f18ab",
+        "volume_mm3": 4874513.944446647,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Extrude",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -396.494,
+      14.478000000000208,
+      0.0,
+      396.494,
+      736.0039503786195,
+      12.7
+    ],
+    "bounds_mm": [
+      792.988,
+      721.5259503786193,
+      12.7
+    ]
+  },
+  {
     "source_file": "lifetrac-motor-coupler.FCStd",
     "source_sha256": "ef0b953bfdcef41e19f47b670fc85f634379c09d6efe191f0ddfd2101c5aa87c",
     "parts": [
@@ -2799,6 +5200,45 @@
       207.30352000000005,
       774.7,
       406.4
+    ]
+  },
+  {
+    "source_file": "lifetrac-shaft-sprocket-coupler.FCStd",
+    "source_sha256": "2984a1976f8db9d342b7eb8ca65bf7b7ad4dd4615785b593154d996a0c526e96",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "MotorSprocketCoupler",
+        "source_object": "Cut",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-shaft-sprocket-coupler/part_001.brp",
+        "sha256": "8b1b944c8e49713451680dd7df6c184aba5a529b535b146f0b565955058ee1b6",
+        "volume_mm3": 35292.96764957682,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -25.4,
+      -25.4,
+      0.0,
+      25.4,
+      25.4,
+      28.575
+    ],
+    "bounds_mm": [
+      50.8,
+      50.8,
+      28.575
     ]
   },
   {
@@ -2889,6 +5329,139 @@
     ]
   },
   {
+    "source_file": "lifetrac-through-keyway-hub.FCStd",
+    "source_sha256": "cc055aabbe1fcdb27de72884bbd45522e7ac05cff0ce1998845618de453366f3",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Sprocket 1",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-through-keyway-hub/part_001.brp",
+        "sha256": "936720531ef8dcabdc7cfe0da1aaf5a7e85734092a98e2fe1b56b8a7abf6ad2f",
+        "volume_mm3": 270488.4212121089,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Pocket002",
+        "source_object": "Pocket002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-through-keyway-hub/part_002.brp",
+        "sha256": "129f08cb5f849d19b8b2100faa0c1558b0f88e53d9358bb0ba7babfe57fc62e5",
+        "volume_mm3": 128859.31292122375,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -123.96866978675526,
+      -124.22031626613648,
+      0.0,
+      124.38948221324473,
+      124.13783573386351,
+      50.904583291494646
+    ],
+    "bounds_mm": [
+      248.358152,
+      248.358152,
+      50.904583291494646
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-drive-shaft.FCStd",
+    "source_sha256": "a5a23e450da13fc8db222e86defa8eb46db5936cbce2429bceeada2f9f574e69",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "1inch875DriveShaft",
+        "source_object": "Cut",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-drive-shaft/part_001.brp",
+        "sha256": "e8c2371f4681b7c88f101a594f533a5dc175ad6037c9f093b462fb954a6bfcfd",
+        "volume_mm3": 473171.99813444406,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -23.8125,
+      -23.8125,
+      -98.425,
+      23.8125,
+      23.8125,
+      173.152
+    ],
+    "bounds_mm": [
+      47.625,
+      47.625,
+      271.577
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-idler-shaft.FCStd",
+    "source_sha256": "f9150d0e53fd5b7406d6de926ea8fa22ce5e786b69f743cfb315080522c25742",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "1inch875IdlerShaft",
+        "source_object": "Cut",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-idler-shaft/part_001.brp",
+        "sha256": "4c393cf6206aa6fd6876c29986acde5647fb30b8d06aa4e38779776a8e0d31b1",
+        "volume_mm3": 342499.2490430107,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -23.8125,
+      -23.8125,
+      -98.425,
+      23.8125,
+      23.8125,
+      98.425
+    ],
+    "bounds_mm": [
+      47.625,
+      47.625,
+      196.85
+    ]
+  },
+  {
     "source_file": "lifetrac-track-idler.FCStd",
     "source_sha256": "9d32674ab2ff67a75ff916714f2911754637e5aaf8c5878843fbbd09877c337b",
     "parts": [
@@ -2928,6 +5501,93 @@
     ]
   },
   {
+    "source_file": "lifetrac-track-loop.FCStd",
+    "source_sha256": "5143e41b621d5289281965407b6441179920af93f350a2065fc3b93376337766",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "PathArray",
+        "source_object": "PathArray",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-loop/part_001.brp",
+        "sha256": "c1dcc876a8fb5d0305c28069f4cdbc7fd53c57cfe2b3c208641645b46d7f60db",
+        "volume_mm3": 10540550.834547533,
+        "solid_count": 52,
+        "source_object_overlap": {
+          "source_object": "PathArray",
+          "solid_count": 52,
+          "intersecting_pairs": 32,
+          "max_common_volume_mm3": 76164.05708139582
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Sprocket 2",
+        "source_object": "Pad007",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-loop/part_002.brp",
+        "sha256": "434fa6df4bf17a7e155cf01e00bdbecebd3f536f23d967cdf92f8a9f2c65e634",
+        "volume_mm3": 270488.42121210834,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad007",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Sprocket 1",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-loop/part_003.brp",
+        "sha256": "6d5fee14b4d521da70f3f8f90cdb3b709a3af7a2a1a4f3b2540e42eefd9205b5",
+        "volume_mm3": 270488.4212121085,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Sprocket 3",
+        "source_object": "Pad008",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-loop/part_004.brp",
+        "sha256": "3b601cabba030391d0d821837d3728c3e52dd371d19bcacd040b79086eb980b2",
+        "volume_mm3": 270488.42121210846,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad008",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -1255.6501428988904,
+      -127.00000151395723,
+      -987.0259851252306,
+      -451.40848236596645,
+      460.9406822119551,
+      -242.42041411859555
+    ],
+    "bounds_mm": [
+      804.241660532924,
+      587.9406837259123,
+      744.605571006635
+    ]
+  },
+  {
     "source_file": "lifetrac-track-motor-drive.FCStd",
     "source_sha256": "bd11544e14e908188a11488dbe054a5a8e65359b66f9fd6f33d0a923c8d8ec54",
     "parts": [
@@ -2964,6 +5624,45 @@
       259.461,
       135.63600000000002,
       119.0625
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-sprocket-coupler.FCStd",
+    "source_sha256": "479b6f52220febad8eee523f089153e71e2eb194a2ecd9456671701a07342f29",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "TrackSprocketCoupler",
+        "source_object": "Fusion001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-sprocket-coupler/part_001.brp",
+        "sha256": "e31cb34419f635c46a625ff87518e8c878a54ef35b82bd7c98948d0a4f310f7a",
+        "volume_mm3": 157464.49867859719,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fusion001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -39.6875,
+      -39.6875,
+      -25.4,
+      53.228700003937455,
+      39.6875,
+      25.400000000000006
+    ],
+    "bounds_mm": [
+      92.91620000393746,
+      79.375,
+      50.800000000000004
     ]
   },
   {
@@ -3131,6 +5830,253 @@
       609.6000000000001,
       792.9876737935824,
       722.3482703226282
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-wheel.FCStd",
+    "source_sha256": "ec610ea69f178c859a426ae6c64f0ede259a6a82c3c92ab2351b48b4a91d4a55",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "BMER2-250 motor",
+        "source_object": "Pad003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_001.brp",
+        "sha256": "64e875fb747fe9180c4b3133d8b91b5203d617d391ca06b4a178ac71ebd8de50",
+        "volume_mm3": 2589226.15789082,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Geardown",
+        "source_object": "Pad004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_002.brp",
+        "sha256": "670c0ee80006b2dba87938804363f463020b2f4011f3a28211630d495742562b",
+        "volume_mm3": 8768082.71443179,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Shafts",
+        "source_object": "Pad005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_003.brp",
+        "sha256": "a1deb8dcb843ab93ee3cf3eae1e6d9af6676377bd343e44e5682f2c3d47dc774",
+        "volume_mm3": 1329540.697940019,
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Pad005",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Sprocket 1",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_004.brp",
+        "sha256": "e2952527eb5d5d49686098f3482f17dd873a05f25a5b9e5f40eb68b125a33ca1",
+        "volume_mm3": 270488.4212121087,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_005",
+        "label": "Sprocket 2",
+        "source_object": "Pad007",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_005.brp",
+        "sha256": "64a6cc16a8254252190523934843276d3a341f37d5b8d5d874c3737cde8bb734",
+        "volume_mm3": 270488.4212121087,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad007",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_006",
+        "label": "Sprocket 3",
+        "source_object": "Pad008",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_006.brp",
+        "sha256": "f73b94e89d7fa16236df7950950f3ca657c5619323ab51bd93a699293bb873de",
+        "volume_mm3": 270488.4212121087,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad008",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_007",
+        "label": "Motor Drive Sprocket",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_007.brp",
+        "sha256": "8e01b04111a4fc135ae815bb9fc76ba187bf8aa5cf926c9a352f11fa95fb7f6d",
+        "volume_mm3": 49456.05332570711,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_008",
+        "label": "Mirror of 2\" bearing",
+        "source_object": "mirror",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_008.brp",
+        "sha256": "a6538d177e735d4d8726df1124a0eedbad82de0700185cf5d8a5f2bb981c7941",
+        "volume_mm3": 715607.4704607662,
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "mirror",
+          "solid_count": 6,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_009",
+        "label": "Mirror of 2\" bearing002",
+        "source_object": "mirror001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_009.brp",
+        "sha256": "e27cc6a61224715065e92a08cdb9b8b8ff70ef3eed2d653ab642a74718bba3f7",
+        "volume_mm3": 715607.4704607669,
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "mirror001",
+          "solid_count": 6,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_010",
+        "label": "Mirror of 2\" bearing001",
+        "source_object": "mirror002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_010.brp",
+        "sha256": "ef3e08f8a0dfed81724eb9e4a0a2264bfcb6a1bee52677eded7efbfe7dc15af4",
+        "volume_mm3": 715607.4704607667,
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "mirror002",
+          "solid_count": 6,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_011",
+        "label": "Second Triangle",
+        "source_object": "Pad009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_011.brp",
+        "sha256": "f0668fe2f42226b7efe8187f9cad3c30f8d81218bd34e6cc835ef10b59959a26",
+        "volume_mm3": 4598306.813155617,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_012",
+        "label": "BMER2-250 motor001",
+        "source_object": "Pad010",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_012.brp",
+        "sha256": "b0f8c65121af97a6e6a1eeff3edf917adb471ec58dffcd6b25be46442c032701",
+        "volume_mm3": 2589226.157890819,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad010",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_013",
+        "label": "Motor Drive Sprocket001",
+        "source_object": "Pocket",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_013.brp",
+        "sha256": "f96289c91aedefcf6c5b6a439d5f7c4f1aa2f9a8f4790f752aa83f95c3022a75",
+        "volume_mm3": 49456.053325707086,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_014",
+        "label": "Track",
+        "source_object": "PathArray001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-wheel/part_014.brp",
+        "sha256": "6382996412c8ad23a9967eaac89b872172a6ea69f568dd29c4db8b45abc35a1b",
+        "volume_mm3": 10540550.834578112,
+        "solid_count": 52,
+        "source_object_overlap": {
+          "source_object": "PathArray001",
+          "solid_count": 52,
+          "intersecting_pairs": 34,
+          "max_common_volume_mm3": 68848.70554023507
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -104.58096161931633,
+      -422.275696,
+      -499.31502372177226,
+      226.0592420849694,
+      492.155151,
+      360.86127095785747
+    ],
+    "bounds_mm": [
+      330.64020370428574,
+      914.430847,
+      860.1762946796298
     ]
   },
   {
@@ -4001,6 +6947,173 @@
     ]
   },
   {
+    "source_file": "power-cube-auxiliary.FCStd",
+    "source_sha256": "ca9f374d5e6f53e123bb07f1915f68fafba156258cd5a92e647fa62c6c671545",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "tank end 20x20",
+        "source_object": "powercubeframeside01_01",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_001.brp",
+        "sha256": "0f26a65297104da5d2a892940525f26d40b874c7fc6860add1bb3bcebf4b38bd",
+        "volume_mm3": 585837.5379999997,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "powercubeframeside01_01",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "Clone of long side",
+        "source_object": "Clone",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_002.brp",
+        "sha256": "4fb448aa2a85df3d9c333c4ec8403b6045068bb847748689641ad593e0c698af",
+        "volume_mm3": 613385.8312904001,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_003",
+        "label": "Clone of engine end side",
+        "source_object": "Clone001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_003.brp",
+        "sha256": "c56f8fe88be8c7c4eff9f239bb06034d8910bb8abfc59db18a76ac5fc33e13b1",
+        "volume_mm3": 597323.437876933,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_004",
+        "label": "Clone of long side001",
+        "source_object": "Clone002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_004.brp",
+        "sha256": "79e4fd7a3133f56e3f04defd051137edfa35d54def04a5f448730ab4e25696db",
+        "volume_mm3": 613385.8312904002,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_005",
+        "label": "Clone of Bottom Mount plate",
+        "source_object": "Clone006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_005.brp",
+        "sha256": "58ce63f4fdfa2e93df4f96226e6e273a093cbaa8231bdaef8528dd6621ab5224",
+        "volume_mm3": 905135.3907977808,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_006",
+        "label": "1240_cooler_and_fittings",
+        "source_object": "Fusion001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_006.brp",
+        "sha256": "5189af52cba15704191c2d61e2b57dea78687de0a00e7e20031ede58a617c2dd",
+        "volume_mm3": 1752826.8917494193,
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Fusion001",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_007",
+        "label": "MultiTransform (Solid)",
+        "source_object": "MultiTransform_solid",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_007.brp",
+        "sha256": "8924d7f404d527667fa714010fa65537ef79aa0437301583cd84932ccc816f6f",
+        "volume_mm3": 38558.40000000023,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "MultiTransform_solid",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_008",
+        "label": "Clone of cube frame top001",
+        "source_object": "Clone007",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_008.brp",
+        "sha256": "4b243422e4757f3363787be230af38e800d6e7dd94af63624caf87f66fc3a88e",
+        "volume_mm3": 664532.0332560752,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone007",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_009",
+        "label": "engine-pump module",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-auxiliary/part_009.brp",
+        "sha256": "0fcc2527ad43422e4f1a254aabf0053662e9de7ad7e337bb777171a465985708",
+        "volume_mm3": 25562689.324103065,
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 4,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 1005.4976538346957
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -1.1368683772161603e-13,
+      -12.700000000000163,
+      -6.350000000000023,
+      553.6970000000001,
+      501.6500000000002,
+      514.3500000000001
+    ],
+    "bounds_mm": [
+      553.6970000000002,
+      514.3500000000004,
+      520.7000000000002
+    ]
+  },
+  {
     "source_file": "power-cube-library.FCStd",
     "source_sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
     "parts": [
@@ -4232,6 +7345,61 @@
     ]
   },
   {
+    "source_file": "soil-mixer-cement-doser.FCStd",
+    "source_sha256": "bf6395a08e607fe816164266e37879f16bdf0f4d3f5b5ca5729f45dbb3c60402",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket012",
+        "source_object": "Pocket012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-cement-doser/part_001.brp",
+        "sha256": "2029e87dbd5d9764a9cd1540417171ee977bc846b92ad8496d1f77f8a59454bf",
+        "volume_mm3": 334188.4431152512,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      },
+      {
+        "id": "part_002",
+        "label": "LinearPattern",
+        "source_object": "LinearPattern",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-cement-doser/part_002.brp",
+        "sha256": "31e40f0d830fa64cccf0e6c3fffed5a2ebc43b82bdab39bc47c02af5f5b7b0db",
+        "volume_mm3": 50493177.34706581,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "LinearPattern",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      203.41217041069996,
+      -46.74673801484319,
+      -170.2504081723,
+      723.6587524107003,
+      488.05804398515716,
+      500.47570772710003
+    ],
+    "bounds_mm": [
+      520.2465820000004,
+      534.8047820000004,
+      670.7261158994
+    ]
+  },
+  {
     "source_file": "soil-mixer-hammer-mill-chamber.FCStd",
     "source_sha256": "db9b19bdb3332b531db8de5b783004e0c7ef79976ed26a199930943708923cab",
     "parts": [
@@ -4268,6 +7436,45 @@
       419.100016471676,
       609.600017874838,
       609.6000605583208
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hammer-mill-disk.FCStd",
+    "source_sha256": "a284a13f304046b7be386457e8c205824494258d4573229f4dfa35895d01d012",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket006",
+        "source_object": "Pocket006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill-disk/part_001.brp",
+        "sha256": "f9d984684a54b7c1e4318f63869875e467b96d803196460804bb5bdbc0f20547",
+        "volume_mm3": 206780.53522118847,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -88.9,
+      -88.9,
+      -1.7763568394002505e-15,
+      88.89268174258461,
+      88.9,
+      12.7
+    ],
+    "bounds_mm": [
+      177.79268174258462,
+      177.8,
+      12.700000000000001
     ]
   },
   {
@@ -4557,6 +7764,45 @@
     ]
   },
   {
+    "source_file": "soil-mixer-hammer.FCStd",
+    "source_sha256": "33b893b1aca624908f74eb575f454476b755f2aab816bc18f299f9576ae4e508",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer/part_001.brp",
+        "sha256": "9d7ee573d5f597e226c03e996da7e82f0f58e48cdc5fe114c2c2a9f578eff612",
+        "volume_mm3": 339098.3578857686,
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 4,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -151.1864423968689,
+      -149.20618627522765,
+      -50.064880371,
+      146.08749053186892,
+      148.10723051522763,
+      26.135119629000002
+    ],
+    "bounds_mm": [
+      297.27393292873785,
+      297.3134167904553,
+      76.2
+    ]
+  },
+  {
     "source_file": "soil-mixer-hopper-stand.FCStd",
     "source_sha256": "193cfe0cc590d19ed0f88ded0f32a9a6dce4a5c959bf40f1d79e78a56207cb6c",
     "parts": [
@@ -4680,6 +7926,162 @@
       1859.8022938113204,
       935.4128174090894,
       1266.500715999971
+    ]
+  },
+  {
+    "source_file": "soil-mixer-leg.FCStd",
+    "source_sha256": "cbbfb48c29bfc3966072b771f1ae0a89ee190761c6e2afd10320b4812cc9f00e",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-leg/part_001.brp",
+        "sha256": "546f9d90810ad9216448e4a53da09c0f778981c2e50493d5421f123795fc220f",
+        "volume_mm3": 1214440.5504660918,
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 4,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 5198.130953028116
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      803.2749559999497,
+      -1254.285528673846,
+      64.36365631355699,
+      955.6749559999499,
+      -1101.885528673846,
+      978.7636563135575
+    ],
+    "bounds_mm": [
+      152.4000000000002,
+      152.4000000000001,
+      914.4000000000005
+    ]
+  },
+  {
+    "source_file": "soil-mixer-loading-drawer.FCStd",
+    "source_sha256": "0223786cff67229ab7db4d3e6dd3d04c7e86d7f7dc6dee2cd3eebd37251b9a44",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket001",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-loading-drawer/part_001.brp",
+        "sha256": "d0e1d0f2a8df770a062d7db56b0de83917ad4eafcfcc52dc0b00a8ecdd89e7b0",
+        "volume_mm3": 13306816.664725766,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -202.734131,
+      -305.10271000000006,
+      0.0,
+      202.88053900000003,
+      190.53497300000004,
+      152.4
+    ],
+    "bounds_mm": [
+      405.61467000000005,
+      495.6376830000001,
+      152.4
+    ]
+  },
+  {
+    "source_file": "universal-controller-plug-cover.FCStd",
+    "source_sha256": "b7be2e685abd0f4bfc417adb3cde4f06f4b2bcc630514491ed609a634346ec33",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Body",
+        "source_object": "Body",
+        "source_object_attribution": "source_object",
+        "file": "geometry/universal-controller-plug-cover/part_001.brp",
+        "sha256": "ff862e9421034a4c576fc643c772cd936f028ec3ff9ec9517ffcbb01380b50d1",
+        "volume_mm3": 6205.782483747675,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Body",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -14.947689184457488,
+      -7.373394000000001,
+      -10.0,
+      16.053839,
+      23.62666346089169,
+      3.0
+    ],
+    "bounds_mm": [
+      31.001528184457488,
+      31.000057460891693,
+      13.0
+    ]
+  },
+  {
+    "source_file": "universal-controller-plug-inner.FCStd",
+    "source_sha256": "6e4caae4b5b17753a49b82b5debdcd6af9804e8b52dc0488de2568ba27c8dc26",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Cut002",
+        "source_object": "Cut002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/universal-controller-plug-inner/part_001.brp",
+        "sha256": "de011aa7affa2008fdfffd8f33507d246044548dc3bbb8eb5d406e3f82378c45",
+        "volume_mm3": 5298.457459431156,
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -7.5,
+      -17.368537984268162,
+      0.0,
+      17.5,
+      8.246512149498962,
+      10.000000000004205
+    ],
+    "bounds_mm": [
+      25.0,
+      25.615050133767124,
+      10.000000000004205
     ]
   }
 ]

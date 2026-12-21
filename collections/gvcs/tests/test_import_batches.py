@@ -34,9 +34,9 @@ def write_batch(directory, *entries, name='batch-1'):
 def test_loads_both_batches_and_preserves_legacy_requests():
     entries, sources, pages, _ = load_batches()
     legacy_entries, legacy_sources, legacy_pages, _ = load_batches(batch='batch-0')
-    assert len(entries) == 44
+    assert len(entries) == 114
     assert len(legacy_entries) == 8
-    assert len(sources) == 48
+    assert len(sources) == 118
     runbook = (ROOT / 'import/RUNBOOK.md').read_text()
     assert f'{len(sources)} file records' in runbook
     assert f'{len(pages)} requested page titles' in runbook

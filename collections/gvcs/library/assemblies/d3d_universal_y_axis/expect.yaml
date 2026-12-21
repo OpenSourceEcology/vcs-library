@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 5.906112074440805
+    y:
+    - 0
+    - 13.43320791487508
+    z:
+    - 0
+    - 1.8279149726899666
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Y Axis
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []
