@@ -1,13 +1,11 @@
 import json
-from pathlib import Path
-import runpy
 
 import pytest
 
+from scripts.install_demo import install
+
 
 def test_changed_bake_does_not_claim_source_parity(tmp_path):
-    root = Path(__file__).resolve().parents[1]
-    install = runpy.run_path(str(root / 'scripts/install_demo.py'))['install']
     ids = ['axis_idler_spacer', 'axis_2007_carriage', 'axis_2007_idler',
            'axis_2007_top_holder', 'power_cube_1708', 'ceb_drawer_guide']
     dist = tmp_path / 'dist'

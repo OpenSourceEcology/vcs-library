@@ -7,16 +7,25 @@ from pathlib import Path, PurePosixPath
 import shutil
 import tempfile
 
+if __package__:
+    from .batch_data import load_batches
+else:
+    from batch_data import load_batches
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_DEMO_IDS = {
     'axis_idler_spacer', 'axis_2007_carriage', 'axis_2007_idler',
     'axis_2007_top_holder', 'power_cube_1708', 'ceb_drawer_guide',
 }
-REVIEWABLE_OVERLAP_IDS = {'power_cube_1708', 'ceb_drawer_guide'}
+
+def reviewable_overlap_ids(root):
+    entries, _, _, _ = load_batches(root / 'import')
+    return {entry_id for entry_id, entry in entries.items()
+            if entry.get('source_intersections') == 'review'}
 
 
-def classify_output_report(entry_id, report):
+def classify_output_report(entry_id, report, reviewable_ids=()):
     if not isinstance(report, dict) or not isinstance(report.get('checks'), list):
         raise ValueError('Missing or malformed output validation report: ' + entry_id)
     if report.get('id') != entry_id or report.get('tier') != 'output':
@@ -33,12 +42,12 @@ def classify_output_report(entry_id, report):
     if blocking:
         names = ', '.join(str(check.get('name')) for check in blocking)
         raise ValueError(f'Blocking output validation for {entry_id}: {names}')
-    if overlap_failed and entry_id not in REVIEWABLE_OVERLAP_IDS:
+    if overlap_failed and entry_id not in reviewable_ids:
         raise ValueError('Unexpected overlap validation failure: ' + entry_id)
     return 'review_required' if overlap_failed else 'passed'
 
 
-def prepare_catalog(catalog, bake_report):
+def prepare_catalog(catalog, bake_report, reviewable_ids):
     entries = catalog.get('entries')
     report_entries = bake_report.get('entries') if isinstance(bake_report, dict) else None
     if not isinstance(entries, list) or not isinstance(report_entries, list):
@@ -61,7 +70,8 @@ def prepare_catalog(catalog, bake_report):
         if bake_result.get('geometry') != 'passed':
             raise ValueError('Bake report geometry did not pass: ' + entry_id)
         assembly = classify_output_report(
-            entry_id, bake_result.get('output_validation')
+            entry_id, bake_result.get('output_validation'),
+            reviewable_ids if entry.get('geometry_mode') == 'fixed_source_geometry' else (),
         )
         validation = entry['validation']
         if validation.get('geometry') != 'passed':
@@ -104,10 +114,13 @@ def prepare_catalog(catalog, bake_report):
     return catalog
 
 
-def install(dist, web):
+def install(dist, web, reviewable_ids=None):
+    if reviewable_ids is None:
+        reviewable_ids = reviewable_overlap_ids(ROOT)
     catalog = prepare_catalog(
         json.loads((dist / 'catalog.json').read_text()),
         json.loads((dist / 'bake-report.json').read_text()),
+        reviewable_ids,
     )
     release_id, source_release = _catalog_release(catalog, dist)
     target_parent = web / 'assets/gvcs/releases'

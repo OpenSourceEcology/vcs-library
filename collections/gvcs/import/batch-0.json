@@ -1,0 +1,149 @@
+{
+  "about": "Original GVCS entries and their supporting wiki evidence.",
+  "geometry_selection": "visible",
+  "entries": [
+    {
+      "id": "axis_idler_spacer",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "8 mm axis source / 2017 spacer",
+      "title": "Universal Axis idler spacer",
+      "source_file": "Idlerspacer.fcstd",
+      "sha256": "8e062d3f05a8aafa4011d776511eeacbeec98880381d17b21458ffe08f816dea",
+      "wiki_page": "Universal CNC Axis",
+      "why": "Parametric spacer reconstructed from the original two circle radii and pad length.",
+      "risk": "",
+      "geometry_mode": "parametric_reconstruction"
+    },
+    {
+      "id": "axis_carriage",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "8 mm axis source",
+      "title": "Universal Axis carriage",
+      "source_file": "Universal axis carriage side.fcstd",
+      "sha256": "d9ed209c5baca9b0c37bee9fcac1a713e7a874cc339ade80da3664d7d5d17d26",
+      "wiki_page": "Universal CNC Axis",
+      "why": "Fixed source carriage geometry; two solids retained in one source compound.",
+      "risk": ""
+    },
+    {
+      "id": "axis_idler_side",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "8 mm axis source",
+      "title": "Universal Axis idler side",
+      "source_file": "Universal axis idler side.fcstd",
+      "sha256": "43821f127030b755fff52cdd080493ee90ca5fb780c40276ba21bbbe8369f307",
+      "wiki_page": "Universal CNC Axis",
+      "why": "Fixed source idler-side geometry.",
+      "risk": ""
+    },
+    {
+      "id": "axis_2007_carriage",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "v20.07",
+      "title": "Universal Axis v20.07 carriage",
+      "source_file": "Simplified carriage side.fcstd",
+      "sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
+      "wiki_page": "Universal Axis v20.07 3D CAD",
+      "why": "Carriage components retained from the v20.07 source compound.",
+      "risk": ""
+    },
+    {
+      "id": "axis_2007_idler",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "v20.07",
+      "title": "Universal Axis v20.07 idler",
+      "source_file": "Newidler.fcstd",
+      "sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507",
+      "wiki_page": "Universal Axis v20.07 3D CAD",
+      "why": "Fixed source one-piece idler geometry; source contains two solids.",
+      "risk": ""
+    },
+    {
+      "id": "axis_2007_top_holder",
+      "layer": "part",
+      "family": "Universal Axis",
+      "variant": "v20.07",
+      "title": "Universal Axis v20.07 top holder",
+      "source_file": "Topholder.fcstd",
+      "sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
+      "wiki_page": "Universal Axis v20.07 3D CAD",
+      "why": "Fixed top-holder shape normalized from its source assembly coordinates.",
+      "risk": ""
+    },
+    {
+      "id": "power_cube_1708",
+      "layer": "assembly",
+      "family": "Power Cube",
+      "variant": "v17.08",
+      "title": "Power Cube v17.08",
+      "source_file": "PC1708 Master.fcstd",
+      "sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
+      "wiki_page": "Power Cube v17.08",
+      "why": "Original master assembly: 22 source components, containing 23 solids. Fixed source geometry; hydraulic operation is not validated.",
+      "risk": "",
+      "source_intersections": "review"
+    },
+    {
+      "id": "ceb_drawer_guide",
+      "layer": "assembly",
+      "family": "CEB Press",
+      "variant": "CEB Press 6 page / drawer-guide source",
+      "title": "CEB Press drawer-guide assembly",
+      "source_file": "Drawerguideassy.FCStd",
+      "sha256": "421594182ed6f7180e70017cc1211cc0ab02e2f762488a0dbe9fc4caacf35a0a",
+      "wiki_page": "CEB Press 6",
+      "why": "Original 70-component drawer-guide assembly. Preserves source placement and known source intersections; not a fabrication-ready press.",
+      "risk": "",
+      "source_intersections": "review"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "power_cube_1710",
+      "source_file": "Power Cube v17.10.fcstd",
+      "extension": "FCStd",
+      "expected_missing": true
+    },
+    {
+      "id": "power_cube_library",
+      "source_file": "Powercubelibrary.fcstd",
+      "extension": "FCStd",
+      "sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
+      "extract": true
+    },
+    {
+      "id": "power_cube_vii_bom",
+      "source_file": "Power Cube VII BOM.pdf",
+      "extension": "pdf",
+      "sha256": "7b304a47113758aabc0887bc17e86d0dd097c58b962b4aa588abf04605a972d8"
+    },
+    {
+      "id": "universal_8mm_axis",
+      "source_file": "Universal8mmaxis.zip",
+      "extension": "zip",
+      "sha256": "b5659217a6a7c0e44a024811376ae4c794f2e73caca5b26a02f10846bb391e54"
+    }
+  ],
+  "pages": [
+    "Power Cube Library",
+    "Power Cube v17.10",
+    "Power Cube VII"
+  ],
+  "evidence_bundles": {
+    "axis": [
+      "Universal CNC Axis",
+      "Universal Axis v20.07 3D CAD"
+    ],
+    "power-cube-1708": [
+      "Power Cube v17.08"
+    ],
+    "ceb-drawer": [
+      "CEB Press 6"
+    ]
+  }
+}

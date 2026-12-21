@@ -2,12 +2,10 @@ import hashlib
 import json
 import math
 from pathlib import Path
-import sys
 
 import pytest
 
 ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT))
 from gvcs_geometry import checked_source, spacer_dimensions
 from scripts.seed_library import checked_manifest_source
 

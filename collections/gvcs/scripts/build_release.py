@@ -10,10 +10,12 @@ import subprocess
 import sys
 import tempfile
 
+import yaml
+
 if __package__:
-    from scripts.install_demo import classify_output_report, install
+    from .install_demo import classify_output_report, install, reviewable_overlap_ids
 else:
-    from install_demo import classify_output_report, install
+    from install_demo import classify_output_report, install, reviewable_overlap_ids
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,12 +48,12 @@ def require_code_reports(report_dir, expected_ids):
     return reports
 
 
-def require_output_reports(report_dir, expected_ids):
+def require_output_reports(report_dir, expected_ids, reviewable_ids=()):
     reports = _load_reports(report_dir, expected_ids)
     assembly = {}
     for entry_id, report in reports.items():
         try:
-            assembly[entry_id] = classify_output_report(entry_id, report)
+            assembly[entry_id] = classify_output_report(entry_id, report, reviewable_ids)
         except ValueError as exc:
             raise ReleaseError(str(exc)) from exc
     return reports, assembly
@@ -61,6 +63,13 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
     expected_ids = entry_ids(root)
     if not expected_ids:
         raise ReleaseError('No library entries found')
+    reviewable_ids = set()
+    for entry_id in reviewable_overlap_ids(root).intersection(expected_ids):
+        path = root / 'library/assemblies' / entry_id / 'meta.yaml'
+        if path.is_file():
+            meta = yaml.safe_load(path.read_text(encoding='utf-8'))
+            if meta.get('geometry_mode') == 'fixed_source_geometry' and meta.get('layer') == 'assembly':
+                reviewable_ids.add(entry_id)
     inputs, toolchain = collect_inputs(root, freecadcmd)
     build_id = hashlib.sha256(_canonical_bytes({
         'inputs': inputs,
@@ -70,6 +79,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             'libtools_tree_sha256': toolchain['libtools_tree_sha256'],
             'release_script_sha256': toolchain['release_script_sha256'],
             'install_script_sha256': toolchain['install_script_sha256'],
+            'batch_loader_sha256': toolchain['batch_loader_sha256'],
         },
     })).hexdigest()[:16]
     receipt = {
@@ -95,7 +105,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             '--reports-dir', str(output_reports), '--out-dir', str(staging_root / 'cad'),
             '--all',
         ], env)
-        _, assembly = require_output_reports(output_reports, expected_ids)
+        _, assembly = require_output_reports(output_reports, expected_ids, reviewable_ids)
         receipt['output_validation'] = assembly
 
         baked = staging_root / 'baked'
@@ -121,7 +131,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             if baked_result.get('geometry') != 'passed':
                 raise ReleaseError('Bake report geometry did not pass: ' + entry['id'])
             classify_output_report(
-                entry['id'], baked_result.get('output_validation')
+                entry['id'], baked_result.get('output_validation'), reviewable_ids
             )
 
         receipt['outputs'] = {
@@ -132,7 +142,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             ),
         }
         _replace_directory(baked, dist)
-        install(dist, iconic_web)
+        install(dist, iconic_web, reviewable_ids)
         receipt['phases'].append({'name': 'install', 'passed': True})
         receipt['status'] = 'passed'
         _write_json_atomic(receipt_path, receipt)
@@ -166,6 +176,7 @@ def collect_inputs(root, freecadcmd):
     library_paths = [root / 'gvcs_geometry.py', root / 'library']
     inputs = {
         'source_manifest_sha256': _file_hash(source_manifest_path),
+        'batches_sha256': _paths_hash(root, list((root / 'import').glob('batch-*.json'))),
         'geometry_manifest_sha256': _file_hash(geometry_manifest_path),
         'library_tree_sha256': _paths_hash(root, library_paths),
         'source_files': source_files,
@@ -189,6 +200,7 @@ def collect_inputs(root, freecadcmd):
         'library_git_commit': _git_head(root),
         'release_script_sha256': _file_hash(Path(__file__)),
         'install_script_sha256': _file_hash(root / 'scripts/install_demo.py'),
+        'batch_loader_sha256': _file_hash(root / 'scripts/batch_data.py'),
     }
     return inputs, toolchain
 

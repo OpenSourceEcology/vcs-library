@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from scripts.build_release import ReleaseError, require_code_reports, require_output_reports
-from scripts.install_demo import REQUIRED_DEMO_IDS, classify_output_report, install
+from scripts.install_demo import REQUIRED_DEMO_IDS, classify_output_report, install, reviewable_overlap_ids
 
 
 def output_report(entry_id, *, failed=()):
@@ -49,7 +49,8 @@ def test_only_pinned_source_overlap_failures_are_reviewable(tmp_path):
         output_report('power_cube_1708', failed={'overlap'}),
     ])
     _, statuses = require_output_reports(
-        reports, ['axis_idler_spacer', 'power_cube_1708']
+        reports, ['axis_idler_spacer', 'power_cube_1708'],
+        reviewable_overlap_ids(Path(__file__).resolve().parents[1]),
     )
     assert statuses == {
         'axis_idler_spacer': 'passed',
@@ -89,6 +90,7 @@ def release_fixture(tmp_path):
         overlap_failed = entry_id in {'power_cube_1708', 'ceb_drawer_guide'}
         entries.append({
             'id': entry_id,
+            'geometry_mode': 'fixed_source_geometry',
             'validation': {
                 'geometry': 'passed',
                 'overlap': 'failed' if overlap_failed else 'passed',
@@ -152,3 +154,30 @@ def test_prepare_catalog_rejects_missing_validation_check():
     report['checks'].pop()
     with pytest.raises(ValueError, match='Incomplete output validation checks'):
         classify_output_report('power_cube_1708', report)
+
+
+def test_batch_field_controls_overlap_during_validation_and_installation(tmp_path):
+    import_root = tmp_path / 'import'
+    import_root.mkdir()
+    batch = import_root / 'batch-0.json'
+    original = Path(__file__).resolve().parents[1] / 'import' / batch.name
+    data = json.loads(original.read_text())
+    entry_id = 'power_cube_1708'
+    entry = next(item for item in data['entries'] if item['id'] == entry_id)
+    reports = tmp_path / 'reports'
+    write_reports(reports, [output_report(entry_id, failed={'overlap'})])
+    dist = release_fixture(tmp_path)
+
+    batch.write_text(json.dumps(data))
+    marked = reviewable_overlap_ids(tmp_path)
+    _, statuses = require_output_reports(reports, [entry_id], marked)
+    assert statuses[entry_id] == 'review_required'
+    install(dist, tmp_path / 'web', marked)
+
+    del entry['source_intersections']
+    batch.write_text(json.dumps(data))
+    unmarked = reviewable_overlap_ids(tmp_path)
+    with pytest.raises(ReleaseError, match='Unexpected overlap'):
+        require_output_reports(reports, [entry_id], unmarked)
+    with pytest.raises(ValueError, match='Unexpected overlap'):
+        install(dist, tmp_path / 'web', unmarked)

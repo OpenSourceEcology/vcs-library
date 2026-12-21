@@ -12,8 +12,13 @@ page.on('pageerror',e=>errors.push(e.message));
 page.on('request',r=>requests.push(r.url()));
 await page.route('**/*',route=>new URL(route.request().url()).hostname===hostname?route.continue():route.abort());
 try {
+const catalogResponse = page.waitForResponse(`${base}/data/gvcs-machines.json`);
 await page.goto(`${base}/machines.html`);
-await page.waitForFunction(()=>document.querySelector('#catalog-status').textContent.includes('8 source entries'));
+const catalog = await (await catalogResponse).json();
+await page.waitForFunction(
+  count => document.querySelector('#catalog-status').textContent.startsWith(`${count} source entries`),
+  catalog.entries.length,
+);
 const checks=[];
 for(const [name,stem,count] of [['Universal Axis parts','axis',4],['Power Cube v17.08','power-cube',22],['CEB Press drawer guide','ceb',70],['Parametric idler spacer','spacer',1]]){
   await page.locator('#demo-list button').filter({has:page.locator('.card-title',{hasText:name})}).click();
