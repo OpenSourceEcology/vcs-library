@@ -1,5 +1,187 @@
 [
   {
+    "source_file": "axis-2007-belt-pinch.FCStd",
+    "source_sha256": "e0e9de36454c1984aed1c8c27ad1dac9a3aeab08793742bde48403ab211582b9",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fillet004",
+        "source_object": "Fillet004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-belt-pinch/part_001.brp",
+        "sha256": "21f5f51fa4c2b3fe3e5f21f72fb2e3e57316d3448c5debe45299a208f1bceabf",
+        "volume_mm3": 3174.470614013221,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -4.362816019932788,
+      -12.239507070043663,
+      -1.1102230246251565e-16,
+      9.966752781236787,
+      13.065344071038195,
+      16.00000000000434
+    ],
+    "bounds_mm": [
+      14.329568801169575,
+      25.30485114108186,
+      16.00000000000434
+    ]
+  },
+  {
+    "source_file": "axis-2007-bottom-z-holder.FCStd",
+    "source_sha256": "a914723580b4a2cb204e68fe026c510e515faccfb18dbd0ac0bc84ce74e0fac8",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Bottom Z Mount",
+        "source_object": "Pocket009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-bottom-z-holder/part_001.brp",
+        "sha256": "06c21d69e8949d5b0eeba560f43dd12c304355c77745294f060516ce6c63ac49",
+        "volume_mm3": 24786.78733680446,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      286.2095758218701,
+      -11.580384810615385,
+      -1.9873022494320107,
+      352.20957955042985,
+      44.91961894447721,
+      26.191704144201676
+    ],
+    "bounds_mm": [
+      66.00000372855976,
+      56.50000375509259,
+      28.179006393633685
+    ]
+  },
+  {
+    "source_file": "axis-2007-carriage-and-closure.FCStd",
+    "source_sha256": "93913dabd71fee997fa6abccb826e29b3f9a3067e1abd628b11ba252b0713f7a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket006 (Mirror #2)",
+        "source_object": "Part__Mirroring001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-carriage-and-closure/part_001.brp",
+        "sha256": "40d02222f2f260a42805bbfc9b306e79b1bf57ae856b24a1228ff0d67b7c99df",
+        "volume_mm3": 98.82696420052955,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Pocket",
+        "source_object": "Pocket",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-carriage-and-closure/part_002.brp",
+        "sha256": "71a276aafd57098527fd60c112ec3f91809f948276c7c6b15f49e7865080c772",
+        "volume_mm3": 24235.381439807818,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "Pocket008",
+        "source_object": "Pocket006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-carriage-and-closure/part_003.brp",
+        "sha256": "b7e638325d4c9dac1bbe5baa8244a283428a9bf02dbfe38db93e81d568c32429",
+        "volume_mm3": 24191.45590633935,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "Pocket009",
+        "source_object": "Pocket009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-carriage-and-closure/part_004.brp",
+        "sha256": "1097a85b2764229fca0e044e005c19cbb90ee8c616076d7277dc59b3f0b53636",
+        "volume_mm3": 2904.946469644748,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "Pocket003",
+        "source_object": "Pocket003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-carriage-and-closure/part_005.brp",
+        "sha256": "a9154881452fef60883106ac00e6d4206a0450f05b7a16edae036f8c770f2462",
+        "volume_mm3": 2818.501373430881,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -26.017966000000023,
+      -37.999999999999496,
+      -12.00000882148786,
+      28.46486080087802,
+      38.004184999503,
+      12.000008821487857
+    ],
+    "bounds_mm": [
+      54.482826800878044,
+      76.0041849995025,
+      24.000017642975717
+    ]
+  },
+  {
+    "source_file": "axis-2007-carriage-closure.FCStd",
+    "source_sha256": "8ad3c1ffbc6a29b09c6e9a2832c75c80e2817a14953938f2fc08f8c9131b127a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Fillet002",
+        "source_object": "Compound/Fillet002",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/axis-2007-carriage-closure/part_001.brp",
+        "sha256": "3c61fbf5cf97e297ccab11125a305ba35b4224ca725e5fc119e0f76e01e37214",
+        "volume_mm3": 1883.8740129489856,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Fillet003",
+        "source_object": "Compound/Fillet003",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/axis-2007-carriage-closure/part_002.brp",
+        "sha256": "e26567e6d91e042d59b627e207c43bc141114bdee8bc3444b94280341ac86b7c",
+        "volume_mm3": 1964.3377523448894,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Vincenzo Calligaro",
+    "source_bbox_mm": [
+      24.464860800877975,
+      -28.032410000497027,
+      -11.985638292085856,
+      28.464860800878018,
+      27.69956999950314,
+      11.968961707914183
+    ],
+    "bounds_mm": [
+      4.000000000000043,
+      55.73198000000016,
+      23.95460000000004
+    ]
+  },
+  {
     "source_file": "axis-2007-carriage.FCStd",
     "source_sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
     "parts": [
@@ -73,6 +255,39 @@
       26.000252000000046,
       66.00000029802393,
       24.018741999990027
+    ]
+  },
+  {
+    "source_file": "axis-2007-motor-side.FCStd",
+    "source_sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound001",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/axis-2007-motor-side/part_001.brp",
+        "sha256": "10d7a6a9c12ae8f6ed8fb5e3f2869ffe57773c7aa7d9615007f87c15820f618c",
+        "volume_mm3": 42772.97009804849,
+        "solid_count": 2
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -32.50000000000008,
+      -34.00000148929242,
+      -13.002998033000003,
+      10.677063120165874,
+      34.00000137091228,
+      11.00477308620909
+    ],
+    "bounds_mm": [
+      43.177063120165954,
+      68.0000028602047,
+      24.007771119209092
     ]
   },
   {
@@ -931,6 +1146,1371 @@
     ]
   },
   {
+    "source_file": "d3d-universal-carriage-side-motor.FCStd",
+    "source_sha256": "2d84951acc6f9c5c6fadf16d9e55b2ab2f30ab9381da40f7f537c1177331d772",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound001",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-carriage-side-motor/part_001.brp",
+        "sha256": "0780edad577bb27b69fb7a9175b361e826b08f5b863028d41af17c0bbd772499",
+        "volume_mm3": 57892.05737515884,
+        "solid_count": 4
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -44.05584359172102,
+      -37.000002991626125,
+      -38.191159239771935,
+      35.246684678971995,
+      37.00000082307108,
+      13.854279222145003
+    ],
+    "bounds_mm": [
+      79.30252827069302,
+      74.00000381469721,
+      52.04543846191694
+    ]
+  },
+  {
+    "source_file": "d3d-universal-cooling-sensor-plotter-mount.FCStd",
+    "source_sha256": "7102be90432b0ea8c6884c67292a84ae3a021eab12af2f9bc048c76557e24d6b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pocket002",
+        "source_object": "Pocket002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-cooling-sensor-plotter-mount/part_001.brp",
+        "sha256": "c9bdc2b5b1ac6237d95a13aefa032fb66364cd0e9c4c027b26b50de0a36b75f3",
+        "volume_mm3": 36070.2326644023,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -67.01603159956278,
+      -51.96353746259871,
+      -87.02292247828119,
+      -19.016027689703833,
+      31.663662919216666,
+      42.38841881376237
+    ],
+    "bounds_mm": [
+      48.00000390985895,
+      83.62720038181537,
+      129.41134129204357
+    ]
+  },
+  {
+    "source_file": "d3d-universal-endstop-holder.FCStd",
+    "source_sha256": "7490e5c35865ed6dba30f904f7034b186e01204909da6dd608f25cd95fdd9c32",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Pad001",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-endstop-holder/part_001.brp",
+        "sha256": "3439063738fc182396304b329d1216a89c5008b6c7664279fbcb329294217d43",
+        "volume_mm3": 2243.2096531111292,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -2.6645352591003757e-15,
+      0.0,
+      0.0,
+      34.67,
+      15.0,
+      8.89
+    ],
+    "bounds_mm": [
+      34.67,
+      15.0,
+      8.89
+    ]
+  },
+  {
+    "source_file": "d3d-universal-gearless-extruder-main.FCStd",
+    "source_sha256": "f04170fe226932ed36f24f34bf5c8733380973eb958ebd2dec23196f24ad32a2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Universal Gearless Extruder Main",
+        "source_object": "Fillet001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-gearless-extruder-main/part_001.brp",
+        "sha256": "3aa730942239e01ce68f4b78e886e2a72baec84be03866a2c350316d97ab701f",
+        "volume_mm3": 49187.63288556179,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -19.011639,
+      -52.500000000000995,
+      -87.0,
+      31.0,
+      31.868528,
+      19.0
+    ],
+    "bounds_mm": [
+      50.011639,
+      84.36852800000099,
+      106.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-gearless-extruder-tensioner.FCStd",
+    "source_sha256": "3c7edecdb6b1e31aa59e1eadefd62b0b16684af9f35afb09cc9a4157c87ab9f3",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Tensioner",
+        "source_object": "Pocket002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-gearless-extruder-tensioner/part_001.brp",
+        "sha256": "f742481d229b4e5b4f4ab24fa0a0d437bcb462962f82b122368a64720400318c",
+        "volume_mm3": 8003.5538629406465,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -8.234951562953231,
+      -23.0,
+      -1.780002469205233e-15,
+      42.990714999999994,
+      5.000000000000004,
+      18.0
+    ],
+    "bounds_mm": [
+      51.22566656295322,
+      28.000000000000004,
+      18.000000000000004
+    ]
+  },
+  {
+    "source_file": "d3d-universal-raised-y-idler.FCStd",
+    "source_sha256": "940080aaa7bb5a285647b4985578e9d2bc9c38057df5ac78b9b322f87a630d65",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "High Idler",
+        "source_object": "Pocket020",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-raised-y-idler/part_001.brp",
+        "sha256": "7a20c78cb78c840f2241a02f780f279503cbfa5ba9df5e16b4975e3f8810bef9",
+        "volume_mm3": 26545.188204947197,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -26.0,
+      -44.999999999999986,
+      -4.440892098500626e-15,
+      0.0,
+      45.000000000000014,
+      59.0
+    ],
+    "bounds_mm": [
+      26.0,
+      90.0,
+      59.00000000000001
+    ]
+  },
+  {
+    "source_file": "d3d-universal-raised-y-motor-side.FCStd",
+    "source_sha256": "000e22ca69b049074670ec0e71abe7cbd1d419107f584ce56e83f6186bc2177b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "screwdown_corners_fillet",
+        "source_object": "Fillet001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-raised-y-motor-side/part_001.brp",
+        "sha256": "b3dc635ba8a1bc1ab2033c0dae70b03400afed3e0d2b6372a233723db89a643f",
+        "volume_mm3": 59017.066079330354,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -32.0,
+      -44.999999999999986,
+      0.0,
+      27.5,
+      45.000000000000014,
+      59.0
+    ],
+    "bounds_mm": [
+      59.5,
+      90.0,
+      59.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-rework-controller.FCStd",
+    "source_sha256": "0d509620fa22195a847490f7e14d674923b70ab3e3db54ab3e10f1cf3519e7f8",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Control Panel",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-controller/part_001.brp",
+        "sha256": "40a928060c1311a9b9a93b1ccc25963eefba5a79444bd22344e7bd0b37b69068",
+        "volume_mm3": 195231.7472147905,
+        "solid_count": 3
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      220.18437211384793,
+      168.84186922492,
+      15.050517713729988,
+      356.2451504013911,
+      304.77630222502006,
+      150.06236171372998
+    ],
+    "bounds_mm": [
+      136.06077828754314,
+      135.93443300010006,
+      135.011844
+    ]
+  },
+  {
+    "source_file": "d3d-universal-rework-partial-extruder.FCStd",
+    "source_sha256": "007586149f75aaeeb9592b4997db5b06205e3f3112195a1dcbbeb3b6cf3c195b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Blower",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-partial-extruder/part_001.brp",
+        "sha256": "c10156173408b576c8d97961ff6b6137c869e925b445bfe952eb210b0eb19a04",
+        "volume_mm3": 28481.646735572453,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Pocket012",
+        "source_object": "Pocket012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-partial-extruder/part_002.brp",
+        "sha256": "dc638bbddadcb581b04bac74edeb3d77ebdaa67d5b698d82985e59c004f436df",
+        "volume_mm3": 49198.535533638475,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -41.4612274169909,
+      -52.500000000000995,
+      -87.0,
+      31.0,
+      31.868528,
+      19.0
+    ],
+    "bounds_mm": [
+      72.46122741699091,
+      84.36852800000099,
+      106.0
+    ]
+  },
+  {
+    "source_file": "d3d-universal-rework-y-axis.FCStd",
+    "source_sha256": "d68491093b196da2cb50bbcdf10ba107efc4f55c94e70c6184506d1c66729ac2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Y axis",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-y-axis/part_001.brp",
+        "sha256": "f427f69a828234f67d520065c699086595d35d9e04377b6eea9d4ad292ff5530",
+        "volume_mm3": 258813.62883707657,
+        "solid_count": 4
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      78.21328972597979,
+      0.8435661561517609,
+      14.86517695848201,
+      168.62411929705945,
+      320.884623885308,
+      86.00507891250501
+    ],
+    "bounds_mm": [
+      90.41082957107966,
+      320.0410577291562,
+      71.139901954023
+    ]
+  },
+  {
+    "source_file": "d3d-universal-rework-z-axis.FCStd",
+    "source_sha256": "949e23e21cebed32a7c4f06116d2f7b2f7f9d5340498c4819f1633162b148a03",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Base Mount002",
+        "source_object": "Fillet003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-z-axis/part_001.brp",
+        "sha256": "d95e0ee811a1f8c8bedbda6e6aebc96cb0b3ed8353fbc2f0d3139966b71f343f",
+        "volume_mm3": 48151.26384660232,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Z Axis003",
+        "source_object": "Compound009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-z-axis/part_002.brp",
+        "sha256": "6293be702c8da620374b78b19b2ad1c7c6b700c25ecd797939251ae279db2365",
+        "volume_mm3": 305444.26950971154,
+        "solid_count": 6
+      },
+      {
+        "id": "part_003",
+        "label": "Base Mount",
+        "source_object": "Fillet002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-rework-z-axis/part_003.brp",
+        "sha256": "7c78eb9b5ea5e3c7f14a8e74560d4eecbcaac58c43606e41292ffa454f5cdf15",
+        "volume_mm3": 48151.263846602305,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      215.12592506420998,
+      167.56797599839692,
+      14.956672668459985,
+      305.21744346669,
+      269.5161008483847,
+      340.8429140096509
+    ],
+    "bounds_mm": [
+      90.09151840248,
+      101.9481248499878,
+      325.8862413411909
+    ]
+  },
+  {
+    "source_file": "d3d-universal-scaled-dual-z.FCStd",
+    "source_sha256": "05216a5fce7a574871a0d53034a0c0c4363a199ba7d4629590f6289117f2e470",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Extruder",
+        "source_object": "Compound010",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_001.brp",
+        "sha256": "4d2b7fe60976e5df75c68837cb7669076668d6c117344587745478ecf65b4816",
+        "volume_mm3": 265933.69036437036,
+        "solid_count": 16
+      },
+      {
+        "id": "part_002",
+        "label": "Z axis",
+        "source_object": "Compound009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_002.brp",
+        "sha256": "f7fb6fb2b2aba157ddb8302aa011d923431fd08249d8ddc17ab7c2e29606860e",
+        "volume_mm3": 305444.26950971154,
+        "solid_count": 6
+      },
+      {
+        "id": "part_003",
+        "label": "Base Mount",
+        "source_object": "Fillet002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_003.brp",
+        "sha256": "78b080f0d907049367eea46114688d816e5286a82fde79eb17b7cf8011c2599b",
+        "volume_mm3": 48151.26384660227,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "Base Mount 2",
+        "source_object": "Fillet003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_004.brp",
+        "sha256": "66f02481d6436d8b73b1c7e88c873ca597529e15d561ff0fb3094aa9e4e44c59",
+        "volume_mm3": 48151.26384660232,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "Control Panel",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_005.brp",
+        "sha256": "54d97d216e9598d00963a06df778812e53dd06619076c078228d3497842f55dd",
+        "volume_mm3": 195231.74721479008,
+        "solid_count": 3
+      },
+      {
+        "id": "part_006",
+        "label": "Base",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_006.brp",
+        "sha256": "bb1de4709deacce161eed0cdb33a8c52541ff4b8a039808784d4b1297c08e9e7",
+        "volume_mm3": 8991067.559759997,
+        "solid_count": 1
+      },
+      {
+        "id": "part_007",
+        "label": "Spool",
+        "source_object": "Pocket",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_007.brp",
+        "sha256": "ad14b95b556f9b607fffab70b01d3aa9ecfcbc08d514f77cedc5b7ac4cb266f6",
+        "volume_mm3": 855317.2471276242,
+        "solid_count": 1
+      },
+      {
+        "id": "part_008",
+        "label": "Spool holder assembly",
+        "source_object": "Compound011",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_008.brp",
+        "sha256": "651cf4d34ca25ff9c67a31bc666d03fc577231b97449202490a7de7a966b027d",
+        "volume_mm3": 40485.947319947285,
+        "solid_count": 4
+      },
+      {
+        "id": "part_009",
+        "label": "Z axis 2",
+        "source_object": "Compound012",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_009.brp",
+        "sha256": "7e018fdad2f03437a8729596cc2fc9da9b6ed14d683d97bb2ab8d8d28fc3bfec",
+        "volume_mm3": 305444.26950971165,
+        "solid_count": 6
+      },
+      {
+        "id": "part_010",
+        "label": "Base Mount Z2",
+        "source_object": "Fillet",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_010.brp",
+        "sha256": "f0684dfd18ecd924dee3a99449f9d60506f759d93f0aaf85f1e889ebca54782e",
+        "volume_mm3": 48151.2638466023,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "Base Mount 2 Z2",
+        "source_object": "Fillet004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_011.brp",
+        "sha256": "96fc1f75b0f66f49319a92b1f201a3becbce95243db175339dc806de35a932b2",
+        "volume_mm3": 48151.26384660233,
+        "solid_count": 1
+      },
+      {
+        "id": "part_012",
+        "label": "Y axis002",
+        "source_object": "Compound014",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_012.brp",
+        "sha256": "5447e1262bc370d769465f580b5ac23dd3b7dbf8b6d88d72795a98c742d0bdc9",
+        "volume_mm3": 258813.6288370765,
+        "solid_count": 4
+      },
+      {
+        "id": "part_013",
+        "label": "Y axis003",
+        "source_object": "Compound015",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_013.brp",
+        "sha256": "da759c026abb0a2ebc3e29fad6c32cc58556f3eb1a06a99f52ecb2af106d386a",
+        "volume_mm3": 258813.62883707637,
+        "solid_count": 4
+      },
+      {
+        "id": "part_014",
+        "label": "Bed",
+        "source_object": "Box001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_014.brp",
+        "sha256": "a6fa793199cfabf72a50be1e00bcb5fc21f9e1e13f8479e50990b94da292f538",
+        "volume_mm3": 270000.0,
+        "solid_count": 1
+      },
+      {
+        "id": "part_015",
+        "label": "Pad004",
+        "source_object": "Pad004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-scaled-dual-z/part_015.brp",
+        "sha256": "1f9d9e1377c4150998c4576fbffe6e9616f0aeb86dd2f7c194ba4d706477e188",
+        "volume_mm3": 233429.5011588547,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -224.46386619895776,
+      -233.56356800000003,
+      -15.0,
+      427.573793410892,
+      338.43643199999997,
+      414.125240473125
+    ],
+    "bounds_mm": [
+      652.0376596098497,
+      572.0,
+      429.125240473125
+    ]
+  },
+  {
+    "source_file": "d3d-universal-spool-holder-assembly.FCStd",
+    "source_sha256": "451a338cab94a2ccfa626337bc295464f1621bf2bf249de50a5864227cbbdde0",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-spool-holder-assembly/part_001.brp",
+        "sha256": "59633bfcbb19fe90b013fe79ee78e0a22012b90bf00c5ffba4a3e33e45910464",
+        "volume_mm3": 40485.94731994726,
+        "solid_count": 4
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      227.23042299999997,
+      -112.98542560431001,
+      326.3146269667362,
+      344.9439933408101,
+      3.0145743956900044,
+      359.6532904185676
+    ],
+    "bounds_mm": [
+      117.71357034081012,
+      116.00000000000001,
+      33.338663451831394
+    ]
+  },
+  {
+    "source_file": "d3d-universal-xz-motor-bracket.FCStd",
+    "source_sha256": "024b907624e93136f0857f9bd696cdb5b04fbe0be6cfbcc58e69fd26ae2a7355",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Base Mount",
+        "source_object": "Fillet",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-xz-motor-bracket/part_001.brp",
+        "sha256": "be257062bba8e643843e13b9c3d5a4fcac9f32b23ab987954fa151628c1d9e19",
+        "volume_mm3": 48151.26384660231,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -25.000000000000092,
+      -45.00000000000001,
+      12.000000000000014,
+      22.000000000000057,
+      45.0,
+      71.50000000000004
+    ],
+    "bounds_mm": [
+      47.00000000000015,
+      90.0,
+      59.50000000000003
+    ]
+  },
+  {
+    "source_file": "d3d-universal-y-idler.FCStd",
+    "source_sha256": "eddbc74461b511bc998b9b1671af4e811c4e27fe719845a1e4a12f1b6788ba6a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "screwdown_lift_fillet",
+        "source_object": "Fillet001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-y-idler/part_001.brp",
+        "sha256": "6d7b354a6f94294f9d7aefae0beb43cf75b8453a8acceed24f3cc34c660ce999",
+        "volume_mm3": 17355.9919043568,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -26.0,
+      -45.0,
+      0.0,
+      4.440892098500626e-16,
+      45.0,
+      16.000000000000014
+    ],
+    "bounds_mm": [
+      26.0,
+      90.0,
+      16.000000000000014
+    ]
+  },
+  {
+    "source_file": "d3d-universal-y-motor-side.FCStd",
+    "source_sha256": "ea79024bedb8547a80739004c6fbf87243a67058e64a22cb3a5e66db577152b3",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "screwdown_fillet",
+        "source_object": "Fillet001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/d3d-universal-y-motor-side/part_001.brp",
+        "sha256": "e49a818fd13a555d841a350e0ab4c9965ef0f2a86f7a73d11a4ed02825692dfa",
+        "volume_mm3": 38536.2972700525,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -32.0,
+      -45.0,
+      0.0,
+      27.5,
+      45.0,
+      16.000000000000007
+    ],
+    "bounds_mm": [
+      59.5,
+      90.0,
+      16.000000000000007
+    ]
+  },
+  {
+    "source_file": "lifetrac-dual-track-unit.FCStd",
+    "source_sha256": "ee0e8566699c01fb40ab743ac1d42b7865a9384be671b8f83e46584774a564df",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "MotorDrive",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_001.brp",
+        "sha256": "c94343ff017eb37660cce68628eb9766b4a801e0c12380537e171ed2035fb420",
+        "volume_mm3": 1565755.3220917108,
+        "solid_count": 5
+      },
+      {
+        "id": "part_002",
+        "label": "BaseCoverR",
+        "source_object": "Extrude001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_002.brp",
+        "sha256": "1f226994d25ed0b0bc3bcfdfc5aac8f2cd1152f499cbdaa17b86e6f8d7d95536",
+        "volume_mm3": 4874513.944446642,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "BaseCoverL",
+        "source_object": "Extrude",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_003.brp",
+        "sha256": "3de8446e4b75446e7274c9723536a8a348e32a43ad20ea78e8cd1ceb25636011",
+        "volume_mm3": 4874513.944446644,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "TrackDrive",
+        "source_object": "Compound002001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_004.brp",
+        "sha256": "5dd366ed6b8cf0d3d7d9dd3ae69360550c0aabf80264c1304766d4c0e5b4d419",
+        "volume_mm3": 2231832.6709562596,
+        "solid_count": 11
+      },
+      {
+        "id": "part_005",
+        "label": "center tube",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_005.brp",
+        "sha256": "861d75b73b476fe3f299595284029cebb6c180357b0429a9330dd78927411bc5",
+        "volume_mm3": 1292119.9963999998,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "3 inch bearing",
+        "source_object": "Compound002002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_006.brp",
+        "sha256": "da312c0afccf14680abb4a4463cb42018f352b13c04793ecf0a0fc2c7acb5f27",
+        "volume_mm3": 1495147.639931296,
+        "solid_count": 3
+      },
+      {
+        "id": "part_007",
+        "label": "3 inch bearing001",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_007.brp",
+        "sha256": "d4d87cb2253abea9e4e040e6475dd61042973a9bb72151a94cc1f7cfd8182af3",
+        "volume_mm3": 1495147.6399312955,
+        "solid_count": 3
+      },
+      {
+        "id": "part_008",
+        "label": "Shaft",
+        "source_object": "Pad002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_008.brp",
+        "sha256": "95c3db31047e2986d7777428775e301d6c7ceaf91d135acb96e21f21cdc5aee8",
+        "volume_mm3": 2779999.9133205116,
+        "solid_count": 1
+      },
+      {
+        "id": "part_009",
+        "label": "Idler",
+        "source_object": "Compound002003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_009.brp",
+        "sha256": "06da3101c43ce8efce63958958932ed37131d474817d6822c898821ecbb9ddd3",
+        "volume_mm3": 1648454.164242407,
+        "solid_count": 9
+      },
+      {
+        "id": "part_010",
+        "label": "Sprocket 1",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_010.brp",
+        "sha256": "505a6c0f42be707e01cfd6f834733c9267bcc48b139870db6c59b5c28bce6c6d",
+        "volume_mm3": 270488.42121210875,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "Second Geardown",
+        "source_object": "Pad003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-dual-track-unit/part_011.brp",
+        "sha256": "a1f26a54c5aeefa9cc6994b4086681251e8e02b551e44651562f759069fdfbdd",
+        "volume_mm3": 1989287.9411159493,
+        "solid_count": 2
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -25.399999999999913,
+      -397.09133410376256,
+      -439.0611922511721,
+      584.2000000000002,
+      395.8963396898199,
+      283.2870780714561
+    ],
+    "bounds_mm": [
+      609.6,
+      792.9876737935824,
+      722.3482703226282
+    ]
+  },
+  {
+    "source_file": "lifetrac-motor-coupler.FCStd",
+    "source_sha256": "ef0b953bfdcef41e19f47b670fc85f634379c09d6efe191f0ddfd2101c5aa87c",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Clone of Compound",
+        "source_object": "Clone",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-motor-coupler/part_001.brp",
+        "sha256": "e9a03036650d9593fb71ce22573f29ef4f9ee5c0e16fb8453b438d73f2106a64",
+        "volume_mm3": 74673.83931569385,
+        "solid_count": 4
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      221.10699954463,
+      -46.00325811274225,
+      -45.51238355462794,
+      259.68200021529606,
+      48.09019388683357,
+      48.25663870318898
+    ],
+    "bounds_mm": [
+      38.57500067066604,
+      94.09345199957582,
+      93.76902225781691
+    ]
+  },
+  {
+    "source_file": "lifetrac-shaft-assembly.FCStd",
+    "source_sha256": "d7e663810ecfea17d543261a8da97f7544b1d061cae7556a52356eeabd60eeb2",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Bearing-Shaft Assy",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-shaft-assembly/part_001.brp",
+        "sha256": "04ad990454c9e951028e68dcd43292bfdff0422bed286e87b40f4bd319c22830",
+        "volume_mm3": 8452980.731921816,
+        "solid_count": 5
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      463.055136108219,
+      -456.9496395187,
+      -304.80002899199997,
+      670.3586561082191,
+      317.75036048130005,
+      101.59997100800001
+    ],
+    "bounds_mm": [
+      207.30352000000005,
+      774.7,
+      406.4
+    ]
+  },
+  {
+    "source_file": "lifetrac-square-clamp.FCStd",
+    "source_sha256": "03c5c99b6a71f6f27140e14439fa85f526c4ce41e41564c1edd883d5437cadec",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "shaft",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-square-clamp/part_001.brp",
+        "sha256": "4960cf2ffaee86fda98932ab12982449241ea36446180ad5ce017ea54d657e79",
+        "volume_mm3": 1621666.6161036321,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "4\" tube",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-square-clamp/part_002.brp",
+        "sha256": "b890db21c928a39739082abc1b68c404127c807a32b242c795aaf5f5c5dc2cd6",
+        "volume_mm3": 1376513.376,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "Pocket",
+        "source_object": "Pocket",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-square-clamp/part_003.brp",
+        "sha256": "f6d91b856a759a709d050371756ee2476b3b154952dac16bf1cc34f195e9cb7e",
+        "volume_mm3": 609137.3925306747,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "Pocket001",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-square-clamp/part_004.brp",
+        "sha256": "73d9db8f13a3207989f9634b26aaccb1ecf63e8651d2c47f23bd573e93af1049",
+        "volume_mm3": 3193826.953488025,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -109.45109260534579,
+      -111.13257360534577,
+      0.0,
+      109.86047060534578,
+      108.06103660534578,
+      355.6
+    ],
+    "bounds_mm": [
+      219.3115632106916,
+      219.19361021069153,
+      355.6
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-idler.FCStd",
+    "source_sha256": "9d32674ab2ff67a75ff916714f2911754637e5aaf8c5878843fbbd09877c337b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Idler",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-idler/part_001.brp",
+        "sha256": "25e1350e58940c3e666b2b871db8e4129416c176dddfb8f2902a8b3c24af13b8",
+        "volume_mm3": 1648454.16424241,
+        "solid_count": 9
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -124.179565596649,
+      -124.17896507293227,
+      -104.77499746862492,
+      124.1785916536443,
+      124.17918777249895,
+      104.77510401038978
+    ],
+    "bounds_mm": [
+      248.3581572502933,
+      248.35815284543122,
+      209.5501014790147
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-motor-drive.FCStd",
+    "source_sha256": "bd11544e14e908188a11488dbe054a5a8e65359b66f9fd6f33d0a923c8d8ec54",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound001",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-motor-drive/part_001.brp",
+        "sha256": "09d1c62024b47ca869da0464949154d8d38bfe68e10fc5bd851f26afdcdac369",
+        "volume_mm3": 1565755.3220917108,
+        "solid_count": 5
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -3.944304526105059e-30,
+      -67.81800000000001,
+      -47.62500000000001,
+      259.461,
+      67.81800000000001,
+      71.4375
+    ],
+    "bounds_mm": [
+      259.461,
+      135.63600000000002,
+      119.0625
+    ]
+  },
+  {
+    "source_file": "lifetrac-track-unit.FCStd",
+    "source_sha256": "839269765943ed613ea7c3d435dc8a4f57b6951f59e1fb89f44823a07ed986b9",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "MotorDrive",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_001.brp",
+        "sha256": "a3c8786e8465e8799e7372ec9daf863d9754b5bf7d5133115636174d78139a71",
+        "volume_mm3": 1565755.3220917108,
+        "solid_count": 5
+      },
+      {
+        "id": "part_002",
+        "label": "BaseCoverR",
+        "source_object": "Extrude001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_002.brp",
+        "sha256": "e2d3cfe4bfe7f41fbb81232132938b182443895b86085c2d632f368998a1e08f",
+        "volume_mm3": 4874513.944446646,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "BaseCoverL",
+        "source_object": "Extrude",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_003.brp",
+        "sha256": "1419d6fc634bbea891f7625804fd3924cead0d5b433bc408b888bd251e78352c",
+        "volume_mm3": 4874513.944446644,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "TrackDrive",
+        "source_object": "Compound002001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_004.brp",
+        "sha256": "3d08ed74113bc75ff27af5cf15986034e9d730030115b7bc534bf22f2610b705",
+        "volume_mm3": 2231832.670956261,
+        "solid_count": 11
+      },
+      {
+        "id": "part_005",
+        "label": "center tube",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_005.brp",
+        "sha256": "abd942749a4ceb50b5da6969b0b3f44df15ecef0a8cd61d9e48893ff57e99346",
+        "volume_mm3": 1292119.9963999998,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "3 inch bearing",
+        "source_object": "Compound002002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_006.brp",
+        "sha256": "341d61112064a0a155f41f1d07f9f027c91337fcc27e79efb2ada32752fd74de",
+        "volume_mm3": 1495147.639931296,
+        "solid_count": 3
+      },
+      {
+        "id": "part_007",
+        "label": "3 inch bearing001",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_007.brp",
+        "sha256": "363686e8f501bf2f54f82d875cd9bf0319653d439aa16bb6abda4f7066b94eba",
+        "volume_mm3": 1495147.6399312958,
+        "solid_count": 3
+      },
+      {
+        "id": "part_008",
+        "label": "Shaft",
+        "source_object": "Pad002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_008.brp",
+        "sha256": "f7fd3c194561ed3dc19c11a46d574c722dea88dda126cadfef276c4dfd998fb3",
+        "volume_mm3": 2779999.9133205106,
+        "solid_count": 1
+      },
+      {
+        "id": "part_009",
+        "label": "Second Geardown",
+        "source_object": "Pad003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-track-unit/part_009.brp",
+        "sha256": "8558afd09b3dd703029158398c0a60c3ae31e253a1073b37c642a1dad5628eda",
+        "volume_mm3": 1989287.9411159505,
+        "solid_count": 2
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -25.39999999999999,
+      -397.09133410376256,
+      -439.0611922511721,
+      584.2000000000002,
+      395.8963396898199,
+      283.2870780714561
+    ],
+    "bounds_mm": [
+      609.6000000000001,
+      792.9876737935824,
+      722.3482703226282
+    ]
+  },
+  {
+    "source_file": "lifetrac-v2012-chassis.FCStd",
+    "source_sha256": "1b0a7e4c9984e71708b99ff60f54defd1f4d3b737a03e8c079c151733e181a94",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Frame 1",
+        "source_object": "Clone",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_001.brp",
+        "sha256": "0728ad054bb0b209af2ffa27d205c19a550cf6bececb31a08f74c765cc99ddcd",
+        "volume_mm3": 60828750.60499258,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Frame 2",
+        "source_object": "Clone004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_002.brp",
+        "sha256": "730b9caa057e645d8a1f13eb89a816fb4a6a79bb0508ace3a3670c896fabcd23",
+        "volume_mm3": 60828750.6049926,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "motor + sprocket",
+        "source_object": "Compound001001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_003.brp",
+        "sha256": "e71bd82ac1d78d2d24d4cfbdd063bc99a838b64e155f3c99afe00ef19e264320",
+        "volume_mm3": 3154529.0118348715,
+        "solid_count": 5
+      },
+      {
+        "id": "part_004",
+        "label": "Bearing-Shaft Assy",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_004.brp",
+        "sha256": "2cff8505b87178c99ef421dac1fa08e7aedf95691509e13cfd82c535b5731c3f",
+        "volume_mm3": 8452980.731921814,
+        "solid_count": 5
+      },
+      {
+        "id": "part_005",
+        "label": "Bearing-Shaft Assy001",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_005.brp",
+        "sha256": "42e11a9f466862c5cc96c28807ccd4840fd130f4312be1e80151416e989892cd",
+        "volume_mm3": 8452980.731921814,
+        "solid_count": 5
+      },
+      {
+        "id": "part_006",
+        "label": "Bearing-Shaft Assy002",
+        "source_object": "Compound001002",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_006.brp",
+        "sha256": "95fd306c2bd2280b49edc8793395c27e3d13a98826673069d7f845588faa4a2e",
+        "volume_mm3": 8452980.731921813,
+        "solid_count": 5
+      },
+      {
+        "id": "part_007",
+        "label": "Bearing-Shaft Assy003",
+        "source_object": "Compound001003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_007.brp",
+        "sha256": "201fb6a67547e15795b8f9463db91ea88bfc9084112aa97d394a3b5061256fb3",
+        "volume_mm3": 8452980.731921826,
+        "solid_count": 5
+      },
+      {
+        "id": "part_008",
+        "label": "Clone of Bearing Assy002",
+        "source_object": "Clone013",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_008.brp",
+        "sha256": "7f1f010e69136b1a34d4f93f1d30d9aeac644b69a319a2fed14a495da06c9ec5",
+        "volume_mm3": 2492400.7690944993,
+        "solid_count": 4
+      },
+      {
+        "id": "part_009",
+        "label": "Clone of Bearing Assy003",
+        "source_object": "Clone014",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_009.brp",
+        "sha256": "a9207846af2ea41160d250eef4b81d002045efcab1947ef400b7565562eb54b4",
+        "volume_mm3": 2492400.769094493,
+        "solid_count": 4
+      },
+      {
+        "id": "part_010",
+        "label": "Pad",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_010.brp",
+        "sha256": "eecdddc75af4150b099e725057a29d2d7335a48ee2719b1d996fa58a3bb5b4ad",
+        "volume_mm3": 16387537.032806685,
+        "solid_count": 1
+      },
+      {
+        "id": "part_011",
+        "label": "Clone of Wheel",
+        "source_object": "Clone015",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_011.brp",
+        "sha256": "85d5293df407cf7a739a73c65a3afafd79d2a7b849bae4b04ea2f9f99453f919",
+        "volume_mm3": 8134073.820456304,
+        "solid_count": 1
+      },
+      {
+        "id": "part_012",
+        "label": "Clone of Clone of Wheel001",
+        "source_object": "Clone017",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-chassis/part_012.brp",
+        "sha256": "1720a8b2c2b18e386fbc5ff9d41ba41c4653112b3c9832c7eb45d7fc57269c81",
+        "volume_mm3": 8134073.820456304,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      0.0,
+      -457.58163551870007,
+      -637.971207,
+      3162.0166395187007,
+      1994.0727243887002,
+      390.05479300000013
+    ],
+    "bounds_mm": [
+      3162.0166395187007,
+      2451.6543599074002,
+      1028.0260000000003
+    ]
+  },
+  {
+    "source_file": "lifetrac-v2012-frame-with-drive.FCStd",
+    "source_sha256": "e57d4a1afac0735b0cf139fa923e4d4619d29b1ef6a20662bfc9de9ae7a3ac12",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Frame 1",
+        "source_object": "Clone",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_001.brp",
+        "sha256": "5129f12db1abe72f7d0cf0868f2f8d51d466d3d37d113fd98512eac396f7f751",
+        "volume_mm3": 60828750.6049926,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "Frame 2",
+        "source_object": "Clone004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_002.brp",
+        "sha256": "df73a12e01b3031cfef4534d4ca9d47321c95b0e057b3003d4bf76a09c602a56",
+        "volume_mm3": 60828750.6049926,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "Wheel",
+        "source_object": "Clone008",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_003.brp",
+        "sha256": "98455b702f67beedd23a1610330d4cc7dacc01542b15fbb1f35a11eb05ba461c",
+        "volume_mm3": 8134073.820456311,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "Bearing Assy",
+        "source_object": "Clone009",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_004.brp",
+        "sha256": "7f5fffce8f9f875baa61524f37eb1e92ef318d6b476854c3ebb80e049fd5049a",
+        "volume_mm3": 2492400.7690944965,
+        "solid_count": 4
+      },
+      {
+        "id": "part_005",
+        "label": "motor + sprocket",
+        "source_object": "Compound001001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_005.brp",
+        "sha256": "48109411ae1eeb89e310efb0054513b84e3aaee720844b22bbb815a658f2c464",
+        "volume_mm3": 3154529.0118348715,
+        "solid_count": 5
+      },
+      {
+        "id": "part_006",
+        "label": "Pad",
+        "source_object": "Pad",
+        "source_object_attribution": "source_object",
+        "file": "geometry/lifetrac-v2012-frame-with-drive/part_006.brp",
+        "sha256": "9d1612dfcb79eb56b2aaeffce5550dfd02f47fab36da3d261ba50216520d18d3",
+        "volume_mm3": 5960579.9628273165,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      0.0,
+      -456.9496395187,
+      -625.945207,
+      2311.76644926,
+      1524.0,
+      390.05479300000013
+    ],
+    "bounds_mm": [
+      2311.76644926,
+      1980.9496395187,
+      1016.0000000000001
+    ]
+  },
+  {
     "source_file": "power-cube-1708.FCStd",
     "source_sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
     "parts": [
@@ -1174,6 +2754,122 @@
     ]
   },
   {
+    "source_file": "power-cube-1711-engine-pump.FCStd",
+    "source_sha256": "fa5b0de13d31767b8459425ad33453bd346d7e3dd8ecb46c6e2733c85e97a030",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "coupler sleeve",
+        "source_object": "PolarPattern001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-1711-engine-pump/part_001.brp",
+        "sha256": "12d7e9a2d419ac4c06683af81bb10831414cc992b7790d25b3ba70afd993e963",
+        "volume_mm3": 232850.9329712664,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "engine 16HP cut shaft",
+        "source_object": "Cut001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-1711-engine-pump/part_002.brp",
+        "sha256": "2e9354485b3c209d52cb83de6560095f612210474f9d56741a7a81aefe247ef5",
+        "volume_mm3": 24118100.37632619,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "Single Stage Hydraulic Pump",
+        "source_object": "Pocket001001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-1711-engine-pump/part_003.brp",
+        "sha256": "2e3e07b955aeb5ef97a58d5041c3e511d9aadbd42de4e9b32d4cfa97026ec94b",
+        "volume_mm3": 1150513.1798349032,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "shaft couple 2in long  x 1in with 1/4in key x 5/8in 9-spline",
+        "source_object": "Pad001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-1711-engine-pump/part_004.brp",
+        "sha256": "65d5c78be760a90c97d5bdbbc5d097898253021dcfca49653620747f56c548d6",
+        "volume_mm3": 61224.46452922602,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "starter handle",
+        "source_object": "Compound/Fillet",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1711-engine-pump/part_005.brp",
+        "sha256": "0e647d33d79b5ef421147d624c581e789c9d2de44aa21e9b447d629f8a561aca",
+        "volume_mm3": 17711.25251754385,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "pull cord cyl end",
+        "source_object": "Compound/Cylinder",
+        "source_object_attribution": "verified_link_geometry",
+        "file": "geometry/power-cube-1711-engine-pump/part_006.brp",
+        "sha256": "fab14b634df875594cff18d3e59e2e1d50eb412ed8b2d054cde3ee46a8aee658",
+        "volume_mm3": 1608.796246134556,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Abe Anderson",
+    "source_bbox_mm": [
+      230.97500000000306,
+      156.38967853230443,
+      -552.4500000000019,
+      682.1000000000032,
+      574.2161952681415,
+      -132.42151659907447
+    ],
+    "bounds_mm": [
+      451.1250000000001,
+      417.8265167358371,
+      420.02848340092737
+    ]
+  },
+  {
+    "source_file": "power-cube-1711-frame.FCStd",
+    "source_sha256": "825a99e5680680a801637572ba19e713d2f65b2f3037c0ee52e8909f41986dba",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Frame Power Cube v17.11",
+        "source_object": "Compound002003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/power-cube-1711-frame/part_001.brp",
+        "sha256": "468803425717fd00e02883266476207f0d75019ec0c34769363eed8711698a58",
+        "volume_mm3": 8505680.70855531,
+        "solid_count": 11
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "Abe Anderson",
+    "source_bbox_mm": [
+      -19.8501,
+      -76.20000000000003,
+      -6.350000000000023,
+      672.2999000000004,
+      508.00000000000017,
+      514.3500000000001
+    ],
+    "bounds_mm": [
+      692.1500000000004,
+      584.2000000000002,
+      520.7000000000002
+    ]
+  },
+  {
     "source_file": "power-cube-library.FCStd",
     "source_sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
     "parts": [
@@ -1324,6 +3020,331 @@
       914.4000000000013,
       914.4000060560003,
       812.8000000000003
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hammer-mill-chamber.FCStd",
+    "source_sha256": "db9b19bdb3332b531db8de5b783004e0c7ef79976ed26a199930943708923cab",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill-chamber/part_001.brp",
+        "sha256": "49fac7b6fe5bc94f8e89760dce637e85533346acc178cd1ca7dbb0b774a777b5",
+        "volume_mm3": 17400881.835015688,
+        "solid_count": 28
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -202.98353281849975,
+      -154.12794742599425,
+      -524.6000234007826,
+      216.1164836531762,
+      455.4720704488438,
+      85.00003715753832
+    ],
+    "bounds_mm": [
+      419.100016471676,
+      609.600017874838,
+      609.6000605583208
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hammer-mill-rotor.FCStd",
+    "source_sha256": "4d396bd814bb39174fa053f21717a78f7632fdaaa9a709e5710d66ebc9c20f08",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Compound004",
+        "source_object": "Compound004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill-rotor/part_001.brp",
+        "sha256": "657200157ef41bcece364bf1036f1b7f53562c3d8a842487a7d5a7c4b51dfc44",
+        "volume_mm3": 6943543.962115614,
+        "solid_count": 27
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -148.9715039433889,
+      -149.20618228989747,
+      0.0,
+      151.1048321456289,
+      148.10725225071434,
+      419.1
+    ],
+    "bounds_mm": [
+      300.0763360890178,
+      297.3134345406118,
+      419.1
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hammer-mill.FCStd",
+    "source_sha256": "f3eca594f570ffc3d44f03c385178f737e970e2dc6d2503a8e733168d526e34b",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Soil Mixer Body",
+        "source_object": "Compound",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_001.brp",
+        "sha256": "38ad7eee5625dfb224b324d9403895e247db0048eacb246d56b9810a6a002eac",
+        "volume_mm3": 17400881.835015655,
+        "solid_count": 28
+      },
+      {
+        "id": "part_002",
+        "label": "Front Soil Hood",
+        "source_object": "Pad006",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_002.brp",
+        "sha256": "f4959aff4ed8dba41bc2f04fdd7484b4f8db1ecfd2b73b007e11e61d5fc14458",
+        "volume_mm3": 1048772.0960000001,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "4x6 guide, back",
+        "source_object": "Pad013",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_003.brp",
+        "sha256": "8b65670c6a700cdaa483019a631a9927707df32c7de8cf99d2015e44f398419c",
+        "volume_mm3": 1419529.4189999988,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "Soil Loading Table",
+        "source_object": "Pad015",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_004.brp",
+        "sha256": "2180de01ca011c492f08ac27656f988700ba4d7ed6ef60eb94373333efbdbea9",
+        "volume_mm3": 393289.5360000003,
+        "solid_count": 1
+      },
+      {
+        "id": "part_005",
+        "label": "Cylinder",
+        "source_object": "_1_001_00_6060",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_005.brp",
+        "sha256": "ea6edc924583717c508d078024c2e3a67b6cc24cd9b105c73f590d2977153791",
+        "volume_mm3": 57125.79193362772,
+        "solid_count": 1
+      },
+      {
+        "id": "part_006",
+        "label": "Head Pin",
+        "source_object": "_1_001_00_6061",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_006.brp",
+        "sha256": "7e11618cd6143cf8de904667c62fde2af364b06bc69666d0990575bd36e6bed8",
+        "volume_mm3": 57125.79193362782,
+        "solid_count": 1
+      },
+      {
+        "id": "part_007",
+        "label": "Base Pin",
+        "source_object": "_1_001_00_6028",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_007.brp",
+        "sha256": "f5879cfe4f1b832e1d5e72ce49a87f5bb64b181961ae07efc46d753d36560d50",
+        "volume_mm3": 2474031.161990844,
+        "solid_count": 1
+      },
+      {
+        "id": "part_008",
+        "label": "Hopper",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_008.brp",
+        "sha256": "7790ed77b1b1247e645555996df6a324dada580dfc720b72663196c24aab0a0b",
+        "volume_mm3": 28108101.11514062,
+        "solid_count": 86
+      },
+      {
+        "id": "part_009",
+        "label": "Roller",
+        "source_object": "Compound003",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_009.brp",
+        "sha256": "f7d353f0e1f509b2646eb0f72a16b10aef8ec17b06b930b1eafd677d42e47581",
+        "volume_mm3": 217879.41504178668,
+        "solid_count": 2
+      },
+      {
+        "id": "part_010",
+        "label": "Roller 2",
+        "source_object": "Compound004",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_010.brp",
+        "sha256": "a5d482081b916b1d53e7ceff7a56334fa44ae6e339826698dae3396f32b3fa19",
+        "volume_mm3": 217879.41504178668,
+        "solid_count": 2
+      },
+      {
+        "id": "part_011",
+        "label": "Roller001",
+        "source_object": "Compound005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_011.brp",
+        "sha256": "a4f2edbc37a2c588153acb30a51730a5c610e04345388b47012543cdd767e618",
+        "volume_mm3": 217879.41504178662,
+        "solid_count": 2
+      },
+      {
+        "id": "part_012",
+        "label": "Rail",
+        "source_object": "Pocket001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_012.brp",
+        "sha256": "d5255407a537423070e9f19b01253af2ec022c607ab182441031c9781503b321",
+        "volume_mm3": 622397.6890177323,
+        "solid_count": 1
+      },
+      {
+        "id": "part_013",
+        "label": "Drawer Cut",
+        "source_object": "Pocket005",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_013.brp",
+        "sha256": "109fd85a2e6e1f82f76341d316026e6d343dd049efd1f1b23135523cce08ae80",
+        "volume_mm3": 13236513.957388056,
+        "solid_count": 1
+      },
+      {
+        "id": "part_014",
+        "label": "Chute",
+        "source_object": "Pad027",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hammer-mill/part_014.brp",
+        "sha256": "ceebf0751f0a2d404a2581796b50aac8d5392460161dda16ea52129620673b28",
+        "volume_mm3": 2280536.429318887,
+        "solid_count": 1
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -928.5104028875398,
+      -526.7748416189637,
+      -521.0443883351891,
+      931.2918909237806,
+      1205.2632452073071,
+      1404.8805733791219
+    ],
+    "bounds_mm": [
+      1859.8022938113204,
+      1732.038086826271,
+      1925.924961714311
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hopper-stand.FCStd",
+    "source_sha256": "193cfe0cc590d19ed0f88ded0f32a9a6dce4a5c959bf40f1d79e78a56207cb6c",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "HopperStandAngle2_001",
+        "source_object": "b_HopperStandAngle2_001_",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hopper-stand/part_001.brp",
+        "sha256": "ac68ea055a682e8bbfde413d81c92b664a9c0ca3971c56b8c3d1eccbc777410d",
+        "volume_mm3": 279725.41048226116,
+        "solid_count": 1
+      },
+      {
+        "id": "part_002",
+        "label": "HopperStandAngle4_001",
+        "source_object": "b_HopperStandAngle4_001_",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hopper-stand/part_002.brp",
+        "sha256": "30339d3e60d31999500057e42da2fa88c931d69df331a004995a8d12caa9c3b1",
+        "volume_mm3": 279725.41048227146,
+        "solid_count": 1
+      },
+      {
+        "id": "part_003",
+        "label": "HopperStandAngle4_002",
+        "source_object": "b_HopperStandAngle4_001_001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hopper-stand/part_003.brp",
+        "sha256": "79afbf001dbbbd83473c470786865d51ce5f2f52bc9d72f998534c3a282ccee3",
+        "volume_mm3": 279725.4104822714,
+        "solid_count": 1
+      },
+      {
+        "id": "part_004",
+        "label": "HopperStandAngle2_002",
+        "source_object": "b_HopperStandAngle2_001_001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hopper-stand/part_004.brp",
+        "sha256": "800ada3a2e2d18e7f59ed834196244be6d5b740e07f673ce5b8d351995d22f73",
+        "volume_mm3": 279725.4104822611,
+        "solid_count": 1
+      }
+    ],
+    "License": "CreativeCommons Attribution-ShareAlike",
+    "LicenseURL": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "CreatedBy": "Aidan Williamson",
+    "LastModifiedBy": "Aidan Williamson",
+    "source_bbox_mm": [
+      -228.60235467515463,
+      50.79999937667676,
+      9.524997290407908,
+      76.20000101179,
+      698.5000024838813,
+      234.95000297402078
+    ],
+    "bounds_mm": [
+      304.8023556869446,
+      647.7000031072046,
+      225.42500568361288
+    ]
+  },
+  {
+    "source_file": "soil-mixer-hopper.FCStd",
+    "source_sha256": "548d57d38c904b049e9489f0c39418fd51e3d2068adfd5ad0b80eac8c1af700a",
+    "parts": [
+      {
+        "id": "part_001",
+        "label": "Hopper",
+        "source_object": "Compound001",
+        "source_object_attribution": "source_object",
+        "file": "geometry/soil-mixer-hopper/part_001.brp",
+        "sha256": "05a749d13ff116efa134e86afd4fe4fef0517b241b49cd2ccbb183d81032d9d3",
+        "volume_mm3": 28108101.11514063,
+        "solid_count": 86
+      }
+    ],
+    "License": "All rights reserved",
+    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
+    "CreatedBy": "",
+    "LastModifiedBy": "",
+    "source_bbox_mm": [
+      -928.5104028875398,
+      129.7501566698728,
+      138.37985737915102,
+      931.2918909237806,
+      1065.1629740789622,
+      1404.8805733791219
+    ],
+    "bounds_mm": [
+      1859.8022938113204,
+      935.4128174090894,
+      1266.500715999971
     ]
   }
 ]

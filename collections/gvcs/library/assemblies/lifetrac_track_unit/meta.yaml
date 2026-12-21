@@ -1,0 +1,37 @@
+id: lifetrac_track_unit
+layer: assembly
+title: LifeTrac track unit without separate idler and sprocket
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The 28-solid layout omits the separate idler and sprocket groups found
+  in the 38-solid dual-purpose unit and places TrackDrive at a different Y position.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-track-unit.FCStd
+  source_sha256: 839269765943ed613ea7c3d435dc8a4f57b6951f59e1fb89f44823a07ed986b9
+  file_page: File:Utu assy2.fcstd
+  file_timestamp: '2021-06-30T06:44:48Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” Shares overall bounds with
+  the dual-purpose unit but has a different solid count and volume. The two layouts
+  have the same overall bounds, with TrackDrive starting at Y −64.825 mm here and
+  −129.294 mm in Dual_UTU.fcstd.

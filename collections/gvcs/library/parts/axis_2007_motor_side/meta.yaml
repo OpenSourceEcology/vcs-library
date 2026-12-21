@@ -1,0 +1,36 @@
+id: axis_2007_motor_side
+layer: part
+title: Universal Axis v20.07 motor side
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Universal Axis
+variant: v20.07
+description: The newer Mega upload is byte-identical to the motor side listed on the
+  v20.07 axis page.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Mega_v23.05_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 291012
+  source_timestamp: '2023-12-01T05:22:17Z'
+  original_filename: ose-wiki/axis-2007-motor-side.FCStd
+  source_sha256: c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97
+  file_page: File:Universal Axis Motor Side.fcstd
+  file_timestamp: '2023-07-08T04:31:02Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The legacy 8 mm source
+  differs only by filename capitalization. Select Universal_Axis_Motor_Side.fcstd
+  by exact case and verify its planned SHA-256.

@@ -1,0 +1,40 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 24.000000000000004
+    y:
+    - 0
+    - 31.219987157227656
+    z:
+    - 0
+    - 28.438908280418435
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 11
+  roles:
+  - pattern: MotorDrive
+    count: 1
+  - pattern: BaseCoverR
+    count: 1
+  - pattern: BaseCoverL
+    count: 1
+  - pattern: TrackDrive
+    count: 1
+  - pattern: center tube
+    count: 1
+  - pattern: 3 inch bearing
+    count: 1
+  - pattern: 3 inch bearing001
+    count: 1
+  - pattern: Shaft
+    count: 1
+  - pattern: Idler
+    count: 1
+  - pattern: Sprocket 1
+    count: 1
+  - pattern: Second Geardown
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

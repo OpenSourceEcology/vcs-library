@@ -1,0 +1,35 @@
+id: d3d_universal_rework_controller
+layer: assembly
+title: D3D Universal Rework control panel
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: Rework
+description: The Rework control panel and the v19.04 model have equal summed volumes,
+  with differences of 0.001 mm in two spans after rotation.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 225157
+  source_timestamp: '2020-06-17T06:54:43Z'
+  original_filename: ose-wiki/d3d-universal-rework-controller.FCStd
+  source_sha256: 0d509620fa22195a847490f7e14d674923b70ab3e3db54ab3e10f1cf3519e7f8
+  file_page: File:D3D Universal Controller.fcstd
+  file_timestamp: '2019-12-14T04:13:48Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” Controlpanel_v1904.fcstd
+  is a probable rotated match pending shape comparison.

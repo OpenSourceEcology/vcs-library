@@ -1,0 +1,35 @@
+id: soil_mixer_hammer_mill_rotor
+layer: assembly
+title: Soil Mixer hammer mill rotor
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Soil Mixer
+variant: '2019'
+description: The Soil Mixer page links this rotor separately and inspection shows
+  one valid 27-solid compound.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 249255
+  source_timestamp: '2021-03-30T01:51:37Z'
+  original_filename: ose-wiki/soil-mixer-hammer-mill-rotor.FCStd
+  source_sha256: 4d396bd814bb39174fa053f21717a78f7632fdaaa9a709e5710d66ebc9c20f08
+  file_page: File:Hammermillrotor.fcstd
+  file_timestamp: '2019-10-28T02:01:12Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” Fastener coverage is unknown.
+  The page explicitly discusses removed fasteners only for the lite export.

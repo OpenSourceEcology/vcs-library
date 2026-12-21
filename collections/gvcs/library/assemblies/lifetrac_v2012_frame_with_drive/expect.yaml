@@ -1,0 +1,30 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 91.01442713622049
+    y:
+    - 0
+    - 77.9901432881378
+    z:
+    - 0
+    - 40.00000000000001
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 6
+  roles:
+  - pattern: Frame 1
+    count: 1
+  - pattern: Frame 2
+    count: 1
+  - pattern: Wheel
+    count: 1
+  - pattern: Bearing Assy
+    count: 1
+  - pattern: motor + sprocket
+    count: 1
+  - pattern: Pad
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

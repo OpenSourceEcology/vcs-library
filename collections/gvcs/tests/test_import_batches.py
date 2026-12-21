@@ -29,17 +29,19 @@ def write_batch(directory, *entries, name='batch-1'):
 def test_loads_both_batches_and_preserves_legacy_requests():
     entries, sources, pages, _ = load_batches()
     legacy_entries, legacy_sources, legacy_pages, _ = load_batches(batch='batch-0')
-    assert len(entries) == 48
+    assert len(entries) == 45
     assert len(legacy_entries) == 8
-    assert len(sources) == 52
+    assert len(sources) == 49
 
     manifest = json.loads((SOURCE / 'source-manifest.json').read_text())
     assert {filename: ('File:' + entry['source_file'], entry.get('sha256'))
-            for filename, entry in legacy_sources.items()} == {
+            for filename, entry in sources.items()} == {
         row['local_filename']: (row['requested_title'], row.get('sha256'))
         for row in manifest['files']
     }
-    assert set(legacy_pages) == {row['title'] for row in manifest['pages']['query']['pages'].values()}
+    fetched_pages = {row['title'] for row in manifest['pages']['query']['pages'].values()}
+    assert set(legacy_pages) <= fetched_pages
+    assert set(legacy_sources) <= set(sources)
     assert set(legacy_pages) <= set(pages)
 
 

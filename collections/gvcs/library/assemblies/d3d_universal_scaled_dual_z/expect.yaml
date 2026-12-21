@@ -1,0 +1,48 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 25.670774000387784
+    y:
+    - 0
+    - 22.51968503937008
+    z:
+    - 0
+    - 16.894694506815945
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 15
+  roles:
+  - pattern: Extruder
+    count: 1
+  - pattern: Z axis
+    count: 1
+  - pattern: Base Mount
+    count: 1
+  - pattern: Base Mount 2
+    count: 1
+  - pattern: Control Panel
+    count: 1
+  - pattern: Base
+    count: 1
+  - pattern: Spool
+    count: 1
+  - pattern: Spool holder assembly
+    count: 1
+  - pattern: Z axis 2
+    count: 1
+  - pattern: Base Mount Z2
+    count: 1
+  - pattern: Base Mount 2 Z2
+    count: 1
+  - pattern: Y axis002
+    count: 1
+  - pattern: Y axis003
+    count: 1
+  - pattern: Bed
+    count: 1
+  - pattern: Pad004
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

@@ -1,0 +1,46 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 73.22056274847718
+    y:
+    - 0
+    - 68.19047585930201
+    z:
+    - 0
+    - 75.8238173903272
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 14
+  roles:
+  - pattern: Soil Mixer Body
+    count: 1
+  - pattern: Front Soil Hood
+    count: 1
+  - pattern: 4x6 guide, back
+    count: 1
+  - pattern: Soil Loading Table
+    count: 1
+  - pattern: Cylinder
+    count: 1
+  - pattern: Head Pin
+    count: 1
+  - pattern: Base Pin
+    count: 1
+  - pattern: Hopper
+    count: 1
+  - pattern: Roller
+    count: 1
+  - pattern: Roller 2
+    count: 1
+  - pattern: Roller001
+    count: 1
+  - pattern: Rail
+    count: 1
+  - pattern: Drawer Cut
+    count: 1
+  - pattern: Chute
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

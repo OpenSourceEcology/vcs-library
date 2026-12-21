@@ -31,8 +31,8 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    When running on a separate host, use the same command without
    `--on-mirror` to use SSH and rsync through `cct@nimo-blk-ose`.
 
-   The source manifest has 52 file records and covers 14 requested page titles.
-   There are 51 pinned downloads, and `power-cube-1710.FCStd` remains marked missing.
+   The source manifest has 49 file records and covers 14 requested page titles.
+   There are 48 pinned downloads, and `power-cube-1710.FCStd` remains marked missing.
    A missing required file, the wrong SHA-256, or a file over 40 MB stops
    the fetch. For `axis_2007_motor_side`, the upload request must use
    `Universal_Axis_Motor_Side.fcstd` with that exact case.
@@ -45,7 +45,7 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    ```
 
    Look for `INSPECTION_COMPLETE` and a refreshed `geometry-inspection.json`
-   with 49 file rows. Every inspected file matches its batch pin.
+   with 46 file rows. Every inspected file matches its batch pin.
 
 4. Extract the cached source shapes and generate the library contracts.
 
@@ -54,7 +54,7 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    .venv/bin/python collections/gvcs/scripts/seed_library.py
    ```
 
-   Look for `EXTRACTED` with 49 geometry rows and `Seeded 48 entries and 3
+   Look for `EXTRACTED` with 46 geometry rows and `Seeded 45 entries and 3
    evidence bundles`. The extra geometry row is the archived Power Cube
    Library source. Batch 1 uses the visible top-level objects in the reviewed
    inspection for each exact file hash and checks the extracted solid count.
@@ -78,13 +78,13 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    receipt = json.loads((root / 'reports/build-receipt.json').read_text())
    catalog = json.loads(Path('../iconic-cad/web/data/gvcs-machines.json').read_text())
    assert receipt['status'] == 'passed'
-   assert len(expected) == 48 and receipt['entries'] == expected
+   assert len(expected) == 45 and receipt['entries'] == expected
    assert sorted(entry['id'] for entry in catalog['entries']) == expected
    print(receipt['build_id'], 'passed with', len(expected), 'entries')
    PY
    ```
 
-   All phases pass and installation reports 48 entries and four demos.
+   All phases pass and installation reports 45 entries and four demos.
    The gate records flagged fixed-source assembly intersections as
    `review_required`. Other overlaps, code, compile, completeness, fit, and
    bake geometry failures block installation. Check stderr and the build

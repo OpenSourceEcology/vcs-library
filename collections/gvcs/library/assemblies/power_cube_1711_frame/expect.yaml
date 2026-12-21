@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 27.250000000000018
+    y:
+    - 0
+    - 23.000000000000007
+    z:
+    - 0
+    - 20.500000000000007
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Frame Power Cube v17.11
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

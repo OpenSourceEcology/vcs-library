@@ -1,0 +1,37 @@
+id: d3d_universal_scaled_dual_z
+layer: assembly
+title: D3D Universal scaled dual-Z printer
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: Dual Z-Axis
+description: The dual-Z page identifies the scaled configuration and the model contains
+  both Z groups, the bed, extruder and control panel.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 225157
+  source_timestamp: '2020-06-17T06:54:43Z'
+  original_filename: ose-wiki/d3d-universal-scaled-dual-z.FCStd
+  source_sha256: 05216a5fce7a574871a0d53034a0c0c4363a199ba7d4629590f6289117f2e470
+  file_page: File:D3du12inchscaled.fcstd
+  file_timestamp: '2019-12-18T07:41:36Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The page says the Z wire
+  loom holder is missing and the bed and base configuration needs review. X Axis and
+  Rods are hidden in the saved model. The exported X travel hardware and its travel
+  are unverified.

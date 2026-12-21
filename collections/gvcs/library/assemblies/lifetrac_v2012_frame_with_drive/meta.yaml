@@ -1,0 +1,35 @@
+id: lifetrac_v2012_frame_with_drive
+layer: assembly
+title: LifeTrac v20.12 frame with wheel and drive
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The file shows two frame solids, a wheel, a bearing assembly, a motor
+  and sprocket group, and a pad.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-v2012-frame-with-drive.FCStd
+  source_sha256: e57d4a1afac0735b0cf139fa923e4d4619d29b1ef6a20662bfc9de9ae7a3ac12
+  file_page: File:Lt2012frame.fcstd
+  file_timestamp: '2021-09-26T13:29:26Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The export already includes
+  running gear. Isolate and remeasure Frame 1 and Frame 2 before using a bare frame.

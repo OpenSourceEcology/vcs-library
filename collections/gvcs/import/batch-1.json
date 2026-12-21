@@ -250,28 +250,6 @@
    "risk": ""
   },
   {
-   "id": "power_cube_1711",
-   "layer": "assembly",
-   "source_intersections": "review",
-   "family": "Power Cube",
-   "variant": "v17.11",
-   "title": "Power Cube v17.11",
-   "source_file": "Powercube_v17.11.fcstd",
-   "sha256": "ef923d09fd6ba8791c6bd3da5fd4db5750e0baf2a2ad67e7c8a43299489788ae",
-   "solids": 108,
-   "bbox_mm": [
-    -442.468,
-    -540.385,
-    -381.0,
-    833.35,
-    581.911,
-    1360.844
-   ],
-   "wiki_page": "Power Cube v17.11",
-   "why": "This is the latest inspected main Power Cube with frame, power and plumbing groups.",
-   "risk": "108 visible top-level solids may need export and browser review. The plumbing extends well beyond the frame and determines the measured overall box. Verify plumbing and loose-component placements before using the box as installed dimensions."
-  },
-  {
    "id": "power_cube_1711_frame",
    "layer": "assembly",
    "source_intersections": "review",
@@ -314,28 +292,6 @@
    "wiki_page": "Power Cube v17.11",
    "why": "The version page links the coupled engine and pump as an installable module.",
    "risk": "Embedded license says “All rights reserved.”"
-  },
-  {
-   "id": "ceb_press_6_layout",
-   "layer": "assembly",
-   "source_intersections": "review",
-   "family": "CEB Press",
-   "variant": "6",
-   "title": "CEB Press 6 layout",
-   "source_file": "CEBPressJuneGroup.fcstd",
-   "sha256": "c4b29dbfeaf0676552f560e83fff866ed4f52b92120e30bec3e1c5c4a34c8a02",
-   "solids": 203,
-   "bbox_mm": [
-    -958.85,
-    -1254.901,
-    -105.731,
-    958.85,
-    787.239,
-    2154.638
-   ],
-   "wiki_page": "CEB Press 6 - Overall Machine - 3D CAD",
-   "why": "The overall-machine page links a model with the frame, hopper, drawer and cylinder groups.",
-   "risk": "Embedded license says “All rights reserved.” 203 visible top-level solids may need export and browser review. CEB CAD Assembly Constrained calls this file unconstrained and inaccurate. The v16.09 page also links this history-bearing file, so the exact revision of the saved geometry is unverified."
   },
   {
    "id": "axis_2007_carriage_and_closure",
@@ -442,27 +398,6 @@
    "wiki_page": "Universal Axis v20.07 3D CAD",
    "why": "The linked CAD makes this individual component available for fabrication and fit review.",
    "risk": "Embedded license says “All rights reserved.”"
-  },
-  {
-   "id": "axis_2007_belt_peg",
-   "layer": "part",
-   "family": "Universal Axis",
-   "variant": "v20.07",
-   "title": "Universal Axis v20.07 belt peg",
-   "source_file": "Newbeltpeg.fcstd",
-   "sha256": "bc381fc020a4e0461eaf400eeb6b4b55838bf9625f0fa391d1f8a43348eb51d1",
-   "solids": 2,
-   "bbox_mm": [
-    -4.0,
-    -7.036,
-    -7.036,
-    22.0,
-    7.036,
-    7.036
-   ],
-   "wiki_page": "D3D Pro v20.07 3D CAD",
-   "why": "The D3D Pro v20.07 gallery links this model as the new belt peg.",
-   "risk": "Embedded license says “All rights reserved.” The Mega peg has equal overall bounds and different solid volume. Pairing with the library carriage is unverified."
   },
   {
    "id": "d3d_universal_carriage_side_motor",

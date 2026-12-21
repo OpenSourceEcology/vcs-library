@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 2.5984253436440854
+    y:
+    - 0
+    - 2.2244095966571886
+    z:
+    - 0
+    - 1.1094097005367594
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: Bottom Z Mount
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

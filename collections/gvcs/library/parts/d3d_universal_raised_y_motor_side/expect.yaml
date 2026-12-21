@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 2.3425196850393704
+    y:
+    - 0
+    - 3.5433070866141736
+    z:
+    - 0
+    - 2.3228346456692917
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: screwdown_corners_fillet
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

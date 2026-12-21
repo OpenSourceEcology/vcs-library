@@ -1,0 +1,33 @@
+id: soil_mixer_hopper
+layer: assembly
+title: Soil Mixer hopper assembly
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Soil Mixer
+variant: '2019'
+description: The page lists the hopper as a builder-assembled feed module.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 249255
+  source_timestamp: '2021-03-30T01:51:37Z'
+  original_filename: ose-wiki/soil-mixer-hopper.FCStd
+  source_sha256: 548d57d38c904b049e9489f0c39418fd51e3d2068adfd5ad0b80eac8c1af700a
+  file_page: File:Hopperassy.fcstd
+  file_timestamp: '2019-11-15T06:49:50Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

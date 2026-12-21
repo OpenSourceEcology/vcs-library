@@ -1,0 +1,36 @@
+id: axis_2007_carriage_closure
+layer: part
+title: Universal Axis carriage closure
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: Universal Axis
+variant: v20.07
+description: The newer Mega upload is byte-identical to the closure listed on the
+  v20.07 axis page.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Alexa
+  source: https://wiki.opensourceecology.org/wiki/D3D_Mega_v23.05_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 291012
+  source_timestamp: '2023-12-01T05:22:17Z'
+  original_filename: ose-wiki/axis-2007-carriage-closure.FCStd
+  source_sha256: 8ad3c1ffbc6a29b09c6e9a2832c75c80e2817a14953938f2fc08f8c9131b127a
+  file_page: File:Universal Axis Carriage Closure.fcstd
+  file_timestamp: '2023-07-08T04:32:38Z'
+  uploader: Alexa
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The standalone closure
+  spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd
+  spans 76.0 mm. Verify fit before pairing the models.

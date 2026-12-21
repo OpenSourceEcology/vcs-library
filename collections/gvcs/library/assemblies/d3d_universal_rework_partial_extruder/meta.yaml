@@ -1,0 +1,36 @@
+id: d3d_universal_rework_partial_extruder
+layer: assembly
+title: D3D Universal partial extruder with blower
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: D3D Universal
+variant: Rework
+description: The export contains two visible top-level solids labeled Blower and Pocket012.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 225157
+  source_timestamp: '2020-06-17T06:54:43Z'
+  original_filename: ose-wiki/d3d-universal-rework-partial-extruder.FCStd
+  source_sha256: 007586149f75aaeeb9592b4997db5b06205e3f3112195a1dcbbeb3b6cf3c195b
+  file_page: File:Simpleextruderassy.fcstd
+  file_timestamp: '2020-01-09T07:39:20Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” The page lists missing
+  fan, heat sink heat exchanger, MK7 gear and spring and raises a heat-break fit question.
+  The scaled and Rework printer layouts each contain a 16-solid extruder group, so
+  coverage and fit are unverified.

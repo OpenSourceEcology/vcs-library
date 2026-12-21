@@ -1,0 +1,28 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 2.144993181136931
+    y:
+    - 0
+    - 2.9922907480119094
+    z:
+    - 0
+    - 0.9448825843691228
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 5
+  roles:
+  - pattern: 'Pocket006 (Mirror #2)'
+    count: 1
+  - pattern: Pocket
+    count: 1
+  - pattern: Pocket008
+    count: 1
+  - pattern: Pocket009
+    count: 1
+  - pattern: Pocket003
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

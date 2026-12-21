@@ -1,0 +1,34 @@
+id: lifetrac_shaft_assembly
+layer: assembly
+title: LifeTrac shaft assembly
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The model captures the shaft and bearing placement as a unit for fitting
+  to the frame.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-shaft-assembly.FCStd
+  source_sha256: d7e663810ecfea17d543261a8da97f7544b1d061cae7556a52356eeabd60eeb2
+  file_page: File:Lt2012shaftassy.fcstd
+  file_timestamp: '2021-09-26T13:35:02Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.”

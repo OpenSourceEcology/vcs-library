@@ -1,0 +1,20 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 1.0236220472440944
+    y:
+    - 0
+    - 3.5433070866141736
+    z:
+    - 0
+    - 0.6299212598425202
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 1
+  roles:
+  - pattern: screwdown_lift_fillet
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

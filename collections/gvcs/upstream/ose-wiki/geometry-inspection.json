@@ -1,5 +1,1263 @@
 [
   {
+    "filename": "axis-2007-belt-pinch.FCStd",
+    "source_sha256": "e0e9de36454c1984aed1c8c27ad1dac9a3aeab08793742bde48403ab211582b9",
+    "objects": [
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -4.198031619348,
+          -12.099440329546592,
+          0.0,
+          5.801968380652,
+          12.900559670453408,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch001"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3328.0,
+        "bbox_mm": [
+          -4.198031619348,
+          -12.099440329546592,
+          0.0,
+          5.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          5.801968380652,
+          -8.180842,
+          4.317695,
+          5.801968380652,
+          -1.1808420000000002,
+          11.317695
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3020.1239199481993,
+        "bbox_mm": [
+          -4.198031619348,
+          -12.099440329546592,
+          0.0,
+          5.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          5.801968380652,
+          -12.098526,
+          0.0,
+          5.801968380652,
+          2.9455480000000005,
+          15.996606
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Pad001",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch003"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3583.2602193418534,
+        "bbox_mm": [
+          -4.198031619348,
+          -12.099440329546592,
+          0.0,
+          9.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket001"
+        ],
+        "children": [
+          "Pad001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          1.795686,
+          -12.951871,
+          0.0,
+          4.168128000000002,
+          8.844302000000003,
+          0.0
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Fillet"
+        ],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3254.910343586073,
+        "bbox_mm": [
+          -4.198031619348,
+          -12.099440329546592,
+          0.0,
+          9.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "Fillet",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet001"
+        ],
+        "children": [
+          "Pocket001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3213.7097043923677,
+        "bbox_mm": [
+          -4.198031619348001,
+          -12.099440329546592,
+          0.0,
+          9.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Fillet001",
+        "label": "Fillet001",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet002"
+        ],
+        "children": [
+          "Fillet"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3196.1467721608537,
+        "bbox_mm": [
+          -4.198031619348001,
+          -12.099440329546592,
+          0.0,
+          9.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Fillet002",
+        "label": "Fillet002",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet003"
+        ],
+        "children": [
+          "Fillet001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3189.280241748509,
+        "bbox_mm": [
+          -4.198031619348001,
+          -12.099440329546592,
+          0.0,
+          9.801968380652,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Fillet003",
+        "label": "Fillet003",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet004"
+        ],
+        "children": [
+          "Fillet002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3184.76185761276,
+        "bbox_mm": [
+          -4.198031619348001,
+          -12.099440329546592,
+          0.0,
+          9.966752781236787,
+          12.900559670453408,
+          16.0
+        ]
+      },
+      {
+        "name": "Fillet004",
+        "label": "Fillet004",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Fillet003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3174.4706140132207,
+        "bbox_mm": [
+          -4.362816019932788,
+          -12.239507070043663,
+          -1.1102230246251565e-16,
+          9.966752781236787,
+          13.065344071038195,
+          16.00000000000434
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-bottom-z-holder.FCStd",
+    "source_sha256": "a914723580b4a2cb204e68fe026c510e515faccfb18dbd0ac0bc84ce74e0fac8",
+    "objects": [
+      {
+        "name": "Pocket009",
+        "label": "Bottom Z Mount",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24786.78733680444,
+        "bbox_mm": [
+          286.2095758218701,
+          -11.580384810615385,
+          -1.9873022494320107,
+          352.20957955042985,
+          44.91961894447721,
+          26.191704144201676
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-carriage-and-closure.FCStd",
+    "source_sha256": "93913dabd71fee997fa6abccb826e29b3f9a3067e1abd628b11ba252b0713f7a",
+    "objects": [
+      {
+        "name": "Pad002",
+        "label": "Pad003",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Part__Mirroring",
+          "Sketch001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24682.233785931632,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999949,
+          -12.000008821487858,
+          24.482825999999996,
+          38.000001430408915,
+          1.7492481695828763e-14
+        ]
+      },
+      {
+        "name": "Pocket005",
+        "label": "Pocket007",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [
+          "Part__Mirroring001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 98.82696420052977,
+        "bbox_mm": [
+          -26.01796600000001,
+          -5.758919715879525,
+          -4.9996778581490595,
+          24.475043999999993,
+          -5.0003811198739285,
+          -2.0767724306145493e-05
+        ]
+      },
+      {
+        "name": "Part__Mirroring",
+        "label": "Pad003 (Mirror #1)",
+        "type": "Part::Mirroring",
+        "visible": false,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24682.233785931618,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999948,
+          -1.7492465602202766e-14,
+          24.482825999999996,
+          38.00000143040891,
+          12.000008821487857
+        ]
+      },
+      {
+        "name": "Part__Mirroring001",
+        "label": "Pocket006 (Mirror #2)",
+        "type": "Part::Mirroring",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Pocket005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 98.82696420052953,
+        "bbox_mm": [
+          -26.01796600000001,
+          -5.758919715879525,
+          2.076772430614553e-05,
+          24.475043999999993,
+          -5.0003811198739285,
+          4.999677858149059
+        ]
+      },
+      {
+        "name": "Pocket002",
+        "label": "Pocket002",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2856.820802209511,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -11.985638292085852,
+          28.464860800878018,
+          38.004184999502996,
+          0.010579707914245118
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2858.959833871189,
+        "bbox_mm": [
+          24.464860800877975,
+          -37.99581500049701,
+          -0.027256292085853673,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914183
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Part__Mirroring"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          24.48266671247461,
+          -18.947789000000004,
+          -2.591880000000003,
+          24.48266671247461,
+          19.052210999999996,
+          2.499999999999997
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24235.381439807803,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.99999999999948,
+          -1.7492465602202766e-14,
+          24.482825999999996,
+          38.00000143040891,
+          12.000008821487857
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket006"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          24.48266671247461,
+          -18.982046999999888,
+          -2.5000063755688213,
+          24.48266671247461,
+          19.017952999999878,
+          2.4999975583611818
+        ]
+      },
+      {
+        "name": "Pocket006",
+        "label": "Pocket008",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24191.45590633936,
+        "bbox_mm": [
+          -26.017966000000023,
+          -37.999999999999496,
+          -12.00000882148786,
+          24.482825999999996,
+          38.00000143040892,
+          1.8563559092796562e-14
+        ]
+      },
+      {
+        "name": "Pocket007",
+        "label": "Pocket012",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2858.959833871189,
+        "bbox_mm": [
+          24.464860800877975,
+          -37.99581500049701,
+          -0.027256292085853673,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914183
+        ]
+      },
+      {
+        "name": "Pocket008",
+        "label": "Pocket013",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch004"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2856.820802209511,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -11.985638292085852,
+          28.464860800878018,
+          38.004184999502996,
+          0.010579707914245118
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Pocket007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -18.539099000497,
+          -3.4984682920859997,
+          28.464860800878,
+          18.400181999502998,
+          3.443955707914
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch003"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3146.489258561514,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -3.4984682920859997,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914177
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket009"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800877997,
+          -19.843537000497,
+          -3.327256292086,
+          28.464860800877997,
+          19.756462999503,
+          3.3582207079139996
+        ]
+      },
+      {
+        "name": "Pocket009",
+        "label": "Pocket009",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2904.946469644749,
+        "bbox_mm": [
+          24.464860800877975,
+          -37.995815000497004,
+          -3.4984682920859984,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914174
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket003"
+        ],
+        "children": [
+          "Pocket008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -19.843537000497,
+          -3.289420292086001,
+          28.464860800878,
+          19.756462999503,
+          3.3105797079139987
+        ]
+      },
+      {
+        "name": "Pocket003",
+        "label": "Pocket003",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2818.50137343088,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -11.985638292085858,
+          28.464860800878018,
+          38.004184999502996,
+          0.010579707914243827
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-carriage-closure.FCStd",
+    "source_sha256": "8ad3c1ffbc6a29b09c6e9a2832c75c80e2817a14953938f2fc08f8c9131b127a",
+    "objects": [
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2858.959833871189,
+        "bbox_mm": [
+          24.464860800877975,
+          -37.99581500049701,
+          -0.027256292085853673,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914183
+        ]
+      },
+      {
+        "name": "Pocket002",
+        "label": "Pocket002",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2856.820802209511,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -11.985638292085852,
+          28.464860800878018,
+          38.004184999502996,
+          0.010579707914245118
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Pocket001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -18.539099000497,
+          -3.4984682920859997,
+          28.464860800878,
+          18.400181999502998,
+          3.443955707914
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch001"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3146.489258561514,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -3.4984682920859997,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914177
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800877997,
+          -19.843537000497,
+          -3.327256292086,
+          28.464860800877997,
+          19.756462999503,
+          3.3582207079139996
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch004"
+        ],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2904.946469644749,
+        "bbox_mm": [
+          24.464860800877975,
+          -37.995815000497004,
+          -3.4984682920859984,
+          28.46486080087802,
+          38.004184999503,
+          11.968961707914174
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket003"
+        ],
+        "children": [
+          "Pocket002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -19.843537000497,
+          -3.289420292086001,
+          28.464860800878,
+          19.756462999503,
+          3.3105797079139987
+        ]
+      },
+      {
+        "name": "Pocket003",
+        "label": "Pocket003",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch003"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2818.50137343088,
+        "bbox_mm": [
+          24.46486080087798,
+          -37.99581500049701,
+          -11.985638292085858,
+          28.464860800878018,
+          38.004184999502996,
+          0.010579707914243827
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket004"
+        ],
+        "children": [
+          "Pocket003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -45.591549000497004,
+          -22.050242292086004,
+          28.464860800878,
+          42.292933999503,
+          22.864892707913995
+        ]
+      },
+      {
+        "name": "Pocket004",
+        "label": "Pocket004",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch006"
+        ],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1979.8942646866278,
+        "bbox_mm": [
+          24.464860800877982,
+          -28.023079000497013,
+          -11.985638292085856,
+          28.46486080087801,
+          27.699569999503,
+          0.010579707914242523
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket005"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          28.464860800878,
+          -39.659733000497,
+          -19.009748292086,
+          28.464860800878,
+          57.330459999503006,
+          15.927962707914
+        ]
+      },
+      {
+        "name": "Pocket005",
+        "label": "Pocket005",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch005"
+        ],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2058.1511618055792,
+        "bbox_mm": [
+          24.464860800877975,
+          -28.03241000049701,
+          -3.4984682920859966,
+          28.464860800878018,
+          27.672145999503,
+          11.96896170791419
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "Sketch005",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket006"
+        ],
+        "children": [
+          "Pocket005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          24.464860800878,
+          -36.051615000496994,
+          -8.427256292086,
+          24.464860800878,
+          35.979854999503004,
+          8.389446707914
+        ]
+      },
+      {
+        "name": "Pocket006",
+        "label": "Pocket006",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Fillet001"
+        ],
+        "children": [
+          "Sketch005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1983.2113655057585,
+        "bbox_mm": [
+          24.464860800877975,
+          -28.032410000497027,
+          -3.498468292085995,
+          28.464860800878018,
+          27.672145999503186,
+          11.968961707914186
+        ]
+      },
+      {
+        "name": "Sketch006",
+        "label": "Sketch006",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket007"
+        ],
+        "children": [
+          "Pocket004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          24.464860800878,
+          -36.112516000496996,
+          -8.489420292086,
+          24.464860800878,
+          36.134589999503,
+          8.510579707914
+        ]
+      },
+      {
+        "name": "Pocket007",
+        "label": "Pocket007",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Fillet"
+        ],
+        "children": [
+          "Sketch006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1902.742929312171,
+        "bbox_mm": [
+          24.464860800877982,
+          -28.02307900049725,
+          -11.98563829208586,
+          28.46486080087801,
+          27.69956999950314,
+          0.010579707914241232
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "Fillet",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet002"
+        ],
+        "children": [
+          "Pocket007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1893.306411187083,
+        "bbox_mm": [
+          24.464860800877982,
+          -28.02307900049725,
+          -11.98563829208586,
+          28.46486080087801,
+          27.69956999950314,
+          0.010579707914241232
+        ]
+      },
+      {
+        "name": "Fillet001",
+        "label": "Fillet001",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet003"
+        ],
+        "children": [
+          "Pocket006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1973.7759342727884,
+        "bbox_mm": [
+          24.464860800877975,
+          -28.032410000497027,
+          -3.498468292085995,
+          28.464860800878018,
+          27.672145999503186,
+          11.968961707914186
+        ]
+      },
+      {
+        "name": "Fillet002",
+        "label": "Fillet002",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [
+          "Fillet"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1883.874012948985,
+        "bbox_mm": [
+          24.464860800877982,
+          -28.02307900049725,
+          -11.985638292085856,
+          28.464860800878018,
+          27.69956999950314,
+          0.010579707914241232
+        ]
+      },
+      {
+        "name": "Fillet003",
+        "label": "Fillet003",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [
+          "Fillet001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1964.337752344889,
+        "bbox_mm": [
+          24.464860800877975,
+          -28.032410000497027,
+          -3.498468292085995,
+          28.464860800878014,
+          27.672145999503186,
+          11.968961707914183
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "CarriageClosure",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Fillet002",
+          "Fillet003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 3848.2117652938746,
+        "bbox_mm": [
+          24.464860800877975,
+          -28.032410000497027,
+          -11.985638292085856,
+          28.464860800878018,
+          27.69956999950314,
+          11.968961707914183
+        ]
+      }
+    ]
+  },
+  {
     "filename": "axis-2007-carriage.FCStd",
     "source_sha256": "4a6d8510c50071505d1755a08454481a05e8051d71920c1428d6a0f28a8041ae",
     "objects": [
@@ -94,6 +1352,32 @@
           15.000000000000044,
           33.00000029802342,
           14.509370999990008
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "axis-2007-motor-side.FCStd",
+    "source_sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Compound001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 42772.97009804848,
+        "bbox_mm": [
+          -32.50000000000008,
+          -34.00000148929242,
+          -13.002998033000003,
+          10.677063120165874,
+          34.00000137091228,
+          11.00477308620909
         ]
       }
     ]
@@ -1633,6 +2917,4477 @@
     ]
   },
   {
+    "filename": "d3d-universal-carriage-side-motor.FCStd",
+    "source_sha256": "2d84951acc6f9c5c6fadf16d9e55b2ab2f30ab9381da40f7f537c1177331d772",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Compound001",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 57892.0573751589,
+        "bbox_mm": [
+          -44.05584359172102,
+          -37.000002991626125,
+          -38.191159239771935,
+          35.246684678971995,
+          37.00000082307108,
+          13.854279222145003
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-cooling-sensor-plotter-mount.FCStd",
+    "source_sha256": "7102be90432b0ea8c6884c67292a84ae3a021eab12af2f9bc048c76557e24d6b",
+    "objects": [
+      {
+        "name": "Pad",
+        "label": "Sensor Holder002",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30093.41023334807,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -42.92062883745182,
+          -37.951906949651054,
+          16.98841774743013,
+          -19.062288771119622,
+          -20.061883527578175,
+          16.988418813762408
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Pad001",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch001"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 40934.73626593547,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          42.38841881376239
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": true,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -39.408072043318285,
+          -20.06188574307354,
+          21.399436541553712,
+          -22.276081498920973,
+          -20.06188429894953,
+          38.531427085951016
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 36810.757618768774,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          42.38841881376239
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket001"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -43.22426677111964,
+          -20.061886687025726,
+          29.237072628906144,
+          -18.09570427489787,
+          -20.06188424498583,
+          45.17003881375237
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch003",
+          "Sketch004"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 35821.58967480625,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          42.38841881376237
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Pocket001"
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [
+          "Pocket001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -36.948577796314275,
+          -37.26173615097029,
+          42.38841778856767,
+          -24.307568820954742,
+          -20.897976397504845,
+          42.38841876392725
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Pad002",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch005"
+        ],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 36271.33219224089,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          42.38841881376237
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "Sketch005",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket002"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -33.86444130863442,
+          -32.25485477057973,
+          42.38841808700212,
+          -27.51444130863442,
+          -25.904854770579743,
+          42.388418465492975
+        ]
+      },
+      {
+        "name": "Pocket002",
+        "label": "Pocket002",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 36070.23266440229,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          42.38841881376237
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-endstop-holder.FCStd",
+    "source_sha256": "7490e5c35865ed6dba30f904f7034b186e01204909da6dd608f25cd95fdd9c32",
+    "objects": [
+      {
+        "name": "Sketch",
+        "label": "Holder Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -2.6645352591003757e-15,
+          0.0,
+          0.0,
+          34.67,
+          15.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Holder",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch001"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2219.0723359782182,
+        "bbox_mm": [
+          -2.6645352591003757e-15,
+          0.0,
+          0.0,
+          34.67,
+          15.0,
+          8.89
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          16.09544,
+          3.889412,
+          8.89,
+          34.640282,
+          5.005656,
+          8.89
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Pad001",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2243.2096531111297,
+        "bbox_mm": [
+          -2.6645352591003757e-15,
+          0.0,
+          0.0,
+          34.67,
+          15.0,
+          8.89
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-gearless-extruder-main.FCStd",
+    "source_sha256": "f04170fe226932ed36f24f34bf5c8733380973eb958ebd2dec23196f24ad32a2",
+    "objects": [
+      {
+        "name": "Fillet001",
+        "label": "Universal Gearless Extruder Main",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 49187.632885561805,
+        "bbox_mm": [
+          -19.011639,
+          -52.500000000000995,
+          -87.0,
+          31.0,
+          31.868528,
+          19.0
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-gearless-extruder-tensioner.FCStd",
+    "source_sha256": "3c7edecdb6b1e31aa59e1eadefd62b0b16684af9f35afb09cc9a4157c87ab9f3",
+    "objects": [
+      {
+        "name": "Pocket002",
+        "label": "Tensioner",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8003.5538629406465,
+        "bbox_mm": [
+          -8.234951562953231,
+          -23.0,
+          -1.780002469205233e-15,
+          42.990714999999994,
+          5.000000000000004,
+          18.0
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-raised-y-idler.FCStd",
+    "source_sha256": "940080aaa7bb5a285647b4985578e9d2bc9c38057df5ac78b9b322f87a630d65",
+    "objects": [
+      {
+        "name": "Pocket020",
+        "label": "High Idler",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 26545.1882049472,
+        "bbox_mm": [
+          -26.0,
+          -44.999999999999986,
+          -4.440892098500626e-15,
+          0.0,
+          45.000000000000014,
+          59.0
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-raised-y-motor-side.FCStd",
+    "source_sha256": "000e22ca69b049074670ec0e71abe7cbd1d419107f584ce56e83f6186bc2177b",
+    "objects": [
+      {
+        "name": "Fillet001",
+        "label": "screwdown_corners_fillet",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 59017.066079330354,
+        "bbox_mm": [
+          -32.0,
+          -44.999999999999986,
+          0.0,
+          27.5,
+          45.000000000000014,
+          59.0
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-rework-controller.FCStd",
+    "source_sha256": "0d509620fa22195a847490f7e14d674923b70ab3e3db54ab3e10f1cf3519e7f8",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Control Panel",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 195231.74721479014,
+        "bbox_mm": [
+          220.18437211384793,
+          168.84186922492,
+          15.050517713729988,
+          356.2451504013911,
+          304.77630222502006,
+          150.06236171372998
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-rework-partial-extruder.FCStd",
+    "source_sha256": "007586149f75aaeeb9592b4997db5b06205e3f3112195a1dcbbeb3b6cf3c195b",
+    "objects": [
+      {
+        "name": "Pad",
+        "label": "Main EXtruder Part",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [
+          "Sketch003",
+          "Sketch008"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 49335.025996698314,
+        "bbox_mm": [
+          -19.011639,
+          -52.500000000000995,
+          -87.0,
+          31.0,
+          31.868528,
+          19.0
+        ]
+      },
+      {
+        "name": "Pocket007",
+        "label": "Sensor Holder",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30985.276267231577,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Blower",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 28481.646735572456,
+        "bbox_mm": [
+          -41.4612274169909,
+          -22.48936340619988,
+          -63.38535679175001,
+          -26.06122741699088,
+          29.94983659380012,
+          -11.882569791749983
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pocket007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -21.016031008109277,
+          -24.03789630362295,
+          -22.755177084389867,
+          -21.016030829926063,
+          -21.048488803134603,
+          -19.76576958390152
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch001"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30981.419438517787,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.01603099403681,
+          -23.801799301939877,
+          -57.61062325553874,
+          -25.016027787140754,
+          30.000794049231757,
+          -15.584499717370774
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Pad001",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 31080.995821129258,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket008"
+        ],
+        "children": [
+          "Pad001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.01603070832276,
+          -19.008330157859923,
+          -58.9504660340435,
+          -25.016027993306423,
+          26.541920552225182,
+          -17.53220749784174
+        ]
+      },
+      {
+        "name": "Pocket008",
+        "label": "Sensor Holder001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch004"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30996.172813539695,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -19.011639,
+          26.147198,
+          -19.656101,
+          -19.011639,
+          30.424846,
+          -15.378453
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Pad002",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 49391.5746644629,
+        "bbox_mm": [
+          -19.011639,
+          -52.500000000000995,
+          -87.0,
+          31.0,
+          31.868528,
+          19.0
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket009"
+        ],
+        "children": [
+          "Pocket008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.016027998318837,
+          26.457826263508547,
+          -15.688363324039583,
+          -25.016027819504263,
+          29.45782626350854,
+          -12.688363324039583
+        ]
+      },
+      {
+        "name": "Pocket009",
+        "label": "Pocket009",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch005"
+        ],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30954.86189334831,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "Sketch005",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket010"
+        ],
+        "children": [
+          "Pocket009"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.01602811689728,
+          24.468417261296437,
+          -17.651250323408306,
+          -25.01602769966327,
+          31.468417261296423,
+          -10.651250323408307
+        ]
+      },
+      {
+        "name": "Pocket010",
+        "label": "Pocket010",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch006"
+        ],
+        "children": [
+          "Sketch005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30860.614111793504,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch006",
+        "label": "Sketch006",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [
+          "Pocket010"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -19.016028018494726,
+          26.119332154586136,
+          -19.435319234849743,
+          -19.016027755684394,
+          30.52854201985043,
+          -15.026109369585441
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "Pad003",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch007"
+        ],
+        "children": [
+          "Sketch006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30867.333352255962,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch007",
+        "label": "Sketch007",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket011"
+        ],
+        "children": [
+          "Pad003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -19.01602799787168,
+          26.46532819927899,
+          -15.676841030816062,
+          -19.016027820367135,
+          29.443349612416238,
+          -12.69881961767881
+        ]
+      },
+      {
+        "name": "Pocket011",
+        "label": "Sensor Holder Final",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [
+          "Sketch009"
+        ],
+        "children": [
+          "Sketch007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 30864.758403479816,
+        "bbox_mm": [
+          -67.01603159956278,
+          -51.96353746259871,
+          -87.02292247828119,
+          -19.016027689703833,
+          31.663662919216666,
+          17.002532912582257
+        ]
+      },
+      {
+        "name": "Sketch008",
+        "label": "Sketch008",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket012"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -19.011639,
+          26.45593625625136,
+          -15.682262743748641,
+          -19.011639,
+          29.450335743748642,
+          -12.687863256251358
+        ]
+      },
+      {
+        "name": "Pocket012",
+        "label": "Pocket012",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 49198.53553363847,
+        "bbox_mm": [
+          -19.011639,
+          -52.500000000000995,
+          -87.0,
+          31.0,
+          31.868528,
+          19.0
+        ]
+      },
+      {
+        "name": "Sketch009",
+        "label": "Sketch009",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [
+          "Pocket011"
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-rework-y-axis.FCStd",
+    "source_sha256": "d68491093b196da2cb50bbcdf10ba107efc4f55c94e70c6184506d1c66729ac2",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Y axis",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 258813.6288370765,
+        "bbox_mm": [
+          78.21328972597979,
+          0.8435661561517609,
+          14.86517695848201,
+          168.62411929705945,
+          320.884623885308,
+          86.00507891250501
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-rework-z-axis.FCStd",
+    "source_sha256": "949e23e21cebed32a7c4f06116d2f7b2f7f9d5340498c4819f1633162b148a03",
+    "objects": [
+      {
+        "name": "Fillet003",
+        "label": "Base Mount002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.263846602335,
+        "bbox_mm": [
+          215.21744346668999,
+          167.56797599839692,
+          14.956672668459985,
+          305.21744346669,
+          214.56797599839706,
+          74.45667266846004
+        ]
+      },
+      {
+        "name": "Compound009",
+        "label": "Z Axis003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 6,
+        "volume_mm3": 305444.26950971154,
+        "bbox_mm": [
+          223.40683480678825,
+          204.69153818564592,
+          15.171232713223905,
+          297.40683790619624,
+          269.5161008483847,
+          340.8429140096509
+        ]
+      },
+      {
+        "name": "Fillet002",
+        "label": "Base Mount",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.26384660234,
+        "bbox_mm": [
+          215.12592506420998,
+          214.68879890450293,
+          14.956672668460007,
+          305.12592506421,
+          261.6887989045031,
+          74.45667266846006
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-scaled-dual-z.FCStd",
+    "source_sha256": "05216a5fce7a574871a0d53034a0c0c4363a199ba7d4629590f6289117f2e470",
+    "objects": [
+      {
+        "name": "Compound010",
+        "label": "Extruder",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 16,
+        "volume_mm3": 265933.69036436966,
+        "bbox_mm": [
+          -0.31542492580157955,
+          23.444889000165695,
+          109.6524811016901,
+          105.70973205631199,
+          135.462596640595,
+          195.1000889406187
+        ]
+      },
+      {
+        "name": "Compound009",
+        "label": "Z axis",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 6,
+        "volume_mm3": 305444.2695097116,
+        "bbox_mm": [
+          222.78391000210019,
+          125.57825312094592,
+          15.171232713223905,
+          296.7839131015082,
+          190.4028157836847,
+          340.8429140096509
+        ]
+      },
+      {
+        "name": "Fillet002",
+        "label": "Base Mount",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.26384660233,
+        "bbox_mm": [
+          214.50300025952203,
+          135.5755138398029,
+          14.956672668460007,
+          304.503000259522,
+          182.57551383980308,
+          74.45667266846004
+        ]
+      },
+      {
+        "name": "Fillet003",
+        "label": "Base Mount 2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.26384660237,
+        "bbox_mm": [
+          214.59451866200197,
+          88.45469093369694,
+          14.956672668460007,
+          304.594518662002,
+          135.4546909336971,
+          74.45667266846004
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "Control Panel",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 195231.74721479026,
+        "bbox_mm": [
+          171.13935868614794,
+          198.26887117802,
+          15.050517713729988,
+          307.2001369736911,
+          334.20330417812005,
+          150.06236171372998
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -215.77713,
+          -233.56356800000003,
+          0.0,
+          308.177856,
+          338.43643199999997,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Base",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8991067.559759999,
+        "bbox_mm": [
+          -215.77713,
+          -233.56356800000003,
+          -15.0,
+          308.177856,
+          338.43643199999997,
+          15.0
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Spool",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 855317.2471276242,
+        "bbox_mm": [
+          227.573793410892,
+          55.6945585673108,
+          214.1252404731249,
+          427.573793410892,
+          119.69455856731119,
+          414.125240473125
+        ]
+      },
+      {
+        "name": "Compound011",
+        "label": "Spool holder assembly",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 40485.94731994727,
+        "bbox_mm": [
+          226.56388857617097,
+          36.79641567398999,
+          326.3146269667362,
+          344.2774589169811,
+          152.79641567399003,
+          359.6532904185676
+        ]
+      },
+      {
+        "name": "Compound012",
+        "label": "Z axis 2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 6,
+        "volume_mm3": 305444.26950971165,
+        "bbox_mm": [
+          -224.46386619895776,
+          57.03509351263024,
+          15.171232713223905,
+          -159.63930353621896,
+          131.03509661203822,
+          340.8429140096509
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "Base Mount Z2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.26384660228,
+        "bbox_mm": [
+          -216.63656425507608,
+          48.75418377005199,
+          14.956672668460016,
+          -169.63656425507597,
+          138.75418377005198,
+          74.45667266846004
+        ]
+      },
+      {
+        "name": "Fillet004",
+        "label": "Base Mount 2 Z2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.26384660232,
+        "bbox_mm": [
+          -169.51574134897007,
+          48.845702172532,
+          14.956672668460008,
+          -122.51574134896994,
+          138.84570217253201,
+          74.45667266846004
+        ]
+      },
+      {
+        "name": "Box",
+        "label": "X Axis",
+        "type": "Part::Box",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 139.99999999999739,
+        "bbox_mm": [
+          -205.0,
+          57.0,
+          114.0,
+          -204.9,
+          127.0,
+          134.0
+        ]
+      },
+      {
+        "name": "Compound014",
+        "label": "Y axis002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 258813.62883707663,
+        "bbox_mm": [
+          -3.643894686916447,
+          13.25814876292699,
+          14.66362695161601,
+          86.76693488416322,
+          333.2992064920833,
+          85.80352890563901
+        ]
+      },
+      {
+        "name": "Compound015",
+        "label": "Y axis003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 258813.6288370768,
+        "bbox_mm": [
+          -3.18762256167242,
+          -221.24699344907276,
+          14.66362695161601,
+          87.22320700940722,
+          98.79406428008345,
+          85.80352890563901
+        ]
+      },
+      {
+        "name": "Box001",
+        "label": "Bed",
+        "type": "Part::Box",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 270000.0,
+        "bbox_mm": [
+          -110.0,
+          -100.0,
+          86.0,
+          190.0,
+          200.0,
+          89.0
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [
+          "Box"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -204.9,
+          61.41849199901087,
+          125.81208503829845,
+          -204.9,
+          124.41849199901087,
+          133.81208503829845
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Rods",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch003"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 50405.48245743667,
+        "bbox_mm": [
+          -205.0,
+          57.0,
+          114.0,
+          295.1,
+          127.0,
+          134.0
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          295.1,
+          57.283806,
+          119.656219,
+          295.1,
+          128.090393,
+          142.363159
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "Pad003",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch004"
+        ],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 133305.33013087657,
+        "bbox_mm": [
+          -205.0,
+          57.0,
+          114.0,
+          295.1,
+          128.090393,
+          142.363159
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad004"
+        ],
+        "children": [
+          "Pad003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -204.9,
+          57.0,
+          119.18985699999999,
+          -204.9,
+          128.507004,
+          142.137299
+        ]
+      },
+      {
+        "name": "Pad004",
+        "label": "Pad004",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 233429.5011588547,
+        "bbox_mm": [
+          -205.0,
+          57.0,
+          114.0,
+          295.1,
+          128.507004,
+          142.363159
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-spool-holder-assembly.FCStd",
+    "source_sha256": "451a338cab94a2ccfa626337bc295464f1621bf2bf249de50a5864227cbbdde0",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Compound",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 40485.947319947234,
+        "bbox_mm": [
+          227.23042299999997,
+          -112.98542560431001,
+          326.3146269667362,
+          344.9439933408101,
+          3.0145743956900044,
+          359.6532904185676
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-xz-motor-bracket.FCStd",
+    "source_sha256": "024b907624e93136f0857f9bd696cdb5b04fbe0be6cfbcc58e69fd26ae2a7355",
+    "objects": [
+      {
+        "name": "Fillet",
+        "label": "Base Mount",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 48151.2638466023,
+        "bbox_mm": [
+          -25.000000000000092,
+          -45.00000000000001,
+          12.000000000000014,
+          22.000000000000057,
+          45.0,
+          71.50000000000004
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-y-idler.FCStd",
+    "source_sha256": "eddbc74461b511bc998b9b1671af4e811c4e27fe719845a1e4a12f1b6788ba6a",
+    "objects": [
+      {
+        "name": "Sketch017",
+        "label": "Idler Block Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Idler Block Pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch018"
+        ],
+        "children": [
+          "Sketch017"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 20592.0,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch018",
+        "label": "Nut Catchers Front Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket014"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -20.36935750346352,
+          -21.2,
+          12.0,
+          -0.6306424965364794,
+          21.2,
+          12.0
+        ]
+      },
+      {
+        "name": "Pocket014",
+        "label": "Nut Catchers Front",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch019"
+        ],
+        "children": [
+          "Sketch018"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 18794.33910784041,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch019",
+        "label": "Bolt Holes Front Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket015"
+        ],
+        "children": [
+          "Pocket014"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -18.3,
+          -18.3,
+          12.0,
+          -2.7,
+          18.3,
+          12.0
+        ]
+      },
+      {
+        "name": "Pocket015",
+        "label": "Bolt Holes Front",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch020"
+        ],
+        "children": [
+          "Sketch019"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 18178.524115883738,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch020",
+        "label": "Rod Holders Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket016"
+        ],
+        "children": [
+          "Pocket015"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          0.0,
+          -32.0,
+          -4.0,
+          0.0,
+          32.0,
+          4.0
+        ]
+      },
+      {
+        "name": "Pocket016",
+        "label": "Rod Holders",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch021"
+        ],
+        "children": [
+          "Sketch020"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 16871.62157199039,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch021",
+        "label": "Belt Passage Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket017"
+        ],
+        "children": [
+          "Pocket016"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          -9.0,
+          0.0,
+          0.0,
+          9.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Pocket017",
+        "label": "Belt Passage",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch022"
+        ],
+        "children": [
+          "Sketch021"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 15086.811567788276,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch022",
+        "label": "Bolt Hole Side Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket018"
+        ],
+        "children": [
+          "Pocket017"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          -18.3,
+          -3.3,
+          -26.0,
+          18.3,
+          3.3
+        ]
+      },
+      {
+        "name": "Pocket018",
+        "label": "Bolt hole Side",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch023"
+        ],
+        "children": [
+          "Sketch022"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 14898.645875801514,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch023",
+        "label": "Nut Catchers Side Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket019"
+        ],
+        "children": [
+          "Pocket018"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -11.369357503463519,
+          -20.369357503464,
+          -6.200000000000003,
+          -11.369357503463519,
+          20.369357503464,
+          6.200000000000003
+        ]
+      },
+      {
+        "name": "Pocket019",
+        "label": "Nut Catchers Side",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch",
+          "Sketch",
+          "Sketch"
+        ],
+        "children": [
+          "Sketch023"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 14349.360603197143,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "screwdown_pad_lift_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Pocket019",
+          "Pocket019",
+          "Pocket019"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          12.0,
+          0.0,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "screwdown_pad_lift_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch024",
+          "Sketch024",
+          "Sketch024"
+        ],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 15181.360603197152,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch024",
+        "label": "screwdown_pad_1_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [
+          "Pad",
+          "Pad",
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          33.0,
+          12.0,
+          0.0,
+          33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "screwdown_pad_1_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch025",
+          "Sketch025",
+          "Sketch025"
+        ],
+        "children": [
+          "Sketch024"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 16429.360603197136,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          0.0,
+          0.0,
+          45.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch025",
+        "label": "screwdown_pad_2_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad004"
+        ],
+        "children": [
+          "Pad003",
+          "Pad003",
+          "Pad003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.0,
+          -33.0,
+          12.0,
+          0.0,
+          -33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Pad004",
+        "label": "screwdown_pad_2_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch026",
+          "Sketch026"
+        ],
+        "children": [
+          "Sketch025"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17677.360603197136,
+        "bbox_mm": [
+          -26.0,
+          -45.0,
+          0.0,
+          0.0,
+          45.0,
+          16.000000000000004
+        ]
+      },
+      {
+        "name": "Sketch026",
+        "label": "screwdown_holes_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad004",
+          "Pad004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -22.0,
+          -41.0,
+          12.000000000000007,
+          -4.0,
+          41.0,
+          12.000000000000007
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "screwdown_holes_pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Chamfer"
+        ],
+        "children": [
+          "Sketch026"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17476.298673367386,
+        "bbox_mm": [
+          -26.0,
+          -45.0,
+          0.0,
+          0.0,
+          45.0,
+          16.000000000000014
+        ]
+      },
+      {
+        "name": "Chamfer",
+        "label": "screwdown_holes_chamfer",
+        "type": "PartDesign::Chamfer",
+        "visible": false,
+        "parents": [
+          "Fillet"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17342.257386814243,
+        "bbox_mm": [
+          -26.0,
+          -45.0,
+          0.0,
+          0.0,
+          45.0,
+          16.000000000000014
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "screwdown_corner_fillet",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet001"
+        ],
+        "children": [
+          "Chamfer"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17311.354722343447,
+        "bbox_mm": [
+          -26.0,
+          -45.0,
+          0.0,
+          4.440892098500626e-16,
+          45.0,
+          16.000000000000014
+        ]
+      },
+      {
+        "name": "Fillet001",
+        "label": "screwdown_lift_fillet",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Fillet"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17355.9919043568,
+        "bbox_mm": [
+          -26.0,
+          -45.0,
+          0.0,
+          4.440892098500626e-16,
+          45.0,
+          16.000000000000014
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "d3d-universal-y-motor-side.FCStd",
+    "source_sha256": "ea79024bedb8547a80739004c6fbf87243a67058e64a22cb3a5e66db577152b3",
+    "objects": [
+      {
+        "name": "Sketch",
+        "label": "MotorBlockSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "MotorBlockPad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 47124.0,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "NutCatcherFrontSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.220310216782973,
+          -25.220310216782973,
+          12.0,
+          25.220310216782973,
+          25.220310216782973,
+          12.0
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "NutCatcherFrontPocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 43906.03215451168,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "BoltHolesFrontSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -23.520310216783002,
+          -23.520310216783002,
+          6.0,
+          23.520310216783002,
+          23.520310216783002,
+          6.0
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "BoltHolesFrontPocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 42891.92604593289,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "RodHolderSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          27.5,
+          -32.0,
+          -4.0,
+          27.5,
+          32.0,
+          4.0
+        ]
+      },
+      {
+        "name": "Pocket002",
+        "label": "RodHolderPocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 39901.12983971537,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "BoltHolesSideSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          -18.3,
+          -3.3,
+          -32.0,
+          18.3,
+          3.3
+        ]
+      },
+      {
+        "name": "Pocket003",
+        "label": "BoltHolesSidePocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 39712.964147728606,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "NutCatchersSideSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -26.5,
+          -20.369357503464002,
+          -6.200000000000003,
+          -26.5,
+          20.369357503464002,
+          6.200000000000003
+        ]
+      },
+      {
+        "name": "Pocket004",
+        "label": "NutCatchersSidePocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 39163.67887512431,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch006",
+        "label": "MotorHoleSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -11.5,
+          -11.5,
+          12.0,
+          11.5,
+          11.5,
+          12.0
+        ]
+      },
+      {
+        "name": "Pocket005",
+        "label": "MotorHolePocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 34177.971333877314,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch007",
+        "label": "BeltPassageSketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          27.5,
+          -11.5,
+          0.0,
+          27.5,
+          11.5,
+          4.0
+        ]
+      },
+      {
+        "name": "Pocket006",
+        "label": "BeltPassagePocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch008",
+          "Sketch008",
+          "Sketch008"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 32801.13955800779,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch008",
+        "label": "belt_rear_passage_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket007"
+        ],
+        "children": [
+          "Pocket006",
+          "Pocket006",
+          "Pocket006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          -11.000000000000012,
+          0.0,
+          -3.35410196624964,
+          10.99999999999999,
+          0.0
+        ]
+      },
+      {
+        "name": "Pocket007",
+        "label": "belt_rear_passage_pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch009",
+          "Sketch009",
+          "Sketch009",
+          "Sketch009",
+          "Sketch009"
+        ],
+        "children": [
+          "Sketch008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 31208.188082382865,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Sketch009",
+        "label": "screwdown_pad_lift_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [
+          "Pocket007",
+          "Pocket007",
+          "Pocket007",
+          "Pocket007",
+          "Pocket007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          12.0,
+          27.5,
+          33.0,
+          12.0
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "screwdown_pad_lift_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch010",
+          "Sketch010",
+          "Sketch010"
+        ],
+        "children": [
+          "Sketch009"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 33112.18808238281,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          0.0,
+          27.5,
+          33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Sketch010",
+        "label": "screwdown_pad_2_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [
+          "Pad001",
+          "Pad001",
+          "Pad001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          -33.0,
+          12.0,
+          27.5,
+          -33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "screwdown_pad_2_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch011",
+          "Sketch011",
+          "Sketch011"
+        ],
+        "children": [
+          "Sketch010"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 35968.18808238281,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          33.0,
+          16.000000000000004
+        ]
+      },
+      {
+        "name": "Sketch011",
+        "label": "screwdown_pad_1_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [
+          "Pad002",
+          "Pad002",
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -32.0,
+          33.0,
+          12.0,
+          27.5,
+          33.0,
+          16.0
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "screwdown_pad_1_pad",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch012",
+          "Sketch012"
+        ],
+        "children": [
+          "Sketch011"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38824.18808238284,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          45.0,
+          16.000000000000004
+        ]
+      },
+      {
+        "name": "Sketch012",
+        "label": "screwdown_holes_sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket008"
+        ],
+        "children": [
+          "Pad003",
+          "Pad003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -28.0,
+          -41.0,
+          11.999999999999993,
+          23.5,
+          41.0,
+          11.999999999999993
+        ]
+      },
+      {
+        "name": "Pocket008",
+        "label": "screwdown_holes_pocket",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Chamfer"
+        ],
+        "children": [
+          "Sketch012"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38623.1261525531,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          45.0,
+          16.000000000000007
+        ]
+      },
+      {
+        "name": "Chamfer",
+        "label": "screwdown_holes_chamfer",
+        "type": "PartDesign::Chamfer",
+        "visible": false,
+        "parents": [
+          "Fillet"
+        ],
+        "children": [
+          "Pocket008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38489.08486599997,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          45.0,
+          16.000000000000007
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "screwdown_corner_fillet",
+        "type": "PartDesign::Fillet",
+        "visible": false,
+        "parents": [
+          "Fillet001"
+        ],
+        "children": [
+          "Chamfer"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38434.14679582971,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          45.0,
+          16.000000000000007
+        ]
+      },
+      {
+        "name": "Fillet001",
+        "label": "screwdown_fillet",
+        "type": "PartDesign::Fillet",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Fillet"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 38536.29727005251,
+        "bbox_mm": [
+          -32.0,
+          -45.0,
+          0.0,
+          27.5,
+          45.0,
+          16.000000000000007
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-dual-track-unit.FCStd",
+    "source_sha256": "ee0e8566699c01fb40ab743ac1d42b7865a9384be671b8f83e46584774a564df",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "MotorDrive",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 1565755.322091711,
+        "bbox_mm": [
+          17.78,
+          -165.3642,
+          -178.897,
+          277.241,
+          -29.728199999999987,
+          -59.83449999999999
+        ]
+      },
+      {
+        "name": "Extrude001",
+        "label": "BaseCoverR",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4874513.944446643,
+        "bbox_mm": [
+          198.7018593249285,
+          -397.09133407233156,
+          -438.5338561305671,
+          211.4019023306556,
+          395.8963396898199,
+          283.2870780714561
+        ]
+      },
+      {
+        "name": "Extrude",
+        "label": "BaseCoverL",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4874513.944446645,
+        "bbox_mm": [
+          -24.01871314707148,
+          -397.09133410376256,
+          -439.0611922511721,
+          -11.318670141344429,
+          395.8963396583889,
+          282.7597419508511
+        ]
+      },
+      {
+        "name": "Compound002001",
+        "label": "TrackDrive",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 11,
+        "volume_mm3": 2231832.67095626,
+        "bbox_mm": [
+          -10.794729149675085,
+          -129.29385462694722,
+          -22.720588909470735,
+          267.13229726741383,
+          119.0642981300335,
+          225.63756309052874
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -11.43,
+          -62.073404,
+          -320.673868,
+          -11.43,
+          71.276596,
+          -187.323868
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "center tube",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1292119.9963999998,
+        "bbox_mm": [
+          -11.430000000000021,
+          -62.07340400000007,
+          -320.673868,
+          199.39000000000004,
+          71.27659599999998,
+          -187.3238679999999
+        ]
+      },
+      {
+        "name": "Compound002002",
+        "label": "3 inch bearing",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 1495147.6399312962,
+        "bbox_mm": [
+          -10.103205874050703,
+          79.24970378022068,
+          -350.6194311871776,
+          70.66880275432294,
+          276.59976572216,
+          -153.61812656356975
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "3 inch bearing001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 1495147.6399312955,
+        "bbox_mm": [
+          115.39499724567703,
+          77.75771203652826,
+          -352.4448825635695,
+          196.16700587405072,
+          275.10775712250114,
+          -155.4435771871779
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.4,
+          138.56352800000002,
+          -289.758478,
+          -25.4,
+          214.763528,
+          -213.558478
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Shaft",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2779999.913320512,
+        "bbox_mm": [
+          -25.399999999999913,
+          138.56352799999974,
+          -289.758478,
+          584.2000000000002,
+          214.76352799999995,
+          -213.55847799999995
+        ]
+      },
+      {
+        "name": "Compound002003",
+        "label": "Idler",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 9,
+        "volume_mm3": 1648454.1642424082,
+        "bbox_mm": [
+          -10.795100177459187,
+          -338.8679646944755,
+          -405.61856559665586,
+          198.75499363693842,
+          -90.50981260602211,
+          -157.26040834636217
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "Sprocket 1",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 270488.42121210875,
+        "bbox_mm": [
+          88.8999925983186,
+          52.71992324301826,
+          -375.74807599999974,
+          101.60000740168138,
+          301.0780759999995,
+          -127.3899240000002
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          223.52,
+          -52.844568,
+          -426.052103,
+          223.52,
+          341.80459099999996,
+          151.704234
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "Second Geardown",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 1989287.9411159512,
+        "bbox_mm": [
+          223.52,
+          -52.844567999999995,
+          -426.052103,
+          242.57000000000008,
+          341.80459099999996,
+          151.704234
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-motor-coupler.FCStd",
+    "source_sha256": "ef0b953bfdcef41e19f47b670fc85f634379c09d6efe191f0ddfd2101c5aa87c",
+    "objects": [
+      {
+        "name": "Clone",
+        "label": "Clone of Compound",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 74673.83931569384,
+        "bbox_mm": [
+          221.10699954463,
+          -46.00325811274225,
+          -45.51238355462794,
+          259.68200021529606,
+          48.09019388683357,
+          48.25663870318898
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-shaft-assembly.FCStd",
+    "source_sha256": "d7e663810ecfea17d543261a8da97f7544b1d061cae7556a52356eeabd60eeb2",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Bearing-Shaft Assy",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 8452980.73192181,
+        "bbox_mm": [
+          463.055136108219,
+          -456.9496395187,
+          -304.80002899199997,
+          670.3586561082191,
+          317.75036048130005,
+          101.59997100800001
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-square-clamp.FCStd",
+    "source_sha256": "03c5c99b6a71f6f27140e14439fa85f526c4ce41e41564c1edd883d5437cadec",
+    "objects": [
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -38.1,
+          -38.1,
+          0.0,
+          38.1,
+          38.1,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "shaft",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1621666.6161036321,
+        "bbox_mm": [
+          -38.1,
+          -38.1,
+          0.0,
+          38.1,
+          38.1,
+          355.6
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -49.58865269377993,
+          -51.38992267878629,
+          0.0,
+          52.011347306220074,
+          50.2100773212137,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad001",
+        "label": "4\" tube",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1376513.3759999997,
+        "bbox_mm": [
+          -49.58865269377993,
+          -51.38992267878629,
+          0.0,
+          52.011347306220074,
+          50.2100773212137,
+          304.8
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Sketch002",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -90.52234672641491,
+          -92.32178072641491,
+          0.0,
+          109.86047060534578,
+          108.06103660534578,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Pad002",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch003"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 634878.132468828,
+        "bbox_mm": [
+          -90.52234672641491,
+          -92.32178072641491,
+          0.0,
+          109.86047060534578,
+          108.06103660534578,
+          152.4
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [
+          "Pad002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -64.57426900000002,
+          -66.26917700000001,
+          152.4,
+          65.600731,
+          63.905823,
+          152.4
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "5\" clamp collar",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch006"
+        ],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3217376.999718828,
+        "bbox_mm": [
+          -90.52234672641491,
+          -92.32178072641491,
+          0.0,
+          109.86047060534578,
+          108.06103660534578,
+          304.8
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Sketch004",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad004"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -109.45109260534579,
+          -111.13257360534577,
+          0.0,
+          90.9317247264149,
+          89.25024372641491,
+          0.0
+        ]
+      },
+      {
+        "name": "Pad004",
+        "label": "Closure",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch005"
+        ],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 634878.1324688277,
+        "bbox_mm": [
+          -109.45109260534579,
+          -111.13257360534577,
+          0.0,
+          90.9317247264149,
+          89.25024372641491,
+          152.4
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "Sketch005",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -99.13864140346047,
+          -100.77279840880135,
+          19.227172,
+          71.59169340880126,
+          69.95753640346052,
+          134.34528699999998
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Pocket",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 609137.3925306746,
+        "bbox_mm": [
+          -109.45109260534579,
+          -111.13257360534577,
+          0.0,
+          90.9317247264149,
+          89.25024372641491,
+          152.4
+        ]
+      },
+      {
+        "name": "Sketch006",
+        "label": "Sketch006",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket001"
+        ],
+        "children": [
+          "Pad003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -71.08053064121327,
+          -71.75187376418785,
+          20.928283999999998,
+          98.27081976418788,
+          97.59947664121324,
+          133.3489465495166
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Pocket001",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3193826.953488025,
+        "bbox_mm": [
+          -90.52234672641491,
+          -92.32178072641491,
+          0.0,
+          109.86047060534578,
+          108.06103660534578,
+          304.8
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-track-idler.FCStd",
+    "source_sha256": "9d32674ab2ff67a75ff916714f2911754637e5aaf8c5878843fbbd09877c337b",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Idler",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 9,
+        "volume_mm3": 1648454.16424241,
+        "bbox_mm": [
+          -124.179565596649,
+          -124.17896507293227,
+          -104.77499746862492,
+          124.1785916536443,
+          124.17918777249895,
+          104.77510401038978
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-track-motor-drive.FCStd",
+    "source_sha256": "bd11544e14e908188a11488dbe054a5a8e65359b66f9fd6f33d0a923c8d8ec54",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Compound001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 1565755.3220917105,
+        "bbox_mm": [
+          -3.944304526105059e-30,
+          -67.81800000000001,
+          -47.62500000000001,
+          259.461,
+          67.81800000000001,
+          71.4375
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-track-unit.FCStd",
+    "source_sha256": "839269765943ed613ea7c3d435dc8a4f57b6951f59e1fb89f44823a07ed986b9",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "MotorDrive",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 1565755.322091711,
+        "bbox_mm": [
+          17.78,
+          -165.3642,
+          -178.897,
+          277.241,
+          -29.728199999999987,
+          -59.83449999999999
+        ]
+      },
+      {
+        "name": "Extrude001",
+        "label": "BaseCoverR",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4874513.944446643,
+        "bbox_mm": [
+          198.7018593249285,
+          -397.09133407233156,
+          -438.5338561305671,
+          211.4019023306556,
+          395.8963396898199,
+          283.2870780714561
+        ]
+      },
+      {
+        "name": "Extrude",
+        "label": "BaseCoverL",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 4874513.944446645,
+        "bbox_mm": [
+          -24.01871314707148,
+          -397.09133410376256,
+          -439.0611922511721,
+          -11.318670141344429,
+          395.8963396583889,
+          282.7597419508511
+        ]
+      },
+      {
+        "name": "Compound002001",
+        "label": "TrackDrive",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 11,
+        "volume_mm3": 2231832.6709562596,
+        "bbox_mm": [
+          -10.794729149675085,
+          -64.82496462694724,
+          -149.57858890947074,
+          267.13229726741383,
+          183.53318813003352,
+          98.77956309052874
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -11.43,
+          -62.073404,
+          -320.673868,
+          -11.43,
+          71.276596,
+          -187.323868
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "center tube",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1292119.9963999998,
+        "bbox_mm": [
+          -11.430000000000021,
+          -62.07340400000007,
+          -320.673868,
+          199.39000000000004,
+          71.27659599999998,
+          -187.3238679999999
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          223.52,
+          -9.731409000000014,
+          -426.052103,
+          223.52,
+          341.80459099999996,
+          23.908033000000003
+        ]
+      },
+      {
+        "name": "Compound002002",
+        "label": "3 inch bearing",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 1495147.6399312962,
+        "bbox_mm": [
+          -10.103205874050703,
+          79.24970378022068,
+          -350.6194311871776,
+          70.66880275432294,
+          276.59976572216,
+          -153.61812656356975
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "3 inch bearing001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 3,
+        "volume_mm3": 1495147.6399312955,
+        "bbox_mm": [
+          115.39499724567703,
+          77.75771203652826,
+          -352.4448825635695,
+          196.16700587405072,
+          275.10775712250114,
+          -155.4435771871779
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -25.4,
+          138.56352800000002,
+          -289.758478,
+          -25.4,
+          214.763528,
+          -213.558478
+        ]
+      },
+      {
+        "name": "Pad002",
+        "label": "Shaft",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch003"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2779999.9133205106,
+        "bbox_mm": [
+          -25.39999999999999,
+          138.56352799999974,
+          -289.758478,
+          584.2000000000002,
+          214.76352799999998,
+          -213.55847799999992
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "Second Geardown",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 1989287.9411159512,
+        "bbox_mm": [
+          223.52,
+          -9.73140900000007,
+          -426.052103,
+          242.57000000000008,
+          341.80459099999996,
+          23.908033000000007
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-v2012-chassis.FCStd",
+    "source_sha256": "1b0a7e4c9984e71708b99ff60f54defd1f4d3b737a03e8c079c151733e181a94",
+    "objects": [
+      {
+        "name": "Clone",
+        "label": "Frame 1",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 60828750.60499257,
+        "bbox_mm": [
+          0.0,
+          0.0,
+          -0.0012350000002925299,
+          914.402283,
+          1524.0,
+          101.70564599999999
+        ]
+      },
+      {
+        "name": "Clone004",
+        "label": "Frame 2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 60828750.6049926,
+        "bbox_mm": [
+          1397.36416626,
+          0.0,
+          -0.0012350000002925299,
+          2311.76644926,
+          1524.0,
+          101.70564599999999
+        ]
+      },
+      {
+        "name": "Clone008",
+        "label": "Wheel",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [
+          "Clone015"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8134073.820456307,
+        "bbox_mm": [
+          40.665884000000005,
+          -406.4000000000005,
+          -625.945207,
+          1056.665884,
+          -203.19999999999982,
+          390.05479300000013
+        ]
+      },
+      {
+        "name": "Compound001001",
+        "label": "motor + sprocket",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 3154529.011834871,
+        "bbox_mm": [
+          490.52823399122815,
+          -171.82499213327458,
+          99.5282339912267,
+          645.4717660087717,
+          111.1500078684952,
+          259.5000000000002
+        ]
+      },
+      {
+        "name": "Compound001",
+        "label": "Bearing-Shaft Assy",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 8452980.73192181,
+        "bbox_mm": [
+          463.055136108219,
+          -456.9496395187,
+          -304.80002899199997,
+          670.3586561082191,
+          317.75036048130005,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Compound",
+        "label": "Bearing-Shaft Assy001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 8452980.731921809,
+        "bbox_mm": [
+          1792.015136108219,
+          -457.58163551870007,
+          -304.80002899199997,
+          1999.318656108219,
+          317.11836448130003,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Compound001002",
+        "label": "Bearing-Shaft Assy002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 8452980.73192182,
+        "bbox_mm": [
+          476.3079308017808,
+          1206.9033029986997,
+          -230.6515304568,
+          683.611450801781,
+          1981.6033029987,
+          175.7484695432
+        ]
+      },
+      {
+        "name": "Compound001003",
+        "label": "Bearing-Shaft Assy003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 8452980.731921824,
+        "bbox_mm": [
+          1794.8668907667807,
+          1219.3727243887,
+          -304.73962707549606,
+          2002.170410766781,
+          1994.0727243887002,
+          101.66037292450392
+        ]
+      },
+      {
+        "name": "Clone011",
+        "label": "Bearing Assy001",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.769094497,
+        "bbox_mm": [
+          101.31663951870001,
+          691.655136108219,
+          -304.80002899199997,
+          195.07200000000014,
+          894.8551361082191,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Clone012",
+        "label": "Bearing Assy002",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [
+          "Clone013"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.769094499,
+        "bbox_mm": [
+          915.0566395187001,
+          691.655136108219,
+          -304.80002899199997,
+          1008.8120000000002,
+          894.8551361082191,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Clone013",
+        "label": "Clone of Bearing Assy002",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Clone012"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.7690944993,
+        "bbox_mm": [
+          1303.528,
+          690.1048638917808,
+          -304.80002899199997,
+          1397.2833604813002,
+          893.3048638917809,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Clone014",
+        "label": "Clone of Bearing Assy003",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.769094493,
+        "bbox_mm": [
+          2116.188,
+          690.384863891781,
+          -304.80002899199997,
+          2209.9433604813,
+          893.5848638917811,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Clone011"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          114.01663951869996,
+          755.563574,
+          -147.338297,
+          114.01663951869996,
+          831.7635740000001,
+          -71.138297
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 16387537.032806687,
+        "bbox_mm": [
+          101.31663951870021,
+          691.655136108219,
+          -304.80002899199997,
+          3162.0166395187007,
+          894.8551361082191,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Clone015",
+        "label": "Clone of Wheel",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Clone008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8134073.820456322,
+        "bbox_mm": [
+          40.665884000000005,
+          1701.7999999999995,
+          -625.945207,
+          1056.665884,
+          1905.0,
+          390.05479300000013
+        ]
+      },
+      {
+        "name": "Clone016",
+        "label": "Clone of Wheel001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [
+          "Clone017"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8134073.820456319,
+        "bbox_mm": [
+          1381.5935573400002,
+          -407.0319885253915,
+          -637.9714597466,
+          2397.59355734,
+          -203.83198852539084,
+          378.02854025340014
+        ]
+      },
+      {
+        "name": "Clone017",
+        "label": "Clone of Clone of Wheel001",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Clone016"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8134073.820456337,
+        "bbox_mm": [
+          1381.597584,
+          1701.7999999999995,
+          -637.971207,
+          2397.597584,
+          1905.0,
+          378.02879300000006
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "lifetrac-v2012-frame-with-drive.FCStd",
+    "source_sha256": "e57d4a1afac0735b0cf139fa923e4d4619d29b1ef6a20662bfc9de9ae7a3ac12",
+    "objects": [
+      {
+        "name": "Clone",
+        "label": "Frame 1",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 60828750.60499257,
+        "bbox_mm": [
+          0.0,
+          0.0,
+          -0.0012350000002925299,
+          914.402283,
+          1524.0,
+          101.70564599999999
+        ]
+      },
+      {
+        "name": "Clone004",
+        "label": "Frame 2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 60828750.6049926,
+        "bbox_mm": [
+          1397.36416626,
+          0.0,
+          -0.0012350000002925299,
+          2311.76644926,
+          1524.0,
+          101.70564599999999
+        ]
+      },
+      {
+        "name": "Clone008",
+        "label": "Wheel",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 8134073.820456307,
+        "bbox_mm": [
+          40.665884000000005,
+          -406.4000000000005,
+          -625.945207,
+          1056.665884,
+          -203.19999999999982,
+          390.05479300000013
+        ]
+      },
+      {
+        "name": "Clone009",
+        "label": "Bearing Assy",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.7690944974,
+        "bbox_mm": [
+          463.055136108219,
+          -93.47200000000001,
+          -304.80002899199997,
+          666.2551361082191,
+          0.2833604813000687,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Clone011",
+        "label": "Bearing Assy001",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch",
+          "Sketch001"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 4,
+        "volume_mm3": 2492400.769094497,
+        "bbox_mm": [
+          467.158656108219,
+          223.99499999999995,
+          -304.80002899199997,
+          670.3586561082191,
+          317.75036048130005,
+          101.59997100800001
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Clone011"
+        ]
+      },
+      {
+        "name": "Compound001001",
+        "label": "motor + sprocket",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 5,
+        "volume_mm3": 3154529.011834871,
+        "bbox_mm": [
+          490.52823399122815,
+          -171.82499213327458,
+          99.5282339912267,
+          645.4717660087717,
+          111.1500078684952,
+          259.5000000000002
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Clone011"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          529.814673,
+          305.0503604813,
+          -147.09653600000001,
+          606.014673,
+          305.0503604813,
+          -70.896536
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Pad",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 5960579.962827317,
+        "bbox_mm": [
+          467.158656108219,
+          -456.9496395187,
+          -304.80002899199997,
+          670.3586561082191,
+          317.75036048130005,
+          101.59997100800001
+        ]
+      }
+    ]
+  },
+  {
     "filename": "power-cube-1708.FCStd",
     "source_sha256": "0a296c87671965d362c32b943bdc14e07c80a581c396bba67b572f3f70348efd",
     "objects": [
@@ -2190,6 +7945,414 @@
     ]
   },
   {
+    "filename": "power-cube-1711-engine-pump.FCStd",
+    "source_sha256": "fa5b0de13d31767b8459425ad33453bd346d7e3dd8ecb46c6e2733c85e97a030",
+    "objects": [
+      {
+        "name": "Xp16hp_002",
+        "label": "Xp16hp_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "Cut"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24140258.703441426,
+        "bbox_mm": [
+          342.1,
+          156.3896785322825,
+          -552.4500000000206,
+          682.1000000000001,
+          574.2161952681181,
+          -132.42151659908237
+        ]
+      },
+      {
+        "name": "planeConstraint01_mirror",
+        "label": "Xp16hp_engine mount side to frame mount plate side",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint02_mirror",
+        "label": "shaft coupler to engine mount face",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint03_mirror",
+        "label": "Xp16hp mount face to pump mount face",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "axialConstraint02_mirror",
+        "label": "axialConstraint02__PolarPattern001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "axialConstraint03_mirror",
+        "label": "axialConstraint03__Barb_to_nptm_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "axialConstraint04_mirror",
+        "label": "axialConstraint04____2_to_3_4_NPT_HexNipple_01002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "PolarPattern001",
+        "label": "coupler sleeve",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 232850.93297126633,
+        "bbox_mm": [
+          361.150000000003,
+          300.352938281063,
+          -501.573286712464,
+          437.350000000003,
+          452.752938281063,
+          -349.173286712464
+        ]
+      },
+      {
+        "name": "Box",
+        "label": "Cube",
+        "type": "Part::Box",
+        "visible": false,
+        "parents": [
+          "Cut"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 35691.025392,
+        "bbox_mm": [
+          342.1,
+          361.95,
+          -439.42,
+          387.82000000000005,
+          389.89,
+          -411.48
+        ]
+      },
+      {
+        "name": "Cut",
+        "label": "Cut",
+        "type": "Part::Cut",
+        "visible": false,
+        "parents": [],
+        "children": [
+          "Xp16hp_002",
+          "Box"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24118100.37632619,
+        "bbox_mm": [
+          387.82000000000005,
+          156.38967853230443,
+          -552.4500000000019,
+          682.1000000000032,
+          574.2161952681415,
+          -132.42151659907447
+        ]
+      },
+      {
+        "name": "Cut001",
+        "label": "engine 16HP cut shaft",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 24118100.37632619,
+        "bbox_mm": [
+          387.82000000000005,
+          156.38967853230443,
+          -552.4500000000019,
+          682.1000000000032,
+          574.2161952681415,
+          -132.42151659907447
+        ]
+      },
+      {
+        "name": "axialConstraint01_mirror002",
+        "label": "axialConstraint01__coupler sleeve",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint01",
+        "label": "planeConstraint01",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "Pocket001001",
+        "label": "Single Stage Hydraulic Pump",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1150513.179834904,
+        "bbox_mm": [
+          230.97500000000306,
+          310.67801238105204,
+          -495.73128725362955,
+          392.9000000000031,
+          442.45323828106405,
+          -377.74828671246405
+        ]
+      },
+      {
+        "name": "axialConstraint01",
+        "label": "axialConstraint01",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "angleConstraint01",
+        "label": "angleConstraint01",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "Pad001",
+        "label": "shaft couple 2in long  x 1in with 1/4in key x 5/8in 9-spline",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 61224.464529226025,
+        "bbox_mm": [
+          362.42,
+          354.302838281063,
+          -447.59828671246504,
+          413.22,
+          398.752838281063,
+          -403.148286712465
+        ]
+      },
+      {
+        "name": "axialConstraint02",
+        "label": "axialConstraint02",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint02",
+        "label": "planeConstraint02",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "Cylinder",
+        "label": "pull cord cyl end",
+        "type": "Part::Cylinder",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1608.7962461345562,
+        "bbox_mm": [
+          628.65,
+          431.548963838506,
+          -373.23750523797906,
+          641.35,
+          448.89280177636203,
+          -355.893667300123
+        ]
+      },
+      {
+        "name": "angleConstraint02",
+        "label": "angleConstraint02",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint03",
+        "label": "planeConstraint03",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "Box001",
+        "label": "pull cord handle",
+        "type": "Part::Box",
+        "visible": false,
+        "parents": [
+          "Fillet",
+          "Fillet"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 18435.447,
+        "bbox_mm": [
+          0.0,
+          0.0,
+          0.0,
+          19.05,
+          50.8,
+          19.05
+        ]
+      },
+      {
+        "name": "Fillet",
+        "label": "starter handle",
+        "type": "Part::Fillet",
+        "visible": false,
+        "parents": [
+          "Compound"
+        ],
+        "children": [
+          "Box001",
+          "Box001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 17711.252517543842,
+        "bbox_mm": [
+          625.060000000001,
+          434.4238659206081,
+          -382.6274619414978,
+          644.1100000000009,
+          473.9686940676197,
+          -331.41770623754627
+        ]
+      },
+      {
+        "name": "angleConstraint03",
+        "label": "angleConstraint03",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint04",
+        "label": "planeConstraint04",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "planeConstraint05",
+        "label": "planeConstraint05",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": []
+      },
+      {
+        "name": "Compound",
+        "label": "starter pull cord handle",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Fillet",
+          "Cylinder"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 19320.048763678395,
+        "bbox_mm": [
+          625.060000000001,
+          431.548963838506,
+          -382.6274619414978,
+          644.1100000000009,
+          473.9686940676197,
+          -331.41770623754627
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "power-cube-1711-frame.FCStd",
+    "source_sha256": "825a99e5680680a801637572ba19e713d2f65b2f3037c0ee52e8909f41986dba",
+    "objects": [
+      {
+        "name": "Compound002003",
+        "label": "Frame Power Cube v17.11",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 11,
+        "volume_mm3": 8505680.708555305,
+        "bbox_mm": [
+          -19.8501,
+          -76.20000000000003,
+          -6.350000000000023,
+          672.2999000000004,
+          508.00000000000017,
+          514.3500000000001
+        ]
+      }
+    ]
+  },
+  {
     "filename": "power-cube-library.FCStd",
     "source_sha256": "eab17d408e154d883bf460cb06226f9ab74ad4e9de47c6ae32586c14db615aa2",
     "objects": [
@@ -2455,6 +8618,1559 @@
           332.4670015139568,
           127.00699999999995,
           478.39600000000036
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "soil-mixer-hammer-mill-chamber.FCStd",
+    "source_sha256": "db9b19bdb3332b531db8de5b783004e0c7ef79976ed26a199930943708923cab",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Compound",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 28,
+        "volume_mm3": 17400881.83501566,
+        "bbox_mm": [
+          -202.98353281849975,
+          -154.12794742599425,
+          -524.6000234007826,
+          216.1164836531762,
+          455.4720704488438,
+          85.00003715753832
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "soil-mixer-hammer-mill-rotor.FCStd",
+    "source_sha256": "4d396bd814bb39174fa053f21717a78f7632fdaaa9a709e5710d66ebc9c20f08",
+    "objects": [
+      {
+        "name": "Compound004",
+        "label": "Compound004",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 27,
+        "volume_mm3": 6943543.962115614,
+        "bbox_mm": [
+          -148.9715039433889,
+          -149.20618228989747,
+          0.0,
+          151.1048321456289,
+          148.10725225071434,
+          419.1
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "soil-mixer-hammer-mill.FCStd",
+    "source_sha256": "f3eca594f570ffc3d44f03c385178f737e970e2dc6d2503a8e733168d526e34b",
+    "objects": [
+      {
+        "name": "Compound",
+        "label": "Soil Mixer Body",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 28,
+        "volume_mm3": 17400881.835015625,
+        "bbox_mm": [
+          -202.98400000000012,
+          -154.12795952376723,
+          -521.0443883351891,
+          216.11600000000004,
+          455.472040476233,
+          88.55561166481107
+        ]
+      },
+      {
+        "name": "Sketch001",
+        "label": "Sketch001",
+        "type": "Sketcher::SketchObject",
+        "visible": true,
+        "parents": [
+          "Pad003"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          0.0,
+          -1.1279865932838568e-14,
+          0.0,
+          50.80000000000001,
+          0.0,
+          50.80000000000001
+        ]
+      },
+      {
+        "name": "Pad003",
+        "label": "Source 2x2 angle",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [],
+        "children": [
+          "Sketch001"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 399019.87414455286,
+        "bbox_mm": [
+          0.0,
+          -660.4,
+          0.0,
+          50.8,
+          3.3839597790574766e-14,
+          50.80000000000044
+        ]
+      },
+      {
+        "name": "Pad004",
+        "label": "XZ Plane Sketch004",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 266013.24942970223,
+        "bbox_mm": [
+          1.83193048199e+18,
+          -660.3999659311287,
+          276.9839131747,
+          1.83193048199e+18,
+          3.406887140119397e-05,
+          327.78391317470044
+        ]
+      },
+      {
+        "name": "Pad006",
+        "label": "Front Soil Hood",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1048772.0959999997,
+        "bbox_mm": [
+          -204.00000000000003,
+          190.49999999999991,
+          232.29999999999995,
+          202.40000000000003,
+          393.7,
+          245.0000000000001
+        ]
+      },
+      {
+        "name": "Pad011",
+        "label": "4x6 guide, front",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [
+          "Sketch"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1419529.4189999988,
+        "bbox_mm": [
+          203.000008769302,
+          -154.12794078614735,
+          8.798889474873192,
+          355.4000451042947,
+          455.472068865333,
+          110.39892580986731
+        ]
+      },
+      {
+        "name": "Pad013",
+        "label": "4x6 guide, back",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1419529.4189999988,
+        "bbox_mm": [
+          -354.0000363352947,
+          -155.600009083333,
+          8.798889474873192,
+          -201.6000000003019,
+          454.00000056814736,
+          110.39892580986731
+        ]
+      },
+      {
+        "name": "Pad015",
+        "label": "Soil Loading Table",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 393289.5359999999,
+        "bbox_mm": [
+          -203.51427307355,
+          455.472068473391,
+          82.05185479919999,
+          202.88572692645002,
+          607.872068473391,
+          88.40185479920004
+        ]
+      },
+      {
+        "name": "Sketch",
+        "label": "Guide Extension",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [],
+        "children": [
+          "Pad011"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          210.20922610429494,
+          455.4720619216621,
+          65.37405147487317,
+          301.0886301042948,
+          455.4720695822234,
+          156.253455474873
+        ]
+      },
+      {
+        "name": "_1_001_00_6060",
+        "label": "Cylinder",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 57125.79193362769,
+        "bbox_mm": [
+          -45.00863756737486,
+          1164.75024520731,
+          123.50751703149788,
+          65.48136243262523,
+          1194.97624520731,
+          153.73351703149788
+        ]
+      },
+      {
+        "name": "_1_001_00_6061",
+        "label": "Head Pin",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 57125.79193362782,
+        "bbox_mm": [
+          -45.34956394189178,
+          206.0795652670889,
+          142.05070777499492,
+          65.14043605810828,
+          236.30556526708892,
+          172.27670777499495
+        ]
+      },
+      {
+        "name": "_1_001_00_6028",
+        "label": "Base Pin",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2474031.161990848,
+        "bbox_mm": [
+          -34.685431927574534,
+          195.7925652670831,
+          101.93987209047741,
+          47.54045090150289,
+          1205.2632452073071,
+          200.00341647105822
+        ]
+      },
+      {
+        "name": "Compound001",
+        "label": "Hopper",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 86,
+        "volume_mm3": 28108101.11514064,
+        "bbox_mm": [
+          -928.5104028875398,
+          129.7501566698728,
+          138.37985737915102,
+          931.2918909237806,
+          1065.1629740789622,
+          1404.8805733791219
+        ]
+      },
+      {
+        "name": "Pad018",
+        "label": "Guide Angle002",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch002"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1951852.9511250015,
+        "bbox_mm": [
+          272.0695610044,
+          -380.81722861896407,
+          110.143015438204,
+          373.66956100439995,
+          457.38277138103604,
+          262.5430154382043
+        ]
+      },
+      {
+        "name": "Pad022",
+        "label": "Rail with 1\" Shaft Guide001",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch003",
+          "Sketch004"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 705627.7757412371,
+        "bbox_mm": [
+          202.64999999999998,
+          -355.59999844360203,
+          194.55002119539998,
+          253.4500000000003,
+          304.800001556398,
+          245.3500211954
+        ]
+      },
+      {
+        "name": "Compound003",
+        "label": "Roller",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 217879.41504178685,
+        "bbox_mm": [
+          213.0471084830839,
+          -169.64771512032314,
+          119.19923070232635,
+          253.04703453891602,
+          -59.67661473913876,
+          229.17032953927378
+        ]
+      },
+      {
+        "name": "Compound004",
+        "label": "Roller 2",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 217879.41504178685,
+        "bbox_mm": [
+          213.0471084830429,
+          159.97169253367687,
+          119.19923070232635,
+          253.04703453887504,
+          269.94279291486123,
+          229.17032953927378
+        ]
+      },
+      {
+        "name": "Sketch002",
+        "label": "Front Angle Cut Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket"
+        ],
+        "children": [
+          "Pad018"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          373.66956100439995,
+          -423.3187256189641,
+          12.95322743820384,
+          373.6695610044,
+          -154.85324061896353,
+          268.86343343820397
+        ]
+      },
+      {
+        "name": "Pocket",
+        "label": "Front Angle Cut",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [
+          "Sketch006"
+        ],
+        "children": [
+          "Sketch002"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1553890.2088100144,
+        "bbox_mm": [
+          272.0695610044,
+          -316.19442358731885,
+          110.143015438204,
+          373.6695610044,
+          457.38277138103615,
+          262.54301543820463
+        ]
+      },
+      {
+        "name": "Compound005",
+        "label": "Roller001",
+        "type": "Part::Feature",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 2,
+        "volume_mm3": 217879.41504178685,
+        "bbox_mm": [
+          213.0471084830839,
+          -1.0365987110331432,
+          118.30825475017635,
+          253.04703453891602,
+          108.93450167015123,
+          228.2793535871238
+        ]
+      },
+      {
+        "name": "Sketch003",
+        "label": "Sketch003",
+        "type": "Sketcher::SketchObject",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Pad022"
+        ]
+      },
+      {
+        "name": "Sketch004",
+        "label": "Rail Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket001"
+        ],
+        "children": [
+          "Pad022"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          253.44999999999996,
+          -366.56143144360215,
+          173.6663361953997,
+          253.45,
+          -224.7756504436017,
+          267.2634891954
+        ]
+      },
+      {
+        "name": "Pocket001",
+        "label": "Rail",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 622397.6890177316,
+        "bbox_mm": [
+          202.64999999999998,
+          -297.1690684004879,
+          194.55002119539998,
+          253.45000000000027,
+          304.80000155639806,
+          245.35002119540033
+        ]
+      },
+      {
+        "name": "Pocket004",
+        "label": "Drawer",
+        "type": "Part::Feature",
+        "visible": false,
+        "parents": [
+          "Sketch005"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 13306816.664725767,
+        "bbox_mm": [
+          -202.6705781435547,
+          -305.1027046957669,
+          92.00860908015,
+          202.94409185644534,
+          190.53497830423322,
+          244.40860908015
+        ]
+      },
+      {
+        "name": "Sketch005",
+        "label": "Drawer Cut Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket005"
+        ],
+        "children": [
+          "Pocket004"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          202.9440918564453,
+          -310.878387695767,
+          225.16673308014998,
+          202.9440918564453,
+          -279.7992856957669,
+          248.47605908015004
+        ]
+      },
+      {
+        "name": "Pocket005",
+        "label": "Drawer Cut",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch005"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 13236513.95738806,
+        "bbox_mm": [
+          -202.67057814355468,
+          -297.2625354464789,
+          92.00860908015,
+          202.9440918564453,
+          190.53497830423322,
+          244.40860908015
+        ]
+      },
+      {
+        "name": "Sketch006",
+        "label": "Cover Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad"
+        ],
+        "children": [
+          "Pocket"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          281.5945610044,
+          -309.92733761896403,
+          104.97322043820401,
+          281.5945610044001,
+          148.124435381036,
+          255.707428438204
+        ]
+      },
+      {
+        "name": "Pad",
+        "label": "Cover",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch007"
+        ],
+        "children": [
+          "Sketch006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 3958797.3879442606,
+        "bbox_mm": [
+          -270.0934389956,
+          -316.19442358731874,
+          104.97322043820428,
+          373.6695610044,
+          457.38277138103626,
+          262.543015438205
+        ]
+      },
+      {
+        "name": "Sketch007",
+        "label": "Sketch007",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad023"
+        ],
+        "children": [
+          "Pad"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -367.20275147392425,
+          457.3827713810361,
+          111.52751313459505,
+          -265.60275147392423,
+          457.38277138103626,
+          263.9275131345951
+        ]
+      },
+      {
+        "name": "Pad023",
+        "label": "Back Angle for Guide",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch008"
+        ],
+        "children": [
+          "Sketch007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 5740500.812353229,
+        "bbox_mm": [
+          -367.20275147392425,
+          -316.19962861896397,
+          104.97322043820454,
+          373.6695610044,
+          457.3827713810364,
+          263.92751313459627
+        ]
+      },
+      {
+        "name": "Sketch008",
+        "label": "Sketch008",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket006"
+        ],
+        "children": [
+          "Pad023"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -265.60275147392423,
+          -390.823333618964,
+          93.864151438204,
+          -265.6027514739242,
+          -154.423431618964,
+          270.6011654382042
+        ]
+      },
+      {
+        "name": "Pocket006",
+        "label": "Cover001",
+        "type": "PartDesign::Pocket",
+        "visible": false,
+        "parents": [
+          "Sketch009"
+        ],
+        "children": [
+          "Sketch008"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 5488656.380022652,
+        "bbox_mm": [
+          -367.20275147392425,
+          -316.19962861896363,
+          104.9732204382048,
+          373.6695610044,
+          457.3827713810365,
+          263.9275131345966
+        ]
+      },
+      {
+        "name": "Sketch009",
+        "label": "Exit Aperture Sketch",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pocket007"
+        ],
+        "children": [
+          "Pocket006"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -191.0416053309117,
+          -140.03200633143842,
+          255.70742843820457,
+          189.9583946690883,
+          12.36799366856161,
+          255.70742843820477
+        ]
+      },
+      {
+        "name": "Pocket007",
+        "label": "Exit aperture",
+        "type": "PartDesign::Pocket",
+        "visible": true,
+        "parents": [
+          "Sketch010"
+        ],
+        "children": [
+          "Sketch009"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 5088372.077367051,
+        "bbox_mm": [
+          -367.20275147392425,
+          -316.19962861896346,
+          104.97322043820508,
+          373.6695610044,
+          457.3827713810366,
+          263.92751313459695
+        ]
+      },
+      {
+        "name": "Sketch010",
+        "label": "Sketch010",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad024"
+        ],
+        "children": [
+          "Pocket007"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          -191.04160533091172,
+          -527.3123776189641,
+          251.4287874382041,
+          -191.04160533091166,
+          12.482589381036021,
+          529.9220584382041
+        ]
+      },
+      {
+        "name": "Pad024",
+        "label": "chute front side",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [
+          "Sketch011"
+        ],
+        "children": [
+          "Sketch010"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 5736118.338597418,
+        "bbox_mm": [
+          -367.20275147392425,
+          -527.3123776189639,
+          104.97322043820536,
+          373.6695610044,
+          457.3827713810367,
+          529.9220584382044
+        ]
+      },
+      {
+        "name": "Sketch011",
+        "label": "Sketch011",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad025"
+        ],
+        "children": [
+          "Pad024"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          189.9583946690882,
+          -525.3709716189641,
+          256.710235438204,
+          189.95839466908825,
+          9.957104381036004,
+          529.317077438204
+        ]
+      },
+      {
+        "name": "Pad025",
+        "label": "Chute Back side",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch012"
+        ],
+        "children": [
+          "Sketch011"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 634467.9403801596,
+        "bbox_mm": [
+          179.95838966908804,
+          -525.370971618964,
+          256.71023543820417,
+          189.95839466908836,
+          9.957104381036121,
+          529.3170774382044
+        ]
+      },
+      {
+        "name": "Sketch012",
+        "label": "Sketch012",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad026"
+        ],
+        "children": [
+          "Pad025"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          179.95838966908826,
+          -526.774841618964,
+          258.649932438204,
+          179.95838966908832,
+          10.156298381035988,
+          528.1336064382041
+        ]
+      },
+      {
+        "name": "Pad026",
+        "label": "Chute Top Side",
+        "type": "PartDesign::Pad",
+        "visible": false,
+        "parents": [
+          "Sketch013"
+        ],
+        "children": [
+          "Sketch012"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1722544.9359038759,
+        "bbox_mm": [
+          -188.34161033091218,
+          -526.7748416189638,
+          256.71023543820434,
+          189.95839466908836,
+          10.156298381036237,
+          529.3170774382047
+        ]
+      },
+      {
+        "name": "Sketch013",
+        "label": "Sketch013",
+        "type": "Sketcher::SketchObject",
+        "visible": false,
+        "parents": [
+          "Pad027"
+        ],
+        "children": [
+          "Pad026"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 0,
+        "volume_mm3": 0.0,
+        "bbox_mm": [
+          179.95838966908826,
+          -479.284118618964,
+          259.255096438204,
+          179.95838966908832,
+          -137.69776961896406,
+          434.94540443820404
+        ]
+      },
+      {
+        "name": "Pad027",
+        "label": "Chute",
+        "type": "PartDesign::Pad",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "Sketch013"
+        ],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 2280536.4293188863,
+        "bbox_mm": [
+          -188.34161033091218,
+          -526.7748416189637,
+          256.71023543820456,
+          189.95839466908836,
+          10.156298381036372,
+          529.317077438205
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "soil-mixer-hopper-stand.FCStd",
+    "source_sha256": "193cfe0cc590d19ed0f88ded0f32a9a6dce4a5c959bf40f1d79e78a56207cb6c",
+    "objects": [
+      {
+        "name": "b_HopperStandAngle1_001_",
+        "label": "HopperStandAngle1_001",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [
+          "planeCoincident_001_mirror",
+          "planeCoincident_002_mirror",
+          "planeCoincident_003_mirror",
+          "planeCoincident_018_mirror",
+          "planeCoincident_020_mirror",
+          "planeCoincident_021_mirror"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1006742.8529484709,
+        "bbox_mm": [
+          0.0,
+          -1.692e-14,
+          0.0,
+          76.2,
+          749.3,
+          76.20000000000017
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle2_001_",
+        "label": "HopperStandAngle2_001",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 279725.4104822612,
+        "bbox_mm": [
+          -228.6023504128671,
+          50.79999937667676,
+          9.524997290407908,
+          -152.40234703825922,
+          126.99999943303372,
+          234.94999788907398
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle4_001_",
+        "label": "HopperStandAngle4_001",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 279725.4104822715,
+        "bbox_mm": [
+          -7.638334409421077e-14,
+          50.800000052009864,
+          9.52500000000009,
+          76.19999999999999,
+          127.00000005200987,
+          234.95000000000013
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle1_001_001",
+        "label": "HopperStandAngle1_002",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [
+          "planeCoincident_001",
+          "planeCoincident_002",
+          "planeCoincident_003",
+          "planeCoincident_016_mirror",
+          "planeCoincident_015_mirror",
+          "planeCoincident_022_mirror",
+          "planeCoincident_023_mirror",
+          "planeCoincident_024_mirror",
+          "planeCoincident_025_mirror"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 1006742.8529484705,
+        "bbox_mm": [
+          -228.60000034172197,
+          -3.337395641379269e-07,
+          -3.5734362882067217e-06,
+          -152.39999965827815,
+          749.3000003337401,
+          76.20000301858971
+        ]
+      },
+      {
+        "name": "planeCoincident_001",
+        "label": "planeCoincident_001__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_001_mirror",
+        "label": "planeCoincident_001__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_002",
+        "label": "planeCoincident_002__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_002_mirror",
+        "label": "planeCoincident_002__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_003",
+        "label": "planeCoincident_003__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_003_mirror",
+        "label": "planeCoincident_003__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle4_001_001",
+        "label": "HopperStandAngle4_002",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 279725.41048227146,
+        "bbox_mm": [
+          -228.60235467515463,
+          622.2999997201723,
+          9.52500206158443,
+          -152.40235264706484,
+          698.5000012508467,
+          234.95000297402078
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle2_001_001",
+        "label": "HopperStandAngle2_002",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 279725.41048226116,
+        "bbox_mm": [
+          -4.127802677444948e-07,
+          622.2999984827352,
+          9.524999741200073,
+          76.20000101179,
+          698.5000024838813,
+          234.95000072817373
+        ]
+      },
+      {
+        "name": "b_HopperStandPlate1_001_",
+        "label": "HopperStandPlate1_001",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "planeCoincident_017",
+          "planeCoincident_019_mirror",
+          "planeCoincident_020"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 147483.57600000015,
+        "bbox_mm": [
+          -152.3999999999998,
+          577.8500000597188,
+          -2.8136852137095048e-06,
+          1.7053025658242404e-13,
+          590.5500000597189,
+          76.19999718631479
+        ]
+      },
+      {
+        "name": "b_HopperStandPlate1_001_001",
+        "label": "HopperStandPlate1_002",
+        "type": "Part::FeaturePython",
+        "visible": false,
+        "parents": [
+          "planeCoincident_016",
+          "planeCoincident_017_mirror",
+          "planeCoincident_018",
+          "planeCoincident_019",
+          "planeCoincident_021"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 147483.57599999997,
+        "bbox_mm": [
+          -152.39999999999984,
+          158.74999990633486,
+          -2.812175459609989e-06,
+          1.4210854715202004e-13,
+          171.44999990633488,
+          76.19999718782455
+        ]
+      },
+      {
+        "name": "planeCoincident_016",
+        "label": "planeCoincident_016__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_016_mirror",
+        "label": "planeCoincident_016__HopperStandPlate1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_017",
+        "label": "planeCoincident_017__HopperStandPlate1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_017_mirror",
+        "label": "planeCoincident_017__HopperStandPlate1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_018",
+        "label": "planeCoincident_018__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_018_mirror",
+        "label": "planeCoincident_018__HopperStandPlate1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_019",
+        "label": "planeCoincident_019__HopperStandPlate1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_019_mirror",
+        "label": "planeCoincident_019__HopperStandPlate1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_020",
+        "label": "planeCoincident_020__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_020_mirror",
+        "label": "planeCoincident_020__HopperStandPlate1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_021",
+        "label": "planeCoincident_021__HopperStandAngle1_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandPlate1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_021_mirror",
+        "label": "planeCoincident_021__HopperStandPlate1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_"
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle3_001_",
+        "label": "HopperStandAngle3_001",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [
+          "planeCoincident_024",
+          "planeCoincident_025",
+          "planeCoincident_026"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 204761.25822680755,
+        "bbox_mm": [
+          -152.4000008123437,
+          95.25000225825346,
+          -4.1646398479048964e-06,
+          8.12343529332793e-07,
+          171.45000417345742,
+          76.19999798707707
+        ]
+      },
+      {
+        "name": "b_HopperStandAngle3_001_001",
+        "label": "HopperStandAngle3_002",
+        "type": "Part::FeaturePython",
+        "visible": true,
+        "parents": [
+          "planeCoincident_015",
+          "planeCoincident_022",
+          "planeCoincident_023",
+          "planeCoincident_026_mirror"
+        ],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "volume_mm3": 204761.25822680752,
+        "bbox_mm": [
+          -152.40000013654335,
+          577.8499999079321,
+          8.234923280128543e-07,
+          1.3654326e-07,
+          654.0499999156084,
+          76.20000155379692
+        ]
+      },
+      {
+        "name": "planeCoincident_015",
+        "label": "planeCoincident_015__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_015_mirror",
+        "label": "planeCoincident_015__HopperStandAngle3_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_022",
+        "label": "planeCoincident_022__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_022_mirror",
+        "label": "planeCoincident_022__HopperStandAngle3_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_023",
+        "label": "planeCoincident_023__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_023_mirror",
+        "label": "planeCoincident_023__HopperStandAngle3_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_024",
+        "label": "planeCoincident_024__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_024_mirror",
+        "label": "planeCoincident_024__HopperStandAngle3_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_025",
+        "label": "planeCoincident_025__HopperStandAngle1_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_025_mirror",
+        "label": "planeCoincident_025__HopperStandAngle3_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle1_001_001"
+        ]
+      },
+      {
+        "name": "planeCoincident_026",
+        "label": "planeCoincident_026__HopperStandAngle3_002",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_"
+        ]
+      },
+      {
+        "name": "planeCoincident_026_mirror",
+        "label": "planeCoincident_026__HopperStandAngle3_001",
+        "type": "App::FeaturePython",
+        "visible": true,
+        "parents": [],
+        "children": [
+          "b_HopperStandAngle3_001_001"
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "soil-mixer-hopper.FCStd",
+    "source_sha256": "548d57d38c904b049e9489f0c39418fd51e3d2068adfd5ad0b80eac8c1af700a",
+    "objects": [
+      {
+        "name": "Compound001",
+        "label": "Hopper",
+        "type": "Part::Compound",
+        "visible": true,
+        "parents": [],
+        "children": [],
+        "valid": true,
+        "closed": true,
+        "solids": 86,
+        "volume_mm3": 28108101.11514064,
+        "bbox_mm": [
+          -928.5104028875398,
+          129.7501566698728,
+          138.37985737915102,
+          931.2918909237806,
+          1065.1629740789622,
+          1404.8805733791219
         ]
       }
     ]

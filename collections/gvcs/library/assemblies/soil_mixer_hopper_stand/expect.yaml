@@ -1,0 +1,26 @@
+envelope:
+  bbox_in:
+    x:
+    - 0
+    - 12.000092743580497
+    y:
+    - 0
+    - 25.50000012233089
+    z:
+    - 0
+    - 8.875000223764287
+  tolerance_in: 1.0e-05
+solids:
+  min_count: 4
+  roles:
+  - pattern: HopperStandAngle2_001
+    count: 1
+  - pattern: HopperStandAngle4_001
+    count: 1
+  - pattern: HopperStandAngle4_002
+    count: 1
+  - pattern: HopperStandAngle2_002
+    count: 1
+overlap:
+  tolerance_in3: 0.001
+params: []

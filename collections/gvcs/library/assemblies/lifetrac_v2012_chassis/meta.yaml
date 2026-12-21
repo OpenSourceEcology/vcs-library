@@ -1,0 +1,37 @@
+id: lifetrac_v2012_chassis
+layer: assembly
+title: LifeTrac v20.12 chassis and partial drivetrain
+owner: OSE machine library maintainers (unassigned)
+license: LicenseRef-OSE-Source-Review
+version: 0.1.0
+status: wip
+family: LifeTrac
+variant: v20.12
+description: The Summer X source shows frame and bearing-shaft groups with two visible
+  top-level wheel clones.
+provenance:
+  author: Original CAD author unspecified; wiki upload by Marcin
+  source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
+  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_revision: 298065
+  source_timestamp: '2024-07-01T01:38:02Z'
+  original_filename: ose-wiki/lifetrac-v2012-chassis.FCStd
+  source_sha256: 1b0a7e4c9984e71708b99ff60f54defd1f4d3b737a03e8c079c151733e181a94
+  file_page: File:LT2012.fcstd
+  file_timestamp: '2021-09-26T17:53:25Z'
+  uploader: Marcin
+  site_license: CreativeCommons by-sa4.0
+  embedded_license: All rights reserved
+  license_review: pending; site notice and embedded file metadata retained without
+    resolving their relationship
+geometry_mode: fixed_source_geometry
+engineering_status: unreviewed
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+review_notes: Embedded license says “All rights reserved.” Loader and power source
+  are absent from the visible layout. Both top-level wheel clones are on the same
+  side at Y 1701.8 to 1905.0 mm. Wheel and Clone of Wheel001 are visible below the
+  top level and are outside the measured export selection.
