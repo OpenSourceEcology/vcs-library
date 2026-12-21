@@ -1,0 +1,35 @@
+{
+  "source_sha256": "93913dabd71fee997fa6abccb826e29b3f9a3067e1abd628b11ba252b0713f7a",
+  "objects": [
+    {
+      "source_object": "Part__Mirroring001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket006",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket009",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket003",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

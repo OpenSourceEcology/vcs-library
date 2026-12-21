@@ -1,6 +1,6 @@
 {
-  "source_wiki": "nimo-blk-ose:wiki.opensourceecology.org",
-  "fetched_at": "2026-12-21T01:47:56Z",
+  "source_wiki": "wiki.opensourceecology.org",
+  "fetched_at": "2026-12-21T02:12:56Z",
   "rightsinfo": {
     "batchcomplete": "",
     "query": {
@@ -1321,58 +1321,6 @@
       "status": "downloaded",
       "sha256": "8ad3c1ffbc6a29b09c6e9a2832c75c80e2817a14953938f2fc08f8c9131b127a",
       "bytes": 312640
-    },
-    {
-      "requested_title": "File:Universal_Axis_Motor_Side.fcstd",
-      "local_filename": "axis-2007-motor-side.FCStd",
-      "page": {
-        "pageid": 52260,
-        "ns": 6,
-        "title": "File:Universal Axis Motor Side.fcstd",
-        "imagerepository": "local",
-        "imageinfo": [
-          {
-            "timestamp": "2023-07-08T04:31:02Z",
-            "user": "Alexa",
-            "size": 382789,
-            "width": 0,
-            "height": 0,
-            "url": "https://wiki.opensourceecology.org/images/0/06/Universal_Axis_Motor_Side.fcstd",
-            "descriptionurl": "https://wiki.opensourceecology.org/wiki/File:Universal_Axis_Motor_Side.fcstd",
-            "descriptionshorturl": "https://wiki.opensourceecology.org/index.php?curid=52260",
-            "sha1": "bda1c0eff00c587798635123d338f403e623ad06",
-            "extmetadata": {
-              "DateTime": {
-                "value": "2023-07-08T04:31:02Z",
-                "source": "mediawiki-metadata",
-                "hidden": ""
-              },
-              "ObjectName": {
-                "value": "Universal Axis Motor Side",
-                "source": "mediawiki-metadata",
-                "hidden": ""
-              }
-            }
-          }
-        ],
-        "revisions": [
-          {
-            "revid": 285438,
-            "parentid": 0,
-            "timestamp": "2023-07-08T04:31:02Z",
-            "slots": {
-              "main": {
-                "contentmodel": "wikitext",
-                "contentformat": "text/x-wiki",
-                "*": ""
-              }
-            }
-          }
-        ]
-      },
-      "status": "downloaded",
-      "sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
-      "bytes": 382789
     },
     {
       "requested_title": "File:Newzbase.fcstd",

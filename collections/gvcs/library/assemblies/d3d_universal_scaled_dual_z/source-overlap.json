@@ -1,0 +1,95 @@
+{
+  "source_sha256": "05216a5fce7a574871a0d53034a0c0c4363a199ba7d4629590f6289117f2e470",
+  "objects": [
+    {
+      "source_object": "Compound010",
+      "solid_count": 16,
+      "intersecting_pairs": 11,
+      "max_common_volume_mm3": 29456.713926958008
+    },
+    {
+      "source_object": "Compound009",
+      "solid_count": 6,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 1941.671176056769
+    },
+    {
+      "source_object": "Fillet002",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Fillet003",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound",
+      "solid_count": 3,
+      "intersecting_pairs": 1,
+      "max_common_volume_mm3": 63179.45971415188
+    },
+    {
+      "source_object": "Pad",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pocket",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound011",
+      "solid_count": 4,
+      "intersecting_pairs": 2,
+      "max_common_volume_mm3": 27.035595578957356
+    },
+    {
+      "source_object": "Compound012",
+      "solid_count": 6,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 1941.671176056769
+    },
+    {
+      "source_object": "Fillet",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Fillet004",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound014",
+      "solid_count": 4,
+      "intersecting_pairs": 3,
+      "max_common_volume_mm3": 1378.791181153392
+    },
+    {
+      "source_object": "Compound015",
+      "solid_count": 4,
+      "intersecting_pairs": 3,
+      "max_common_volume_mm3": 1378.7911811533895
+    },
+    {
+      "source_object": "Box001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad004",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

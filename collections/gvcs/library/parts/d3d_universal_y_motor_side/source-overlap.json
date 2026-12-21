@@ -1,0 +1,11 @@
+{
+  "source_sha256": "ea79024bedb8547a80739004c6fbf87243a67058e64a22cb3a5e66db577152b3",
+  "objects": [
+    {
+      "source_object": "Fillet001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

@@ -11,7 +11,7 @@ description: The track unit breakdown lists this as the independent idler module
 provenance:
   author: Original CAD author unspecified; wiki upload by Marcin
   source: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 298065
   source_timestamp: '2024-07-01T01:38:02Z'
   original_filename: ose-wiki/lifetrac-track-idler.FCStd

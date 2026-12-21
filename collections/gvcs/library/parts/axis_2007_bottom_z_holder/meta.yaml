@@ -12,7 +12,7 @@ description: The linked CAD makes this individual component available for fabric
 provenance:
   author: Original CAD author unspecified; wiki upload by Marcin
   source: https://wiki.opensourceecology.org/wiki/Universal_Axis_v20.07_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 227133
   source_timestamp: '2020-07-07T05:01:12Z'
   original_filename: ose-wiki/axis-2007-bottom-z-holder.FCStd

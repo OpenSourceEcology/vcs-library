@@ -1,0 +1,23 @@
+{
+  "source_sha256": "949e23e21cebed32a7c4f06116d2f7b2f7f9d5340498c4819f1633162b148a03",
+  "objects": [
+    {
+      "source_object": "Fillet003",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound009",
+      "solid_count": 6,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 1941.671176056769
+    },
+    {
+      "source_object": "Fillet002",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

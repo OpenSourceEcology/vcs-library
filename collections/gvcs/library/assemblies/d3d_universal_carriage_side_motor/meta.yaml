@@ -12,7 +12,7 @@ description: The linked CAD provides this unit as a separate assembly for layout
 provenance:
   author: Original CAD author unspecified; wiki upload by Marcin
   source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 225157
   source_timestamp: '2020-06-17T06:54:43Z'
   original_filename: ose-wiki/d3d-universal-carriage-side-motor.FCStd

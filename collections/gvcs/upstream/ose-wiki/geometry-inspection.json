@@ -1357,32 +1357,6 @@
     ]
   },
   {
-    "filename": "axis-2007-motor-side.FCStd",
-    "source_sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
-    "objects": [
-      {
-        "name": "Compound001",
-        "label": "Compound001",
-        "type": "Part::Feature",
-        "visible": true,
-        "parents": [],
-        "children": [],
-        "valid": true,
-        "closed": true,
-        "solids": 2,
-        "volume_mm3": 42772.97009804848,
-        "bbox_mm": [
-          -32.50000000000008,
-          -34.00000148929242,
-          -13.002998033000003,
-          10.677063120165874,
-          34.00000137091228,
-          11.00477308620909
-        ]
-      }
-    ]
-  },
-  {
     "filename": "axis-2007-top-holder.FCStd",
     "source_sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
     "objects": [

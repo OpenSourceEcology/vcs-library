@@ -358,27 +358,6 @@
    "risk": "Embedded license says “All rights reserved.” The standalone closure spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd spans 76.0 mm. Verify fit before pairing the models."
   },
   {
-   "id": "axis_2007_motor_side",
-   "layer": "part",
-   "family": "Universal Axis",
-   "variant": "v20.07",
-   "title": "Universal Axis motor side",
-   "source_file": "Universal_Axis_Motor_Side.fcstd",
-   "sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
-   "solids": 2,
-   "bbox_mm": [
-    -32.5,
-    -34.0,
-    -13.003,
-    10.677,
-    34.0,
-    11.005
-   ],
-   "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The D3D Mega v23.05 gallery links this Universal Axis motor side, saved as one object with two solids.",
-   "risk": "Embedded license says “All rights reserved.” The legacy 8 mm source differs only by filename capitalization. Select Universal_Axis_Motor_Side.fcstd by exact case and verify its planned SHA-256."
-  },
-  {
    "id": "axis_2007_bottom_z_holder",
    "layer": "part",
    "family": "Universal Axis",

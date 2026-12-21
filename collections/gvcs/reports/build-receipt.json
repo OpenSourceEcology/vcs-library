@@ -1,5 +1,5 @@
 {
-  "build_id": "28d7004885d9d0ce",
+  "build_id": "d44bd06f1be39764",
   "entries": [
     "axis_2007_belt_pinch",
     "axis_2007_bottom_z_holder",
@@ -7,7 +7,6 @@
     "axis_2007_carriage_and_closure",
     "axis_2007_carriage_closure",
     "axis_2007_idler",
-    "axis_2007_motor_side",
     "axis_2007_top_holder",
     "axis_carriage",
     "axis_idler_side",
@@ -48,9 +47,9 @@
     "soil_mixer_hopper_stand"
   ],
   "inputs": {
-    "batches_sha256": "5825d94d0ba37be3a61e2f0c6eff72d538cd3cf11daf42de5cbd6b25681e07c3",
-    "geometry_manifest_sha256": "c4fbbcccbfdab8ebfd0b77a4b2673eaaa2ab3fcf3aa48d5de534f53ee30e3008",
-    "library_tree_sha256": "2b366a7a3e92a8ac17dc0b14fca5b75297737486e1f069dd9264b28431f60566",
+    "batches_sha256": "5832bfb472a5e914e2b523be014f0169ba0cd32722676f5d525eec54170c5442",
+    "geometry_manifest_sha256": "e8202954aaca7356f617735e420b583050eaaf99f5ddf98f63327e4150ba5520",
+    "library_tree_sha256": "cd45404995bd4ef2ea834b69ee4c5e7a0642a100a2801b9c3f4ef585d55b7d1a",
     "source_files": [
       {
         "path": "axis-2007-belt-pinch.FCStd",
@@ -75,10 +74,6 @@
       {
         "path": "axis-2007-idler.FCStd",
         "sha256": "3eed21b7d0af4719866842be0e6901d62145c4ec56d803fe0e05ef4ea673e507"
-      },
-      {
-        "path": "axis-2007-motor-side.FCStd",
-        "sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97"
       },
       {
         "path": "axis-2007-top-holder.FCStd",
@@ -237,7 +232,7 @@
         "sha256": "548d57d38c904b049e9489f0c39418fd51e3d2068adfd5ad0b80eac8c1af700a"
       }
     ],
-    "source_manifest_sha256": "1821f7710ec3220db9aebb84f99b4d6147eeb48f476a6d4a4b5d9df8819b3e5c"
+    "source_manifest_sha256": "3761344343ec69cc47a32d3cc6427652134974eab6401443b456d197e2df6dfe"
   },
   "output_validation": {
     "axis_2007_belt_pinch": "passed",
@@ -246,34 +241,33 @@
     "axis_2007_carriage_and_closure": "passed",
     "axis_2007_carriage_closure": "passed",
     "axis_2007_idler": "passed",
-    "axis_2007_motor_side": "passed",
     "axis_2007_top_holder": "passed",
     "axis_carriage": "passed",
     "axis_idler_side": "passed",
     "axis_idler_spacer": "passed",
     "ceb_drawer_guide": "review_required",
-    "d3d_universal_carriage_side_motor": "passed",
+    "d3d_universal_carriage_side_motor": "review_required",
     "d3d_universal_cooling_sensor_plotter_mount": "passed",
     "d3d_universal_endstop_holder": "passed",
     "d3d_universal_gearless_extruder_main": "passed",
     "d3d_universal_gearless_extruder_tensioner": "passed",
     "d3d_universal_raised_y_idler": "passed",
     "d3d_universal_raised_y_motor_side": "passed",
-    "d3d_universal_rework_controller": "passed",
+    "d3d_universal_rework_controller": "review_required",
     "d3d_universal_rework_partial_extruder": "passed",
-    "d3d_universal_rework_y_axis": "passed",
+    "d3d_universal_rework_y_axis": "review_required",
     "d3d_universal_rework_z_axis": "review_required",
     "d3d_universal_scaled_dual_z": "review_required",
-    "d3d_universal_spool_holder_assembly": "passed",
+    "d3d_universal_spool_holder_assembly": "review_required",
     "d3d_universal_xz_motor_bracket": "passed",
     "d3d_universal_y_idler": "passed",
     "d3d_universal_y_motor_side": "passed",
     "lifetrac_dual_track_unit": "review_required",
     "lifetrac_motor_coupler": "passed",
-    "lifetrac_shaft_assembly": "passed",
+    "lifetrac_shaft_assembly": "review_required",
     "lifetrac_square_clamp": "review_required",
-    "lifetrac_track_idler": "passed",
-    "lifetrac_track_motor_drive": "passed",
+    "lifetrac_track_idler": "review_required",
+    "lifetrac_track_motor_drive": "review_required",
     "lifetrac_track_unit": "review_required",
     "lifetrac_v2012_chassis": "review_required",
     "lifetrac_v2012_frame_with_drive": "review_required",
@@ -281,15 +275,15 @@
     "power_cube_1711_engine_pump": "review_required",
     "power_cube_1711_frame": "passed",
     "soil_mixer_hammer_mill": "review_required",
-    "soil_mixer_hammer_mill_chamber": "passed",
-    "soil_mixer_hammer_mill_rotor": "passed",
-    "soil_mixer_hopper": "passed",
+    "soil_mixer_hammer_mill_chamber": "review_required",
+    "soil_mixer_hammer_mill_rotor": "review_required",
+    "soil_mixer_hopper": "review_required",
     "soil_mixer_hopper_stand": "passed"
   },
   "outputs": {
-    "assets_tree_sha256": "5f00183f84d258f64b52a1d7b58876db757db173415595e8716fe8ef963e996b",
-    "bake_report_sha256": "5d52fb177b67135beb00d7445bdf00b5cb6412baa533e96be157310ea305d9cb",
-    "catalog_sha256": "8dd177cb125c95ddccb198d36945eeba76ef62cd89b0978cce014b4de3e3c7e5"
+    "assets_tree_sha256": "7b759a0e3e8a2aa039b46eabb6d4dd8e36cdf4578c0e4a1304c842be1985dac4",
+    "bake_report_sha256": "22273aa6522fc2e6546e0496e007e6d25658a6d17cc80c8c37ccf0ede6e3b463",
+    "catalog_sha256": "c1ba9de4d4a35adac6240fbea2f58c49d30446c97e8d63ce6c604027372dc4c0"
   },
   "phases": [
     {
@@ -314,16 +308,16 @@
   ],
   "status": "passed",
   "toolchain": {
-    "batch_loader_sha256": "f64fe238d5a18b364987d0f39e1c64d548d6150b9b36f4e5a086711942e81d19",
+    "batch_loader_sha256": "860bc7c9720439f5fd07ea7df9760b9feae40fcc95ca9464bce057a9d8d195c1",
     "freecad_version": "FreeCAD 1.1.3 Revision: 20260725 (Git shallow)",
-    "freecadcmd": "/usr/local/bin/freecadcmd",
-    "install_script_sha256": "726fdb91b7f37b56592dafe53f35b0719f2bc000b882f709c809d9796a03e3bd",
+    "freecadcmd": "freecadcmd",
+    "install_script_sha256": "692db868ffcaabea468a4eaf9e37a7678fdddb41eaca69ea12de396f886c7352",
     "library_git_commit": "",
     "libtools_git_commit": "",
     "libtools_tree_sha256": "de6705e96e6514b9d8191a8ff0a9c6b79a6d9cbded83471cd373bfa71a6fd893",
-    "python_executable": "/usr/bin/python3.14",
+    "python_executable": "python",
     "python_version": "3.14.4",
-    "release_script_sha256": "80adaafd672dc74ce2fc22ee493729f2086c7b90df784caf4b24f9634ee5e849"
+    "release_script_sha256": "ddd24dcf290f876abbf1bff03298cd54861e24fe7413dee36f265d5932d6b165"
   },
   "version": 1
 }

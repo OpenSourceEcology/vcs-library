@@ -1,0 +1,71 @@
+{
+  "source_sha256": "ee0e8566699c01fb40ab743ac1d42b7865a9384be671b8f83e46584774a564df",
+  "objects": [
+    {
+      "source_object": "Compound001",
+      "solid_count": 5,
+      "intersecting_pairs": 1,
+      "max_common_volume_mm3": 266.71619218921785
+    },
+    {
+      "source_object": "Extrude001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Extrude",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound002001",
+      "solid_count": 11,
+      "intersecting_pairs": 1,
+      "max_common_volume_mm3": 66.23063989148422
+    },
+    {
+      "source_object": "Pad",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound002002",
+      "solid_count": 3,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound",
+      "solid_count": 3,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad002",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound002003",
+      "solid_count": 9,
+      "intersecting_pairs": 1,
+      "max_common_volume_mm3": 66.23064524731626
+    },
+    {
+      "source_object": "Pad001",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad003",
+      "solid_count": 2,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

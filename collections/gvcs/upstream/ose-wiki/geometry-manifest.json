@@ -11,7 +11,13 @@
         "file": "geometry/axis-2007-belt-pinch/part_001.brp",
         "sha256": "21f5f51fa4c2b3fe3e5f21f72fb2e3e57316d3448c5debe45299a208f1bceabf",
         "volume_mm3": 3174.470614013221,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -44,7 +50,13 @@
         "file": "geometry/axis-2007-bottom-z-holder/part_001.brp",
         "sha256": "06c21d69e8949d5b0eeba560f43dd12c304355c77745294f060516ce6c63ac49",
         "volume_mm3": 24786.78733680446,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -77,7 +89,13 @@
         "file": "geometry/axis-2007-carriage-and-closure/part_001.brp",
         "sha256": "40d02222f2f260a42805bbfc9b306e79b1bf57ae856b24a1228ff0d67b7c99df",
         "volume_mm3": 98.82696420052955,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Mirroring001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -87,7 +105,13 @@
         "file": "geometry/axis-2007-carriage-and-closure/part_002.brp",
         "sha256": "71a276aafd57098527fd60c112ec3f91809f948276c7c6b15f49e7865080c772",
         "volume_mm3": 24235.381439807818,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -97,7 +121,13 @@
         "file": "geometry/axis-2007-carriage-and-closure/part_003.brp",
         "sha256": "b7e638325d4c9dac1bbe5baa8244a283428a9bf02dbfe38db93e81d568c32429",
         "volume_mm3": 24191.45590633935,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -107,7 +137,13 @@
         "file": "geometry/axis-2007-carriage-and-closure/part_004.brp",
         "sha256": "1097a85b2764229fca0e044e005c19cbb90ee8c616076d7277dc59b3f0b53636",
         "volume_mm3": 2904.946469644748,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -117,7 +153,13 @@
         "file": "geometry/axis-2007-carriage-and-closure/part_005.brp",
         "sha256": "a9154881452fef60883106ac00e6d4206a0450f05b7a16edae036f8c770f2462",
         "volume_mm3": 2818.501373430881,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -150,7 +192,13 @@
         "file": "geometry/axis-2007-carriage-closure/part_001.brp",
         "sha256": "3c61fbf5cf97e297ccab11125a305ba35b4224ca725e5fc119e0f76e01e37214",
         "volume_mm3": 1883.8740129489856,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 8.834835345459144
+        }
       },
       {
         "id": "part_002",
@@ -160,7 +208,13 @@
         "file": "geometry/axis-2007-carriage-closure/part_002.brp",
         "sha256": "e26567e6d91e042d59b627e207c43bc141114bdee8bc3444b94280341ac86b7c",
         "volume_mm3": 1964.3377523448894,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 8.834835345459144
+        }
       }
     ],
     "License": "All rights reserved",
@@ -193,7 +247,13 @@
         "file": "geometry/axis-2007-carriage/part_001.brp",
         "sha256": "8246152d5cc463b6a359c1e6cb31d7ffb6fec320669fefeb81b719d0b4eeefba",
         "volume_mm3": 23699.01732864634,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -203,7 +263,13 @@
         "file": "geometry/axis-2007-carriage/part_002.brp",
         "sha256": "39d0d1aba25c9f01483494f685a46c61c5318243fd28db21105a0ced289d79fb",
         "volume_mm3": 23694.623134728066,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -236,7 +302,13 @@
         "file": "geometry/axis-2007-idler/part_001.brp",
         "sha256": "88ca5f85babec4624a95025fa2c416da8ebcdd9fae61a5d1ad4665d2fb52e34b",
         "volume_mm3": 24306.67266380007,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -258,39 +330,6 @@
     ]
   },
   {
-    "source_file": "axis-2007-motor-side.FCStd",
-    "source_sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
-    "parts": [
-      {
-        "id": "part_001",
-        "label": "Compound001",
-        "source_object": "Compound001",
-        "source_object_attribution": "source_object",
-        "file": "geometry/axis-2007-motor-side/part_001.brp",
-        "sha256": "10d7a6a9c12ae8f6ed8fb5e3f2869ffe57773c7aa7d9615007f87c15820f618c",
-        "volume_mm3": 42772.97009804849,
-        "solid_count": 2
-      }
-    ],
-    "License": "All rights reserved",
-    "LicenseURL": "http://en.wikipedia.org/wiki/All_rights_reserved",
-    "CreatedBy": "",
-    "LastModifiedBy": "",
-    "source_bbox_mm": [
-      -32.50000000000008,
-      -34.00000148929242,
-      -13.002998033000003,
-      10.677063120165874,
-      34.00000137091228,
-      11.00477308620909
-    ],
-    "bounds_mm": [
-      43.177063120165954,
-      68.0000028602047,
-      24.007771119209092
-    ]
-  },
-  {
     "source_file": "axis-2007-top-holder.FCStd",
     "source_sha256": "3bcbbef056bac1d3b87b0c9263ee1aaf900329e6a826356157686407df15bc73",
     "parts": [
@@ -302,7 +341,13 @@
         "file": "geometry/axis-2007-top-holder/part_001.brp",
         "sha256": "9148ff57a75bf25dbb5b3d5fee2f831a78f44d1b6345bbaabba0f4fb8017fc0b",
         "volume_mm3": 32566.427776991197,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -335,7 +380,13 @@
         "file": "geometry/axis-carriage/part_001.brp",
         "sha256": "82d1a857908eda20f85e691db535cb74e05cb365716a9af52073c50523c547ad",
         "volume_mm3": 26543.91741898485,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.04115104760231894
+        }
       }
     ],
     "License": "All rights reserved",
@@ -368,7 +419,13 @@
         "file": "geometry/axis-idler-side/part_001.brp",
         "sha256": "a337656ae6bf9aebdc60791d4e4028f00a9a5c0683cfde2381acdf4dc404da95",
         "volume_mm3": 86435.76112004815,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -401,7 +458,13 @@
         "file": "geometry/axis-idler-spacer/part_001.brp",
         "sha256": "f5f2068f9d4e7c0fdc0c77cbb64870283502f3a6aeb5bf4434af65994c86ddf6",
         "volume_mm3": 184.50962387668,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -434,7 +497,13 @@
         "file": "geometry/ceb-drawer-guide/part_001.brp",
         "sha256": "2f3799e15c49a2a276128d23dc00d88f7268d8e6285d41a6f185f5a9c57573d1",
         "volume_mm3": 1605352.2000309252,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -444,7 +513,13 @@
         "file": "geometry/ceb-drawer-guide/part_002.brp",
         "sha256": "c4c9f6b54a8c9121a05432a5b5a1683dd9b15d1e5780b8126cb6be24e6188920",
         "volume_mm3": 96683.67760000007,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -454,7 +529,13 @@
         "file": "geometry/ceb-drawer-guide/part_003.brp",
         "sha256": "8ae3548f6adad0de88b9cd190580061a2c8cb04e100af2bcd1b6d1dd4a0d869e",
         "volume_mm3": 981322.1932027612,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -464,7 +545,13 @@
         "file": "geometry/ceb-drawer-guide/part_004.brp",
         "sha256": "1022a6b0798f7193d3a6c79a160b36e2f050f31601108c33c8cf0fab2a558cb8",
         "volume_mm3": 981322.1932027609,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -474,7 +561,13 @@
         "file": "geometry/ceb-drawer-guide/part_005.brp",
         "sha256": "92420076a6eaa36cb68d78f4dc88cdc0b1f024ae40f4af2cab1102f56d3c96e2",
         "volume_mm3": 356418.6420000001,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -484,7 +577,13 @@
         "file": "geometry/ceb-drawer-guide/part_006.brp",
         "sha256": "cd4194f02a04b652090f68c0abc3977278ba451e90ae4a657623fa3af88e3413",
         "volume_mm3": 236588.2364999774,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature005",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -494,7 +593,13 @@
         "file": "geometry/ceb-drawer-guide/part_007.brp",
         "sha256": "2a82b4f8ae7c8d44bb3565a46e13299f5d6676eee6c92d5fc4aad8ef5fd6f2f7",
         "volume_mm3": 313154.84515019023,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -504,7 +609,13 @@
         "file": "geometry/ceb-drawer-guide/part_008.brp",
         "sha256": "e7e94958d6f9d2ab43509d57ea69bc60fd6bace823e550d732a241a16750656c",
         "volume_mm3": 1412863.4717446992,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature007",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_009",
@@ -514,7 +625,13 @@
         "file": "geometry/ceb-drawer-guide/part_009.brp",
         "sha256": "1ed32b0e4b57e021b245dadb37f859db179cd126cd91bdd49f26d16c0ae58587",
         "volume_mm3": 513098.30289240374,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature008",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_010",
@@ -524,7 +641,13 @@
         "file": "geometry/ceb-drawer-guide/part_010.brp",
         "sha256": "309b1f660dfa2931acf4cc94cf919482ef4ed431f76f1cf5293e4ed2cf36eafd",
         "volume_mm3": 1412863.4717446987,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -534,7 +657,13 @@
         "file": "geometry/ceb-drawer-guide/part_011.brp",
         "sha256": "04d8d4df0bbc9cec39450d2a13104e0910bae838c30686faa1c3026633f62b8f",
         "volume_mm3": 513098.3028924038,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature010",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_012",
@@ -544,7 +673,13 @@
         "file": "geometry/ceb-drawer-guide/part_012.brp",
         "sha256": "543e0c6e3b761cbfd59a747556f810a2f9209c7198a9298d1107a1e136732595",
         "volume_mm3": 2322293.153344052,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature011",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_013",
@@ -554,7 +689,13 @@
         "file": "geometry/ceb-drawer-guide/part_013.brp",
         "sha256": "281f37448d677afe876262aeeaadbb98c8a600366d588b0fa12e0179530d7716",
         "volume_mm3": 698306.5690240471,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_014",
@@ -564,7 +705,13 @@
         "file": "geometry/ceb-drawer-guide/part_014.brp",
         "sha256": "f22dfe2b688bf709eefe543a6353a0f50d218d5fc3a1195836de0deaf6476b9a",
         "volume_mm3": 513098.3028924038,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature013",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_015",
@@ -574,7 +721,13 @@
         "file": "geometry/ceb-drawer-guide/part_015.brp",
         "sha256": "5d0db4ca1afc54c61a5ca9d41ebe91ede735867cd66d0daa09e2ea277d9ecd6f",
         "volume_mm3": 802360.2896502041,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature014",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_016",
@@ -584,7 +737,13 @@
         "file": "geometry/ceb-drawer-guide/part_016.brp",
         "sha256": "6c4cb5a5036d41e531320851320a3d3f285f084f020d8ff1001dcb0bd3f5e398",
         "volume_mm3": 259352.26319380698,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature015",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_017",
@@ -594,7 +753,13 @@
         "file": "geometry/ceb-drawer-guide/part_017.brp",
         "sha256": "a4c605ba481db5a8ec5350d84fa133da299997f54f7744ce9b6518eade426b0e",
         "volume_mm3": 36047.61186757101,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature016",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_018",
@@ -604,7 +769,13 @@
         "file": "geometry/ceb-drawer-guide/part_018.brp",
         "sha256": "827aeb5e60f89d251e74b433872721574221ab0d143729f346aef574dc65f021",
         "volume_mm3": 6363.330841593417,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature017",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_019",
@@ -614,7 +785,13 @@
         "file": "geometry/ceb-drawer-guide/part_019.brp",
         "sha256": "29abfc0d5718b0c1c58ab96a4113df18500a8571c4f3f3972acff919f9e0f5b2",
         "volume_mm3": 6867321.343428646,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature018",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_020",
@@ -624,7 +801,13 @@
         "file": "geometry/ceb-drawer-guide/part_020.brp",
         "sha256": "ae92d82fc2b1aca07888ff5b4d51ae6bdb4ef92d2e0df3c931ea42790791860d",
         "volume_mm3": 301908.23630330514,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature019",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_021",
@@ -634,7 +817,13 @@
         "file": "geometry/ceb-drawer-guide/part_021.brp",
         "sha256": "572cadbd787e97ea813fedb50a2b1b59326d066d72bcf268e0c3672a00b426c8",
         "volume_mm3": 2322293.153344052,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature020",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_022",
@@ -644,7 +833,13 @@
         "file": "geometry/ceb-drawer-guide/part_022.brp",
         "sha256": "12880e3a62d384f1afedea1c4c91c2baf84e81639511ac0b22b652b370c3aa65",
         "volume_mm3": 698306.5690240475,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature021",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_023",
@@ -654,7 +849,13 @@
         "file": "geometry/ceb-drawer-guide/part_023.brp",
         "sha256": "96116c4c5df7081fd9b879c7e8b26bac7bd08d6920cf81650fba3e2445801d0c",
         "volume_mm3": 513098.30289240344,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature022",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_024",
@@ -664,7 +865,13 @@
         "file": "geometry/ceb-drawer-guide/part_024.brp",
         "sha256": "11d3f8285c393755d515777526c3d92822e2095840f8b3ef107e0a0642a5dddd",
         "volume_mm3": 42940.31220627548,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature023",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_025",
@@ -674,7 +881,13 @@
         "file": "geometry/ceb-drawer-guide/part_025.brp",
         "sha256": "3ee720baa841f07b312a18e675327946ebe3bce8965396214e4513db49a97879",
         "volume_mm3": 442450.7279999959,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature024",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_026",
@@ -684,7 +897,13 @@
         "file": "geometry/ceb-drawer-guide/part_026.brp",
         "sha256": "31e2dfa85e2f21069e8c2532f99652d52853f0d4138e9a551e21f395de225c8b",
         "volume_mm3": 42940.312206275485,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature025",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_027",
@@ -694,7 +913,13 @@
         "file": "geometry/ceb-drawer-guide/part_027.brp",
         "sha256": "4d92708def3373ea81b0371591aca52966ab6649a32f8bb81a3ec2dc4d5e31b7",
         "volume_mm3": 58993.430399999976,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature026",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_028",
@@ -704,7 +929,13 @@
         "file": "geometry/ceb-drawer-guide/part_028.brp",
         "sha256": "5db40c668ec7ff827978c6817405d9b4fe9a6d76a38f687bfaddd1822f7d0adb",
         "volume_mm3": 58993.4304,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature027",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_029",
@@ -714,7 +945,13 @@
         "file": "geometry/ceb-drawer-guide/part_029.brp",
         "sha256": "f3d4cf06c8995fb201b62216f172302e2fd99cab59026a02bda2b9001d5b90f1",
         "volume_mm3": 42940.31220627551,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature028",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_030",
@@ -724,7 +961,13 @@
         "file": "geometry/ceb-drawer-guide/part_030.brp",
         "sha256": "718bdf688df5c8bdea5dadb2f7f793617159392ca1878fd0aa8415e0ceabbed4",
         "volume_mm3": 442450.7279999959,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature029",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_031",
@@ -734,7 +977,13 @@
         "file": "geometry/ceb-drawer-guide/part_031.brp",
         "sha256": "89bf9d3a190d09259474593a4de082e4b214c6c675ab3e16ecdc61f5a9953b0f",
         "volume_mm3": 42940.312206275485,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature030",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_032",
@@ -744,7 +993,13 @@
         "file": "geometry/ceb-drawer-guide/part_032.brp",
         "sha256": "6775cc525acd6354f07adab095d47f5f92bd4d8dd98e0c62bffcf562dc3e6048",
         "volume_mm3": 58993.43040000003,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature031",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_033",
@@ -754,7 +1009,13 @@
         "file": "geometry/ceb-drawer-guide/part_033.brp",
         "sha256": "323fd234ebc6bc15af69abdab9b73d628a40f73dc7cbd29f6ed31f7c51bfcbd8",
         "volume_mm3": 58993.43039999997,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature032",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_034",
@@ -764,7 +1025,13 @@
         "file": "geometry/ceb-drawer-guide/part_034.brp",
         "sha256": "411b12b554e3dc6f43d75aa2de725ad7ffc9aaf07b2273aff0f25230faa56823",
         "volume_mm3": 1165000.756611723,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature033",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_035",
@@ -774,7 +1041,13 @@
         "file": "geometry/ceb-drawer-guide/part_035.brp",
         "sha256": "c70ca31b4440012c4361450d056565a98e5ca40c8fbe9688a090e49a03ac3479",
         "volume_mm3": 21718.74932281641,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature034",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_036",
@@ -784,7 +1057,13 @@
         "file": "geometry/ceb-drawer-guide/part_036.brp",
         "sha256": "2e39f87250c7052c796dccbc0972c37882051cdea6539d3868997ca108a0a511",
         "volume_mm3": 21718.749322816406,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature035",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_037",
@@ -794,7 +1073,13 @@
         "file": "geometry/ceb-drawer-guide/part_037.brp",
         "sha256": "40327d57673bf976ec7160aa643d887a7a414a5052e62ed90365cec96f5f9638",
         "volume_mm3": 1605352.2000309213,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature036",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_038",
@@ -804,7 +1089,13 @@
         "file": "geometry/ceb-drawer-guide/part_038.brp",
         "sha256": "155484beab5e972038f121ead849675a63d939d808d70276927571ed43066a4b",
         "volume_mm3": 96683.67760000008,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature037",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_039",
@@ -814,7 +1105,13 @@
         "file": "geometry/ceb-drawer-guide/part_039.brp",
         "sha256": "1759ad91e19c8c22083f75d8fe4f51978035b898af582d6ad9cbbe07733ba70d",
         "volume_mm3": 981322.1932027616,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature038",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_040",
@@ -824,7 +1121,13 @@
         "file": "geometry/ceb-drawer-guide/part_040.brp",
         "sha256": "2c153f57f16d2305d9e6282e4f745b1d9b9fe1df425de99114a603374d327351",
         "volume_mm3": 981322.1932027618,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature039",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_041",
@@ -834,7 +1137,13 @@
         "file": "geometry/ceb-drawer-guide/part_041.brp",
         "sha256": "3501461f9cf8e65d898e39bba3a855dab2ec19e8eb6ab313df8f8567819f29f5",
         "volume_mm3": 356418.6420000005,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature040",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_042",
@@ -844,7 +1153,13 @@
         "file": "geometry/ceb-drawer-guide/part_042.brp",
         "sha256": "94c9a87d97b6a6fd6a4463b1a76d5ba8779f8b5f73a0938293e2f15659370ad9",
         "volume_mm3": 236588.23649997736,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature041",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_043",
@@ -854,7 +1169,13 @@
         "file": "geometry/ceb-drawer-guide/part_043.brp",
         "sha256": "a3d517ab424c12e914996e7fb1d89c1be3ed297d48a04ff81e71e5efbc284f8b",
         "volume_mm3": 111869.86820419495,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature042",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_044",
@@ -864,7 +1185,13 @@
         "file": "geometry/ceb-drawer-guide/part_044.brp",
         "sha256": "263ab7c96793395fcb672a9cda468a8ad7363abaf466665d98761409dd83f4fc",
         "volume_mm3": 111869.86820419492,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature043",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_045",
@@ -874,7 +1201,13 @@
         "file": "geometry/ceb-drawer-guide/part_045.brp",
         "sha256": "21bff4570edcaf7801183717f334bf84e49344568c29404cee817c50f12ed307",
         "volume_mm3": 1105430.5015589236,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature044",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_046",
@@ -884,7 +1217,13 @@
         "file": "geometry/ceb-drawer-guide/part_046.brp",
         "sha256": "f845295467440f11c9336ab2ad6ac876856b48220563a74ff83be1bb00c708b8",
         "volume_mm3": 557399.4572309271,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature045",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_047",
@@ -894,7 +1233,13 @@
         "file": "geometry/ceb-drawer-guide/part_047.brp",
         "sha256": "fd87d51094c6e43102f305e0675ab5fcffe0912198e3a6810a8d471271903831",
         "volume_mm3": 513098.3028924038,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature046",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_048",
@@ -904,7 +1249,13 @@
         "file": "geometry/ceb-drawer-guide/part_048.brp",
         "sha256": "1ff1159fca0df7b3b522647ef4e3c105aab2af28b99db6e7bf63995c146a5f10",
         "volume_mm3": 1105430.5015589232,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature047",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_049",
@@ -914,7 +1265,13 @@
         "file": "geometry/ceb-drawer-guide/part_049.brp",
         "sha256": "b3a82b88264e574d720d12e0857189d9f79d3be47c8f976bfa05e67dee5c2a0d",
         "volume_mm3": 557399.4572309243,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature048",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_050",
@@ -924,7 +1281,13 @@
         "file": "geometry/ceb-drawer-guide/part_050.brp",
         "sha256": "53dc27a246d3d037757df0dcbb4e95801a092bedf6a9ecd5c20e26588865cc4a",
         "volume_mm3": 513098.30289240374,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature049",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_051",
@@ -934,7 +1297,13 @@
         "file": "geometry/ceb-drawer-guide/part_051.brp",
         "sha256": "02d8d616be948e4c8581197a0307bb66eda60292d51dc22e82afdbbbf7446f63",
         "volume_mm3": 33784.72116882555,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature050",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_052",
@@ -944,7 +1313,13 @@
         "file": "geometry/ceb-drawer-guide/part_052.brp",
         "sha256": "839a17c2b38e111fec45d7181c5ff2b2a75f37207f0dc8ac41e980135c1ff573",
         "volume_mm3": 33784.721168825505,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature051",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_053",
@@ -954,7 +1329,13 @@
         "file": "geometry/ceb-drawer-guide/part_053.brp",
         "sha256": "34d28591e361071150d828ad1ce7a9e699c699a43abc69820740f68419e342ee",
         "volume_mm3": 688256.6880000004,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature052",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_054",
@@ -964,7 +1345,13 @@
         "file": "geometry/ceb-drawer-guide/part_054.brp",
         "sha256": "1ce1fe11f3097103f0d8bde79034518ba1c1c592d4225508700c4d3446781763",
         "volume_mm3": 67306.6030154619,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature053",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_055",
@@ -974,7 +1361,13 @@
         "file": "geometry/ceb-drawer-guide/part_055.brp",
         "sha256": "43daa522227f5c358195fdf00643481afd64c3b9dd10da21bf31d3c1698f2b14",
         "volume_mm3": 491611.9200000001,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature054",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_056",
@@ -984,7 +1377,13 @@
         "file": "geometry/ceb-drawer-guide/part_056.brp",
         "sha256": "093c1096ea7e3a219ba7aa0ba8eed62e1ee217e4b547de1fef8e701b4ae542de",
         "volume_mm3": 874468.780901921,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature055",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_057",
@@ -994,7 +1393,13 @@
         "file": "geometry/ceb-drawer-guide/part_057.brp",
         "sha256": "dc68e339a986a8458877dbd840d47dbe19e23cfa347a64833fba2392ebc9a75c",
         "volume_mm3": 1437964.865999987,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature056",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_058",
@@ -1004,7 +1409,13 @@
         "file": "geometry/ceb-drawer-guide/part_058.brp",
         "sha256": "7bd1887c51f314955f69e727dc63ebf0e78cad97a4d38da2fc2746cd8294c5dc",
         "volume_mm3": 589934.3039990322,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature057",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_059",
@@ -1014,7 +1425,13 @@
         "file": "geometry/ceb-drawer-guide/part_059.brp",
         "sha256": "dc2f837b2696045a1f2e4bba93b9155af4cf4693358fee2f2e7135c335edffc4",
         "volume_mm3": 532579.5800002253,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature058",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_060",
@@ -1024,7 +1441,13 @@
         "file": "geometry/ceb-drawer-guide/part_060.brp",
         "sha256": "c485cb0731584b8e262a39d240b6647e72a267379e388308ec0a622ca3d0acd6",
         "volume_mm3": 67306.60301546185,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature059",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_061",
@@ -1034,7 +1457,13 @@
         "file": "geometry/ceb-drawer-guide/part_061.brp",
         "sha256": "554f39aaa0dc65638fa93fe4d2b9e36cf808a974ecbd0503805f468a343e43ce",
         "volume_mm3": 245805.95999999996,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature060",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_062",
@@ -1044,7 +1473,13 @@
         "file": "geometry/ceb-drawer-guide/part_062.brp",
         "sha256": "ac60f6fcf568436b8585e8d337606458b99772bc402e28c199fc62d4a25280e4",
         "volume_mm3": 245805.95999999967,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature061",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_063",
@@ -1054,7 +1489,13 @@
         "file": "geometry/ceb-drawer-guide/part_063.brp",
         "sha256": "f941dd29807920e99025c44a12443784e4516ca9a75cf0cf7dcddc84041f497c",
         "volume_mm3": 245805.9599999996,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature062",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_064",
@@ -1064,7 +1505,13 @@
         "file": "geometry/ceb-drawer-guide/part_064.brp",
         "sha256": "ef0f2a620c9f933f729153e564c5c8444215af976178144495035eaf62b80d61",
         "volume_mm3": 491611.9199999996,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature063",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_065",
@@ -1074,7 +1521,13 @@
         "file": "geometry/ceb-drawer-guide/part_065.brp",
         "sha256": "ee69b3342bb175b4a49897df987046cc262975ffe21dcc0c22103939aa4e5ee5",
         "volume_mm3": 264939.323408545,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature064",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_066",
@@ -1084,7 +1537,13 @@
         "file": "geometry/ceb-drawer-guide/part_066.brp",
         "sha256": "1de4b65eef0e67616faf4334aca747290ff7c75f67aa5557b6c89a7dcfedd5a8",
         "volume_mm3": 264939.3234085445,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature065",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_067",
@@ -1094,7 +1553,13 @@
         "file": "geometry/ceb-drawer-guide/part_067.brp",
         "sha256": "e864b028e2a7999b8e4525b799a86629ae934775d8ee4f974d6fc3414fdec3c1",
         "volume_mm3": 874468.7809019175,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature066",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_068",
@@ -1104,7 +1569,13 @@
         "file": "geometry/ceb-drawer-guide/part_068.brp",
         "sha256": "1ea752fe3ad74f4b90ac4370c3260e3e93e3eb0953af4c27fc31700749365f26",
         "volume_mm3": 1389999.956660254,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature067",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_069",
@@ -1114,7 +1585,13 @@
         "file": "geometry/ceb-drawer-guide/part_069.brp",
         "sha256": "d49cf460a2ea38d8c13705a68b417f201abb452f4ee3cf1f363815b36f21765d",
         "volume_mm3": 2056577.4276121885,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature068",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_070",
@@ -1124,7 +1601,13 @@
         "file": "geometry/ceb-drawer-guide/part_070.brp",
         "sha256": "6302f7659608b6adbb2e11cc13be8197202531a564bb30ca1dad6ae9cf7a26df",
         "volume_mm3": 2056577.4276121897,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Part__Feature069",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": null,
@@ -1157,7 +1640,13 @@
         "file": "geometry/d3d-universal-carriage-side-motor/part_001.brp",
         "sha256": "0780edad577bb27b69fb7a9175b361e826b08f5b863028d41af17c0bbd772499",
         "volume_mm3": 57892.05737515884,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 4,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 904.2628296903049
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1190,7 +1679,13 @@
         "file": "geometry/d3d-universal-cooling-sensor-plotter-mount/part_001.brp",
         "sha256": "c9bdc2b5b1ac6237d95a13aefa032fb66364cd0e9c4c027b26b50de0a36b75f3",
         "volume_mm3": 36070.2326644023,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1223,7 +1718,13 @@
         "file": "geometry/d3d-universal-endstop-holder/part_001.brp",
         "sha256": "3439063738fc182396304b329d1216a89c5008b6c7664279fbcb329294217d43",
         "volume_mm3": 2243.2096531111292,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1256,7 +1757,13 @@
         "file": "geometry/d3d-universal-gearless-extruder-main/part_001.brp",
         "sha256": "3aa730942239e01ce68f4b78e886e2a72baec84be03866a2c350316d97ab701f",
         "volume_mm3": 49187.63288556179,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1289,7 +1796,13 @@
         "file": "geometry/d3d-universal-gearless-extruder-tensioner/part_001.brp",
         "sha256": "f742481d229b4e5b4f4ab24fa0a0d437bcb462962f82b122368a64720400318c",
         "volume_mm3": 8003.5538629406465,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1322,7 +1835,13 @@
         "file": "geometry/d3d-universal-raised-y-idler/part_001.brp",
         "sha256": "7a20c78cb78c840f2241a02f780f279503cbfa5ba9df5e16b4975e3f8810bef9",
         "volume_mm3": 26545.188204947197,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket020",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1355,7 +1874,13 @@
         "file": "geometry/d3d-universal-raised-y-motor-side/part_001.brp",
         "sha256": "b3dc635ba8a1bc1ab2033c0dae70b03400afed3e0d2b6372a233723db89a643f",
         "volume_mm3": 59017.066079330354,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1388,7 +1913,13 @@
         "file": "geometry/d3d-universal-rework-controller/part_001.brp",
         "sha256": "40a928060c1311a9b9a93b1ccc25963eefba5a79444bd22344e7bd0b37b69068",
         "volume_mm3": 195231.7472147905,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 3,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 63179.45971415188
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1421,7 +1952,13 @@
         "file": "geometry/d3d-universal-rework-partial-extruder/part_001.brp",
         "sha256": "c10156173408b576c8d97961ff6b6137c869e925b445bfe952eb210b0eb19a04",
         "volume_mm3": 28481.646735572453,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -1431,7 +1968,13 @@
         "file": "geometry/d3d-universal-rework-partial-extruder/part_002.brp",
         "sha256": "dc638bbddadcb581b04bac74edeb3d77ebdaa67d5b698d82985e59c004f436df",
         "volume_mm3": 49198.535533638475,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1464,7 +2007,13 @@
         "file": "geometry/d3d-universal-rework-y-axis/part_001.brp",
         "sha256": "f427f69a828234f67d520065c699086595d35d9e04377b6eea9d4ad292ff5530",
         "volume_mm3": 258813.62883707657,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 4,
+          "intersecting_pairs": 3,
+          "max_common_volume_mm3": 1378.7911811534066
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1497,7 +2046,13 @@
         "file": "geometry/d3d-universal-rework-z-axis/part_001.brp",
         "sha256": "d95e0ee811a1f8c8bedbda6e6aebc96cb0b3ed8353fbc2f0d3139966b71f343f",
         "volume_mm3": 48151.26384660232,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -1507,7 +2062,13 @@
         "file": "geometry/d3d-universal-rework-z-axis/part_002.brp",
         "sha256": "6293be702c8da620374b78b19b2ad1c7c6b700c25ecd797939251ae279db2365",
         "volume_mm3": 305444.26950971154,
-        "solid_count": 6
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "Compound009",
+          "solid_count": 6,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 1941.671176056769
+        }
       },
       {
         "id": "part_003",
@@ -1517,7 +2078,13 @@
         "file": "geometry/d3d-universal-rework-z-axis/part_003.brp",
         "sha256": "7c78eb9b5ea5e3c7f14a8e74560d4eecbcaac58c43606e41292ffa454f5cdf15",
         "volume_mm3": 48151.263846602305,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1550,7 +2117,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_001.brp",
         "sha256": "4d2b7fe60976e5df75c68837cb7669076668d6c117344587745478ecf65b4816",
         "volume_mm3": 265933.69036437036,
-        "solid_count": 16
+        "solid_count": 16,
+        "source_object_overlap": {
+          "source_object": "Compound010",
+          "solid_count": 16,
+          "intersecting_pairs": 11,
+          "max_common_volume_mm3": 29456.713926958008
+        }
       },
       {
         "id": "part_002",
@@ -1560,7 +2133,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_002.brp",
         "sha256": "f7fb6fb2b2aba157ddb8302aa011d923431fd08249d8ddc17ab7c2e29606860e",
         "volume_mm3": 305444.26950971154,
-        "solid_count": 6
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "Compound009",
+          "solid_count": 6,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 1941.671176056769
+        }
       },
       {
         "id": "part_003",
@@ -1570,7 +2149,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_003.brp",
         "sha256": "78b080f0d907049367eea46114688d816e5286a82fde79eb17b7cf8011c2599b",
         "volume_mm3": 48151.26384660227,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -1580,7 +2165,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_004.brp",
         "sha256": "66f02481d6436d8b73b1c7e88c873ca597529e15d561ff0fb3094aa9e4e44c59",
         "volume_mm3": 48151.26384660232,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -1590,7 +2181,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_005.brp",
         "sha256": "54d97d216e9598d00963a06df778812e53dd06619076c078228d3497842f55dd",
         "volume_mm3": 195231.74721479008,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 3,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 63179.45971415188
+        }
       },
       {
         "id": "part_006",
@@ -1600,7 +2197,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_006.brp",
         "sha256": "bb1de4709deacce161eed0cdb33a8c52541ff4b8a039808784d4b1297c08e9e7",
         "volume_mm3": 8991067.559759997,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -1610,7 +2213,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_007.brp",
         "sha256": "ad14b95b556f9b607fffab70b01d3aa9ecfcbc08d514f77cedc5b7ac4cb266f6",
         "volume_mm3": 855317.2471276242,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -1620,7 +2229,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_008.brp",
         "sha256": "651cf4d34ca25ff9c67a31bc666d03fc577231b97449202490a7de7a966b027d",
         "volume_mm3": 40485.947319947285,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound011",
+          "solid_count": 4,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 27.035595578957356
+        }
       },
       {
         "id": "part_009",
@@ -1630,7 +2245,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_009.brp",
         "sha256": "7e018fdad2f03437a8729596cc2fc9da9b6ed14d683d97bb2ab8d8d28fc3bfec",
         "volume_mm3": 305444.26950971165,
-        "solid_count": 6
+        "solid_count": 6,
+        "source_object_overlap": {
+          "source_object": "Compound012",
+          "solid_count": 6,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 1941.671176056769
+        }
       },
       {
         "id": "part_010",
@@ -1640,7 +2261,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_010.brp",
         "sha256": "f0684dfd18ecd924dee3a99449f9d60506f759d93f0aaf85f1e889ebca54782e",
         "volume_mm3": 48151.2638466023,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -1650,7 +2277,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_011.brp",
         "sha256": "96fc1f75b0f66f49319a92b1f201a3becbce95243db175339dc806de35a932b2",
         "volume_mm3": 48151.26384660233,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_012",
@@ -1660,7 +2293,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_012.brp",
         "sha256": "5447e1262bc370d769465f580b5ac23dd3b7dbf8b6d88d72795a98c742d0bdc9",
         "volume_mm3": 258813.6288370765,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound014",
+          "solid_count": 4,
+          "intersecting_pairs": 3,
+          "max_common_volume_mm3": 1378.791181153392
+        }
       },
       {
         "id": "part_013",
@@ -1670,7 +2309,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_013.brp",
         "sha256": "da759c026abb0a2ebc3e29fad6c32cc58556f3eb1a06a99f52ecb2af106d386a",
         "volume_mm3": 258813.62883707637,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound015",
+          "solid_count": 4,
+          "intersecting_pairs": 3,
+          "max_common_volume_mm3": 1378.7911811533895
+        }
       },
       {
         "id": "part_014",
@@ -1680,7 +2325,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_014.brp",
         "sha256": "a6fa793199cfabf72a50be1e00bcb5fc21f9e1e13f8479e50990b94da292f538",
         "volume_mm3": 270000.0,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Box001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_015",
@@ -1690,7 +2341,13 @@
         "file": "geometry/d3d-universal-scaled-dual-z/part_015.brp",
         "sha256": "1f9d9e1377c4150998c4576fbffe6e9616f0aeb86dd2f7c194ba4d706477e188",
         "volume_mm3": 233429.5011588547,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1723,7 +2380,13 @@
         "file": "geometry/d3d-universal-spool-holder-assembly/part_001.brp",
         "sha256": "59633bfcbb19fe90b013fe79ee78e0a22012b90bf00c5ffba4a3e33e45910464",
         "volume_mm3": 40485.94731994726,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 4,
+          "intersecting_pairs": 2,
+          "max_common_volume_mm3": 27.035595578924926
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1756,7 +2419,13 @@
         "file": "geometry/d3d-universal-xz-motor-bracket/part_001.brp",
         "sha256": "be257062bba8e643843e13b9c3d5a4fcac9f32b23ab987954fa151628c1d9e19",
         "volume_mm3": 48151.26384660231,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1789,7 +2458,13 @@
         "file": "geometry/d3d-universal-y-idler/part_001.brp",
         "sha256": "6d7b354a6f94294f9d7aefae0beb43cf75b8453a8acceed24f3cc34c660ce999",
         "volume_mm3": 17355.9919043568,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1822,7 +2497,13 @@
         "file": "geometry/d3d-universal-y-motor-side/part_001.brp",
         "sha256": "e49a818fd13a555d841a350e0ab4c9965ef0f2a86f7a73d11a4ed02825692dfa",
         "volume_mm3": 38536.2972700525,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Fillet001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1855,7 +2536,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_001.brp",
         "sha256": "c94343ff017eb37660cce68628eb9766b4a801e0c12380537e171ed2035fb420",
         "volume_mm3": 1565755.3220917108,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 5,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 266.71619218921785
+        }
       },
       {
         "id": "part_002",
@@ -1865,7 +2552,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_002.brp",
         "sha256": "1f226994d25ed0b0bc3bcfdfc5aac8f2cd1152f499cbdaa17b86e6f8d7d95536",
         "volume_mm3": 4874513.944446642,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Extrude001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -1875,7 +2568,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_003.brp",
         "sha256": "3de8446e4b75446e7274c9723536a8a348e32a43ad20ea78e8cd1ceb25636011",
         "volume_mm3": 4874513.944446644,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Extrude",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -1885,7 +2584,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_004.brp",
         "sha256": "5dd366ed6b8cf0d3d7d9dd3ae69360550c0aabf80264c1304766d4c0e5b4d419",
         "volume_mm3": 2231832.6709562596,
-        "solid_count": 11
+        "solid_count": 11,
+        "source_object_overlap": {
+          "source_object": "Compound002001",
+          "solid_count": 11,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 66.23063989148422
+        }
       },
       {
         "id": "part_005",
@@ -1895,7 +2600,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_005.brp",
         "sha256": "861d75b73b476fe3f299595284029cebb6c180357b0429a9330dd78927411bc5",
         "volume_mm3": 1292119.9963999998,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -1905,7 +2616,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_006.brp",
         "sha256": "da312c0afccf14680abb4a4463cb42018f352b13c04793ecf0a0fc2c7acb5f27",
         "volume_mm3": 1495147.639931296,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound002002",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -1915,7 +2632,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_007.brp",
         "sha256": "d4d87cb2253abea9e4e040e6475dd61042973a9bb72151a94cc1f7cfd8182af3",
         "volume_mm3": 1495147.6399312955,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -1925,7 +2648,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_008.brp",
         "sha256": "95c3db31047e2986d7777428775e301d6c7ceaf91d135acb96e21f21cdc5aee8",
         "volume_mm3": 2779999.9133205116,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_009",
@@ -1935,7 +2664,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_009.brp",
         "sha256": "06da3101c43ce8efce63958958932ed37131d474817d6822c898821ecbb9ddd3",
         "volume_mm3": 1648454.164242407,
-        "solid_count": 9
+        "solid_count": 9,
+        "source_object_overlap": {
+          "source_object": "Compound002003",
+          "solid_count": 9,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 66.23064524731626
+        }
       },
       {
         "id": "part_010",
@@ -1945,7 +2680,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_010.brp",
         "sha256": "505a6c0f42be707e01cfd6f834733c9267bcc48b139870db6c59b5c28bce6c6d",
         "volume_mm3": 270488.42121210875,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -1955,7 +2696,13 @@
         "file": "geometry/lifetrac-dual-track-unit/part_011.brp",
         "sha256": "a1f26a54c5aeefa9cc6994b4086681251e8e02b551e44651562f759069fdfbdd",
         "volume_mm3": 1989287.9411159493,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Pad003",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -1988,7 +2735,13 @@
         "file": "geometry/lifetrac-motor-coupler/part_001.brp",
         "sha256": "e9a03036650d9593fb71ce22573f29ef4f9ee5c0e16fb8453b438d73f2106a64",
         "volume_mm3": 74673.83931569385,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Clone",
+          "solid_count": 4,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2021,7 +2774,13 @@
         "file": "geometry/lifetrac-shaft-assembly/part_001.brp",
         "sha256": "04ad990454c9e951028e68dcd43292bfdff0422bed286e87b40f4bd319c22830",
         "volume_mm3": 8452980.731921816,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 5,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 57916.66486084396
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2054,7 +2813,13 @@
         "file": "geometry/lifetrac-square-clamp/part_001.brp",
         "sha256": "4960cf2ffaee86fda98932ab12982449241ea36446180ad5ce017ea54d657e79",
         "volume_mm3": 1621666.6161036321,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -2064,7 +2829,13 @@
         "file": "geometry/lifetrac-square-clamp/part_002.brp",
         "sha256": "b890db21c928a39739082abc1b68c404127c807a32b242c795aaf5f5c5dc2cd6",
         "volume_mm3": 1376513.376,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2074,7 +2845,13 @@
         "file": "geometry/lifetrac-square-clamp/part_003.brp",
         "sha256": "f6d91b856a759a709d050371756ee2476b3b154952dac16bf1cc34f195e9cb7e",
         "volume_mm3": 609137.3925306747,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -2084,7 +2861,13 @@
         "file": "geometry/lifetrac-square-clamp/part_004.brp",
         "sha256": "73d9db8f13a3207989f9634b26aaccb1ecf63e8651d2c47f23bd573e93af1049",
         "volume_mm3": 3193826.953488025,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2117,7 +2900,13 @@
         "file": "geometry/lifetrac-track-idler/part_001.brp",
         "sha256": "25e1350e58940c3e666b2b871db8e4129416c176dddfb8f2902a8b3c24af13b8",
         "volume_mm3": 1648454.16424241,
-        "solid_count": 9
+        "solid_count": 9,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 9,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 66.23064524712004
+        }
       }
     ],
     "License": "CreativeCommons Attribution-ShareAlike",
@@ -2150,7 +2939,13 @@
         "file": "geometry/lifetrac-track-motor-drive/part_001.brp",
         "sha256": "09d1c62024b47ca869da0464949154d8d38bfe68e10fc5bd851f26afdcdac369",
         "volume_mm3": 1565755.3220917108,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 5,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 266.71619218921546
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2183,7 +2978,13 @@
         "file": "geometry/lifetrac-track-unit/part_001.brp",
         "sha256": "a3c8786e8465e8799e7372ec9daf863d9754b5bf7d5133115636174d78139a71",
         "volume_mm3": 1565755.3220917108,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 5,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 266.71619218921785
+        }
       },
       {
         "id": "part_002",
@@ -2193,7 +2994,13 @@
         "file": "geometry/lifetrac-track-unit/part_002.brp",
         "sha256": "e2d3cfe4bfe7f41fbb81232132938b182443895b86085c2d632f368998a1e08f",
         "volume_mm3": 4874513.944446646,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Extrude001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2203,7 +3010,13 @@
         "file": "geometry/lifetrac-track-unit/part_003.brp",
         "sha256": "1419d6fc634bbea891f7625804fd3924cead0d5b433bc408b888bd251e78352c",
         "volume_mm3": 4874513.944446644,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Extrude",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -2213,7 +3026,13 @@
         "file": "geometry/lifetrac-track-unit/part_004.brp",
         "sha256": "3d08ed74113bc75ff27af5cf15986034e9d730030115b7bc534bf22f2610b705",
         "volume_mm3": 2231832.670956261,
-        "solid_count": 11
+        "solid_count": 11,
+        "source_object_overlap": {
+          "source_object": "Compound002001",
+          "solid_count": 11,
+          "intersecting_pairs": 1,
+          "max_common_volume_mm3": 66.23063989144907
+        }
       },
       {
         "id": "part_005",
@@ -2223,7 +3042,13 @@
         "file": "geometry/lifetrac-track-unit/part_005.brp",
         "sha256": "abd942749a4ceb50b5da6969b0b3f44df15ecef0a8cd61d9e48893ff57e99346",
         "volume_mm3": 1292119.9963999998,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -2233,7 +3058,13 @@
         "file": "geometry/lifetrac-track-unit/part_006.brp",
         "sha256": "341d61112064a0a155f41f1d07f9f027c91337fcc27e79efb2ada32752fd74de",
         "volume_mm3": 1495147.639931296,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound002002",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -2243,7 +3074,13 @@
         "file": "geometry/lifetrac-track-unit/part_007.brp",
         "sha256": "363686e8f501bf2f54f82d875cd9bf0319653d439aa16bb6abda4f7066b94eba",
         "volume_mm3": 1495147.6399312958,
-        "solid_count": 3
+        "solid_count": 3,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 3,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -2253,7 +3090,13 @@
         "file": "geometry/lifetrac-track-unit/part_008.brp",
         "sha256": "f7fd3c194561ed3dc19c11a46d574c722dea88dda126cadfef276c4dfd998fb3",
         "volume_mm3": 2779999.9133205106,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_009",
@@ -2263,7 +3106,13 @@
         "file": "geometry/lifetrac-track-unit/part_009.brp",
         "sha256": "8558afd09b3dd703029158398c0a60c3ae31e253a1073b37c642a1dad5628eda",
         "volume_mm3": 1989287.9411159505,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Pad003",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2296,7 +3145,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_001.brp",
         "sha256": "0728ad054bb0b209af2ffa27d205c19a550cf6bececb31a08f74c765cc99ddcd",
         "volume_mm3": 60828750.60499258,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -2306,7 +3161,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_002.brp",
         "sha256": "730b9caa057e645d8a1f13eb89a816fb4a6a79bb0508ace3a3670c896fabcd23",
         "volume_mm3": 60828750.6049926,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2316,7 +3177,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_003.brp",
         "sha256": "e71bd82ac1d78d2d24d4cfbdd063bc99a838b64e155f3c99afe00ef19e264320",
         "volume_mm3": 3154529.0118348715,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001001",
+          "solid_count": 5,
+          "intersecting_pairs": 3,
+          "max_common_volume_mm3": 10591.063083434057
+        }
       },
       {
         "id": "part_004",
@@ -2326,7 +3193,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_004.brp",
         "sha256": "2cff8505b87178c99ef421dac1fa08e7aedf95691509e13cfd82c535b5731c3f",
         "volume_mm3": 8452980.731921814,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 5,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 57916.66486084396
+        }
       },
       {
         "id": "part_005",
@@ -2336,7 +3209,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_005.brp",
         "sha256": "42e11a9f466862c5cc96c28807ccd4840fd130f4312be1e80151416e989892cd",
         "volume_mm3": 8452980.731921814,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 5,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 57916.66486084397
+        }
       },
       {
         "id": "part_006",
@@ -2346,7 +3225,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_006.brp",
         "sha256": "95fd306c2bd2280b49edc8793395c27e3d13a98826673069d7f845588faa4a2e",
         "volume_mm3": 8452980.731921813,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001002",
+          "solid_count": 5,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 57916.66486084421
+        }
       },
       {
         "id": "part_007",
@@ -2356,7 +3241,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_007.brp",
         "sha256": "201fb6a67547e15795b8f9463db91ea88bfc9084112aa97d394a3b5061256fb3",
         "volume_mm3": 8452980.731921826,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001003",
+          "solid_count": 5,
+          "intersecting_pairs": 4,
+          "max_common_volume_mm3": 57916.664860844205
+        }
       },
       {
         "id": "part_008",
@@ -2366,7 +3257,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_008.brp",
         "sha256": "7f1f010e69136b1a34d4f93f1d30d9aeac644b69a319a2fed14a495da06c9ec5",
         "volume_mm3": 2492400.7690944993,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Clone013",
+          "solid_count": 4,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_009",
@@ -2376,7 +3273,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_009.brp",
         "sha256": "a9207846af2ea41160d250eef4b81d002045efcab1947ef400b7565562eb54b4",
         "volume_mm3": 2492400.769094493,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Clone014",
+          "solid_count": 4,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_010",
@@ -2386,7 +3289,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_010.brp",
         "sha256": "eecdddc75af4150b099e725057a29d2d7335a48ee2719b1d996fa58a3bb5b4ad",
         "volume_mm3": 16387537.032806685,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -2396,7 +3305,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_011.brp",
         "sha256": "85d5293df407cf7a739a73c65a3afafd79d2a7b849bae4b04ea2f9f99453f919",
         "volume_mm3": 8134073.820456304,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone015",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_012",
@@ -2406,7 +3321,13 @@
         "file": "geometry/lifetrac-v2012-chassis/part_012.brp",
         "sha256": "1720a8b2c2b18e386fbc5ff9d41ba41c4653112b3c9832c7eb45d7fc57269c81",
         "volume_mm3": 8134073.820456304,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone017",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2439,7 +3360,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_001.brp",
         "sha256": "5129f12db1abe72f7d0cf0868f2f8d51d466d3d37d113fd98512eac396f7f751",
         "volume_mm3": 60828750.6049926,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -2449,7 +3376,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_002.brp",
         "sha256": "df73a12e01b3031cfef4534d4ca9d47321c95b0e057b3003d4bf76a09c602a56",
         "volume_mm3": 60828750.6049926,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone004",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2459,7 +3392,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_003.brp",
         "sha256": "98455b702f67beedd23a1610330d4cc7dacc01542b15fbb1f35a11eb05ba461c",
         "volume_mm3": 8134073.820456311,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone008",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -2469,7 +3408,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_004.brp",
         "sha256": "7f5fffce8f9f875baa61524f37eb1e92ef318d6b476854c3ebb80e049fd5049a",
         "volume_mm3": 2492400.7690944965,
-        "solid_count": 4
+        "solid_count": 4,
+        "source_object_overlap": {
+          "source_object": "Clone009",
+          "solid_count": 4,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -2479,7 +3424,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_005.brp",
         "sha256": "48109411ae1eeb89e310efb0054513b84e3aaee720844b22bbb815a658f2c464",
         "volume_mm3": 3154529.0118348715,
-        "solid_count": 5
+        "solid_count": 5,
+        "source_object_overlap": {
+          "source_object": "Compound001001",
+          "solid_count": 5,
+          "intersecting_pairs": 3,
+          "max_common_volume_mm3": 10591.063083434057
+        }
       },
       {
         "id": "part_006",
@@ -2489,7 +3440,13 @@
         "file": "geometry/lifetrac-v2012-frame-with-drive/part_006.brp",
         "sha256": "9d1612dfcb79eb56b2aaeffce5550dfd02f47fab36da3d261ba50216520d18d3",
         "volume_mm3": 5960579.9628273165,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2522,7 +3479,13 @@
         "file": "geometry/power-cube-1708/part_001.brp",
         "sha256": "87352224d0fd6dbe74f8e01ea4b8c6d0a8ab8fed388dca808821fc4bc518dc72",
         "volume_mm3": 1446001.2117538652,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_002",
@@ -2532,7 +3495,13 @@
         "file": "geometry/power-cube-1708/part_002.brp",
         "sha256": "66f650f47022d2259ac8d82c0803be9cbcc698e856c1d3c77fdf7f66e2b3d04d",
         "volume_mm3": 872611.1580000012,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_003",
@@ -2542,7 +3511,13 @@
         "file": "geometry/power-cube-1708/part_003.brp",
         "sha256": "4770631e37506d7611973f62df6b7571aa78cc663b4c90b39cd64f9c07b2ffc1",
         "volume_mm3": 4314.383003025065,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_004",
@@ -2552,7 +3527,13 @@
         "file": "geometry/power-cube-1708/part_004.brp",
         "sha256": "c7989d63d8e418d80e8d9fc84b2a97231a2bdce873bd530758b3a01193f00e19",
         "volume_mm3": 105436.9671800611,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_005",
@@ -2562,7 +3543,13 @@
         "file": "geometry/power-cube-1708/part_005.brp",
         "sha256": "a8c3f77eebb91552b675f5b58e7efc1055f0ee431cce246a2f8f6fcab2d7972a",
         "volume_mm3": 38558.39999999982,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_006",
@@ -2572,7 +3559,13 @@
         "file": "geometry/power-cube-1708/part_006.brp",
         "sha256": "6ce20b7252e302b9f50692961be1174f9984760e771aeb026cc9c5124dda2060",
         "volume_mm3": 1193744.1727675002,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_007",
@@ -2582,7 +3575,13 @@
         "file": "geometry/power-cube-1708/part_007.brp",
         "sha256": "ce8990ffce42a5698d1dde42c934cf92cdd52a03ade71f24cd183aa7dda64702",
         "volume_mm3": 872611.1580000005,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_008",
@@ -2592,7 +3591,13 @@
         "file": "geometry/power-cube-1708/part_008.brp",
         "sha256": "0fc471afc21a0ddb4834130f81fca3bef3feb29fa6640f6ea017d992d3f09d61",
         "volume_mm3": 11460.734626978136,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_009",
@@ -2602,7 +3607,13 @@
         "file": "geometry/power-cube-1708/part_009.brp",
         "sha256": "f9b7e14acedf758ed5c8d577952412a0ff8fc4414332dfa67b5c2e8178e73748",
         "volume_mm3": 4314.383003025069,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_010",
@@ -2612,7 +3623,13 @@
         "file": "geometry/power-cube-1708/part_010.brp",
         "sha256": "73aa107283b456e84136a54cc73a9097c3a75bfd45b62d6e1ef6178a5f86bf7c",
         "volume_mm3": 1621709.9601492868,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_011",
@@ -2622,7 +3639,13 @@
         "file": "geometry/power-cube-1708/part_011.brp",
         "sha256": "156355d68e88e8c4afa7830891ba84ea63a589c3e280b2dbde26867a0fc5c6ed",
         "volume_mm3": 13319.048700857034,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_012",
@@ -2632,7 +3655,13 @@
         "file": "geometry/power-cube-1708/part_012.brp",
         "sha256": "9dd843e81da3761c3fa74fbd6428be40264dadd0385341610fe1e0fa0d303652",
         "volume_mm3": 13319.048700857027,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_013",
@@ -2642,7 +3671,13 @@
         "file": "geometry/power-cube-1708/part_013.brp",
         "sha256": "43cbda85fee6549dd1297442c27bede30b59f442d932830c8365c908ecab820c",
         "volume_mm3": 24140258.70344143,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_014",
@@ -2652,7 +3687,13 @@
         "file": "geometry/power-cube-1708/part_014.brp",
         "sha256": "7c574da3ef1c94f5d6d11367359bb19f507ada3bbf155034de6a2efaae31b5a8",
         "volume_mm3": 1190712.7899375758,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_015",
@@ -2662,7 +3703,13 @@
         "file": "geometry/power-cube-1708/part_015.brp",
         "sha256": "066abe4ceeb684bc8d83c4eab492d18623346a15314bd89aa30e2a0f87685820",
         "volume_mm3": 76819.45611785844,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_016",
@@ -2672,7 +3719,13 @@
         "file": "geometry/power-cube-1708/part_016.brp",
         "sha256": "416120cd5de38309942ea5d8ad85bc5169880be4fa2ad89a395d3ba0f6ec08f9",
         "volume_mm3": 769641.1628216828,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_017",
@@ -2682,7 +3735,13 @@
         "file": "geometry/power-cube-1708/part_017.brp",
         "sha256": "53f57717e4e06ca6979190cb9a4dbeaede518241c471da0db97546db0ce7efb5",
         "volume_mm3": 46043.67875111789,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_018",
@@ -2692,7 +3751,13 @@
         "file": "geometry/power-cube-1708/part_018.brp",
         "sha256": "dd691ccb22962399f121cd74cc799ac5cdd0b0fb6832f41f71fd4abb229b7e5a",
         "volume_mm3": 398087.56433974503,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_019",
@@ -2702,7 +3767,13 @@
         "file": "geometry/power-cube-1708/part_019.brp",
         "sha256": "29dda6cc63b4ad5dfa0d853e1fb5d9af2f6978380e4d764400f093f235ab53c8",
         "volume_mm3": 1551353.3295712273,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_020",
@@ -2712,7 +3783,13 @@
         "file": "geometry/power-cube-1708/part_020.brp",
         "sha256": "86108694ebdbabfbc0ac7828967f27cf5933e4d119fffe276979831428a4b972",
         "volume_mm3": 7069.52404243455,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_021",
@@ -2722,7 +3799,13 @@
         "file": "geometry/power-cube-1708/part_021.brp",
         "sha256": "fd76bcce6afd93a1489d9aacf1d5b7a527bfc9bf75b6f054237581197259c96c",
         "volume_mm3": 1557795.2715,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       },
       {
         "id": "part_022",
@@ -2732,7 +3815,13 @@
         "file": "geometry/power-cube-1708/part_022.brp",
         "sha256": "59848c6ec8627882a139e736d4e9af27c73bf83f20dcfb7225ae50da7b1461d8",
         "volume_mm3": 573547.2400000008,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound017",
+          "solid_count": 23,
+          "intersecting_pairs": 5,
+          "max_common_volume_mm3": 2364.1545005783714
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2765,7 +3854,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_001.brp",
         "sha256": "12d7e9a2d419ac4c06683af81bb10831414cc992b7790d25b3ba70afd993e963",
         "volume_mm3": 232850.9329712664,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "PolarPattern001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -2775,7 +3870,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_002.brp",
         "sha256": "2e9354485b3c209d52cb83de6560095f612210474f9d56741a7a81aefe247ef5",
         "volume_mm3": 24118100.37632619,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cut001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2785,7 +3886,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_003.brp",
         "sha256": "2e3e07b955aeb5ef97a58d5041c3e511d9aadbd42de4e9b32d4cfa97026ec94b",
         "volume_mm3": 1150513.1798349032,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -2795,7 +3902,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_004.brp",
         "sha256": "65d5c78be760a90c97d5bdbbc5d097898253021dcfca49653620747f56c548d6",
         "volume_mm3": 61224.46452922602,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -2805,7 +3918,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_005.brp",
         "sha256": "0e647d33d79b5ef421147d624c581e789c9d2de44aa21e9b447d629f8a561aca",
         "volume_mm3": 17711.25251754385,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -2815,7 +3934,13 @@
         "file": "geometry/power-cube-1711-engine-pump/part_006.brp",
         "sha256": "fab14b634df875594cff18d3e59e2e1d50eb412ed8b2d054cde3ee46a8aee658",
         "volume_mm3": 1608.796246134556,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2848,7 +3973,13 @@
         "file": "geometry/power-cube-1711-frame/part_001.brp",
         "sha256": "468803425717fd00e02883266476207f0d75019ec0c34769363eed8711698a58",
         "volume_mm3": 8505680.70855531,
-        "solid_count": 11
+        "solid_count": 11,
+        "source_object_overlap": {
+          "source_object": "Compound002003",
+          "solid_count": 11,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -2881,7 +4012,13 @@
         "file": "geometry/power-cube-library/part_001.brp",
         "sha256": "20418aa8d1596eff223f16ff594f5a41758f63958c2c9ab29b1e7f6606e1b951",
         "volume_mm3": 8514849.762307677,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -2891,7 +4028,13 @@
         "file": "geometry/power-cube-library/part_002.brp",
         "sha256": "d11542e63d87263ca10bad1d6d4204ada3f84742ee3ac3aa15633f6cad674894",
         "volume_mm3": 8514849.762307681,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -2901,7 +4044,13 @@
         "file": "geometry/power-cube-library/part_003.brp",
         "sha256": "ee00ac5161c12fff591ae1ecd5aea071aee264ee536b9cf887a9e2b2a5cad9ef",
         "volume_mm3": 8514849.762307681,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone002",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -2911,7 +4060,13 @@
         "file": "geometry/power-cube-library/part_004.brp",
         "sha256": "2d3408ff0b8577d0d0e44b7f94a024ef4efd7ec626d151e27dc9ce49a660d961",
         "volume_mm3": 8514849.76230768,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone003",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -2921,7 +4076,13 @@
         "file": "geometry/power-cube-library/part_005.brp",
         "sha256": "b74acbee2ae8b442eaf705a364cdd395d22bf8c9fa662487b3053c01ba0efedc",
         "volume_mm3": 7568755.34426309,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone005",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -2931,7 +4092,13 @@
         "file": "geometry/power-cube-library/part_006.brp",
         "sha256": "ec7177ec5da0f6092a74df13ab82c03164daf8cd026f577995e0bb8a7a16f909",
         "volume_mm3": 7568755.344263086,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -2941,7 +4108,13 @@
         "file": "geometry/power-cube-library/part_007.brp",
         "sha256": "d60a7ec2d7f9b754e6e8b1bedaddd04c933d08d70913811f6f287a275535f763",
         "volume_mm3": 7568755.344263082,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone007",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -2951,7 +4124,13 @@
         "file": "geometry/power-cube-library/part_008.brp",
         "sha256": "f661fdfc50e75a24ef25a290ae140f76b6f535ffdcb237c1d9309432f9216232",
         "volume_mm3": 7568755.344263086,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone008",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_009",
@@ -2961,7 +4140,13 @@
         "file": "geometry/power-cube-library/part_009.brp",
         "sha256": "bd085628e667f747233a823e2ed1ba2700288ebf070e8c4a657ec856324b96b7",
         "volume_mm3": 8514849.762307674,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone009",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_010",
@@ -2971,7 +4156,13 @@
         "file": "geometry/power-cube-library/part_010.brp",
         "sha256": "d97d51472e34099992e1729617060743823d031c5d62969ac34a836331b71c5b",
         "volume_mm3": 8514849.762307676,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone010",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -2981,7 +4172,13 @@
         "file": "geometry/power-cube-library/part_011.brp",
         "sha256": "ed9457ec438510201dd4f3939bc86fdb2ff9d12170613f40bc03995f2adbc6be",
         "volume_mm3": 8514849.762307677,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone011",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_012",
@@ -2991,7 +4188,13 @@
         "file": "geometry/power-cube-library/part_012.brp",
         "sha256": "34e63275a48600a3ac23a0ddd427604ba0489c0f44e953fadbc3f405e3dbfe14",
         "volume_mm3": 8514849.76230768,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Clone012",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_013",
@@ -3001,7 +4204,13 @@
         "file": "geometry/power-cube-library/part_013.brp",
         "sha256": "732eeb7d3f837070d8a8dbea46cc718aab16113d45b898081b2134a7c98f8f2b",
         "volume_mm3": 205925.91950522302,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Cylinder",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -3034,7 +4243,13 @@
         "file": "geometry/soil-mixer-hammer-mill-chamber/part_001.brp",
         "sha256": "49fac7b6fe5bc94f8e89760dce637e85533346acc178cd1ca7dbb0b774a777b5",
         "volume_mm3": 17400881.835015688,
-        "solid_count": 28
+        "solid_count": 28,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 28,
+          "intersecting_pairs": 53,
+          "max_common_volume_mm3": 1015954.7444522779
+        }
       }
     ],
     "License": "All rights reserved",
@@ -3067,7 +4282,13 @@
         "file": "geometry/soil-mixer-hammer-mill-rotor/part_001.brp",
         "sha256": "657200157ef41bcece364bf1036f1b7f53562c3d8a842487a7d5a7c4b51dfc44",
         "volume_mm3": 6943543.962115614,
-        "solid_count": 27
+        "solid_count": 27,
+        "source_object_overlap": {
+          "source_object": "Compound004",
+          "solid_count": 27,
+          "intersecting_pairs": 53,
+          "max_common_volume_mm3": 1015954.7444522758
+        }
       }
     ],
     "License": "All rights reserved",
@@ -3100,7 +4321,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_001.brp",
         "sha256": "38ad7eee5625dfb224b324d9403895e247db0048eacb246d56b9810a6a002eac",
         "volume_mm3": 17400881.835015655,
-        "solid_count": 28
+        "solid_count": 28,
+        "source_object_overlap": {
+          "source_object": "Compound",
+          "solid_count": 28,
+          "intersecting_pairs": 53,
+          "max_common_volume_mm3": 1015954.7444522752
+        }
       },
       {
         "id": "part_002",
@@ -3110,7 +4337,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_002.brp",
         "sha256": "f4959aff4ed8dba41bc2f04fdd7484b4f8db1ecfd2b73b007e11e61d5fc14458",
         "volume_mm3": 1048772.0960000001,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad006",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -3120,7 +4353,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_003.brp",
         "sha256": "8b65670c6a700cdaa483019a631a9927707df32c7de8cf99d2015e44f398419c",
         "volume_mm3": 1419529.4189999988,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad013",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -3130,7 +4369,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_004.brp",
         "sha256": "2180de01ca011c492f08ac27656f988700ba4d7ed6ef60eb94373333efbdbea9",
         "volume_mm3": 393289.5360000003,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad015",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_005",
@@ -3140,7 +4385,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_005.brp",
         "sha256": "ea6edc924583717c508d078024c2e3a67b6cc24cd9b105c73f590d2977153791",
         "volume_mm3": 57125.79193362772,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "_1_001_00_6060",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_006",
@@ -3150,7 +4401,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_006.brp",
         "sha256": "7e11618cd6143cf8de904667c62fde2af364b06bc69666d0990575bd36e6bed8",
         "volume_mm3": 57125.79193362782,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "_1_001_00_6061",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_007",
@@ -3160,7 +4417,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_007.brp",
         "sha256": "f5879cfe4f1b832e1d5e72ce49a87f5bb64b181961ae07efc46d753d36560d50",
         "volume_mm3": 2474031.161990844,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "_1_001_00_6028",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_008",
@@ -3170,7 +4433,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_008.brp",
         "sha256": "7790ed77b1b1247e645555996df6a324dada580dfc720b72663196c24aab0a0b",
         "volume_mm3": 28108101.11514062,
-        "solid_count": 86
+        "solid_count": 86,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 86,
+          "intersecting_pairs": 6,
+          "max_common_volume_mm3": 7926.931645708254
+        }
       },
       {
         "id": "part_009",
@@ -3180,7 +4449,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_009.brp",
         "sha256": "f7d353f0e1f509b2646eb0f72a16b10aef8ec17b06b930b1eafd677d42e47581",
         "volume_mm3": 217879.41504178668,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound003",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_010",
@@ -3190,7 +4465,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_010.brp",
         "sha256": "a5d482081b916b1d53e7ceff7a56334fa44ae6e339826698dae3396f32b3fa19",
         "volume_mm3": 217879.41504178668,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound004",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_011",
@@ -3200,7 +4481,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_011.brp",
         "sha256": "a4f2edbc37a2c588153acb30a51730a5c610e04345388b47012543cdd767e618",
         "volume_mm3": 217879.41504178662,
-        "solid_count": 2
+        "solid_count": 2,
+        "source_object_overlap": {
+          "source_object": "Compound005",
+          "solid_count": 2,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_012",
@@ -3210,7 +4497,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_012.brp",
         "sha256": "d5255407a537423070e9f19b01253af2ec022c607ab182441031c9781503b321",
         "volume_mm3": 622397.6890177323,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_013",
@@ -3220,7 +4513,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_013.brp",
         "sha256": "109fd85a2e6e1f82f76341d316026e6d343dd049efd1f1b23135523cce08ae80",
         "volume_mm3": 13236513.957388056,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pocket005",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_014",
@@ -3230,7 +4529,13 @@
         "file": "geometry/soil-mixer-hammer-mill/part_014.brp",
         "sha256": "ceebf0751f0a2d404a2581796b50aac8d5392460161dda16ea52129620673b28",
         "volume_mm3": 2280536.429318887,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "Pad027",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "All rights reserved",
@@ -3263,7 +4568,13 @@
         "file": "geometry/soil-mixer-hopper-stand/part_001.brp",
         "sha256": "ac68ea055a682e8bbfde413d81c92b664a9c0ca3971c56b8c3d1eccbc777410d",
         "volume_mm3": 279725.41048226116,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "b_HopperStandAngle2_001_",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_002",
@@ -3273,7 +4584,13 @@
         "file": "geometry/soil-mixer-hopper-stand/part_002.brp",
         "sha256": "30339d3e60d31999500057e42da2fa88c931d69df331a004995a8d12caa9c3b1",
         "volume_mm3": 279725.41048227146,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "b_HopperStandAngle4_001_",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_003",
@@ -3283,7 +4600,13 @@
         "file": "geometry/soil-mixer-hopper-stand/part_003.brp",
         "sha256": "79afbf001dbbbd83473c470786865d51ce5f2f52bc9d72f998534c3a282ccee3",
         "volume_mm3": 279725.4104822714,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "b_HopperStandAngle4_001_001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       },
       {
         "id": "part_004",
@@ -3293,7 +4616,13 @@
         "file": "geometry/soil-mixer-hopper-stand/part_004.brp",
         "sha256": "800ada3a2e2d18e7f59ed834196244be6d5b740e07f673ce5b8d351995d22f73",
         "volume_mm3": 279725.4104822611,
-        "solid_count": 1
+        "solid_count": 1,
+        "source_object_overlap": {
+          "source_object": "b_HopperStandAngle2_001_001",
+          "solid_count": 1,
+          "intersecting_pairs": 0,
+          "max_common_volume_mm3": 0.0
+        }
       }
     ],
     "License": "CreativeCommons Attribution-ShareAlike",
@@ -3326,7 +4655,13 @@
         "file": "geometry/soil-mixer-hopper/part_001.brp",
         "sha256": "05a749d13ff116efa134e86afd4fe4fef0517b241b49cd2ccbb183d81032d9d3",
         "volume_mm3": 28108101.11514063,
-        "solid_count": 86
+        "solid_count": 86,
+        "source_object_overlap": {
+          "source_object": "Compound001",
+          "solid_count": 86,
+          "intersecting_pairs": 6,
+          "max_common_volume_mm3": 7926.931645708254
+        }
       }
     ],
     "License": "All rights reserved",

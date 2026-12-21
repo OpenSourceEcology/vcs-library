@@ -1,0 +1,41 @@
+{
+  "source_sha256": "e57d4a1afac0735b0cf139fa923e4d4619d29b1ef6a20662bfc9de9ae7a3ac12",
+  "objects": [
+    {
+      "source_object": "Clone",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone004",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone008",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone009",
+      "solid_count": 4,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound001001",
+      "solid_count": 5,
+      "intersecting_pairs": 3,
+      "max_common_volume_mm3": 10591.063083434057
+    },
+    {
+      "source_object": "Pad",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

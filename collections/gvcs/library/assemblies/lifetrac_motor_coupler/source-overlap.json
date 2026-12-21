@@ -1,0 +1,11 @@
+{
+  "source_sha256": "ef0b953bfdcef41e19f47b670fc85f634379c09d6efe191f0ddfd2101c5aa87c",
+  "objects": [
+    {
+      "source_object": "Clone",
+      "solid_count": 4,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

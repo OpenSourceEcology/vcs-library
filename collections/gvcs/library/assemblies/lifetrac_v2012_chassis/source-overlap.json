@@ -1,0 +1,77 @@
+{
+  "source_sha256": "1b0a7e4c9984e71708b99ff60f54defd1f4d3b737a03e8c079c151733e181a94",
+  "objects": [
+    {
+      "source_object": "Clone",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone004",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Compound001001",
+      "solid_count": 5,
+      "intersecting_pairs": 3,
+      "max_common_volume_mm3": 10591.063083434057
+    },
+    {
+      "source_object": "Compound001",
+      "solid_count": 5,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 57916.66486084396
+    },
+    {
+      "source_object": "Compound",
+      "solid_count": 5,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 57916.66486084397
+    },
+    {
+      "source_object": "Compound001002",
+      "solid_count": 5,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 57916.66486084421
+    },
+    {
+      "source_object": "Compound001003",
+      "solid_count": 5,
+      "intersecting_pairs": 4,
+      "max_common_volume_mm3": 57916.664860844205
+    },
+    {
+      "source_object": "Clone013",
+      "solid_count": 4,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone014",
+      "solid_count": 4,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Pad",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone015",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    },
+    {
+      "source_object": "Clone017",
+      "solid_count": 1,
+      "intersecting_pairs": 0,
+      "max_common_volume_mm3": 0.0
+    }
+  ]
+}

@@ -7,12 +7,12 @@ version: 0.1.0
 status: wip
 family: D3D Universal
 variant: Rework
-description: The Rework control panel and the v19.04 model have equal summed volumes,
-  with differences of 0.001 mm in two spans after rotation.
+description: The Dual Z-Axis gallery links this Rework control panel layout with three
+  solids.
 provenance:
   author: Original CAD author unspecified; wiki upload by Marcin
   source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 225157
   source_timestamp: '2020-06-17T06:54:43Z'
   original_filename: ose-wiki/d3d-universal-rework-controller.FCStd

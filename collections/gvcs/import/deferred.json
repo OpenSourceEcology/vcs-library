@@ -68,6 +68,28 @@
    "why": "The D3D Pro v20.07 gallery links this model as the new belt peg.",
    "risk": "Embedded license says “All rights reserved.” The Mega peg has equal overall bounds and different solid volume. Pairing with the library carriage is unverified.",
    "deferred_reason": "The file shows two visible top-level solids that overlap (source objects Pad001, 184.6 mm3, and Fillet001, 1967.2 mm3). A part entry must not self-intersect; which solid is the peg needs a look at the model."
+  },
+  {
+   "id": "axis_2007_motor_side",
+   "layer": "part",
+   "family": "Universal Axis",
+   "variant": "v20.07",
+   "title": "Universal Axis motor side",
+   "source_file": "Universal_Axis_Motor_Side.fcstd",
+   "sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
+   "solids": 2,
+   "bbox_mm": [
+    -32.5,
+    -34.0,
+    -13.003,
+    10.677,
+    34.0,
+    11.005
+   ],
+   "wiki_page": "D3D Mega v23.05 3D CAD",
+   "why": "The D3D Mega v23.05 gallery links this Universal Axis motor side, saved as one object with two solids.",
+   "risk": "Embedded license says “All rights reserved.” The legacy 8 mm source differs only by filename capitalization. Select Universal_Axis_Motor_Side.fcstd by exact case and verify its planned SHA-256.",
+   "deferred_reason": "The source object Compound001 holds two solids that intersect (1 pair, largest common volume 407.823 mm3, FreeCAD 1.1.3). A part entry must not self-intersect."
   }
  ]
 }

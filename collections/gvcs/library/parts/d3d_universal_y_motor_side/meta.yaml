@@ -12,7 +12,7 @@ description: The linked CAD makes this individual component available for fabric
 provenance:
   author: Original CAD author unspecified; wiki upload by Michel
   source: https://wiki.opensourceecology.org/wiki/D3D_Universal_with_Dual_Z-Axis_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 225157
   source_timestamp: '2020-06-17T06:54:43Z'
   original_filename: ose-wiki/d3d-universal-y-motor-side.FCStd

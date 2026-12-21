@@ -1,7 +1,7 @@
 # GVCS machine library
 
-The import batches define 45 sourced entries across six GVCS machine families.
-All 45 entries have checked-in geometry. The [import runbook](import/RUNBOOK.md)
+The import batches define 44 sourced entries across six GVCS machine families.
+All 44 entries have checked-in geometry. The [import runbook](import/RUNBOOK.md)
 regenerates their geometry and library contracts. The GVCS collection uses
 the OSE `libtools` entry contract and lives outside the housing library's
 default discovery root.
@@ -35,7 +35,6 @@ engineering review demos, not approved fabrication packages.
 | `axis_2007_carriage_and_closure` | Fixed source assembly | Universal Axis carriage with closure |
 | `axis_2007_belt_pinch` | Fixed source part | Universal Axis belt pinch |
 | `axis_2007_carriage_closure` | Fixed source part | Universal Axis carriage closure |
-| `axis_2007_motor_side` | Fixed source part | Universal Axis motor side |
 | `axis_2007_bottom_z_holder` | Fixed source part | Universal Axis bottom Z-axis holder |
 | `d3d_universal_carriage_side_motor` | Fixed source assembly | D3D Universal carriage to side motor module |
 | `d3d_universal_rework_controller` | Fixed source assembly | D3D Universal Rework control panel |

@@ -34,9 +34,9 @@ def write_batch(directory, *entries, name='batch-1'):
 def test_loads_both_batches_and_preserves_legacy_requests():
     entries, sources, pages, _ = load_batches()
     legacy_entries, legacy_sources, legacy_pages, _ = load_batches(batch='batch-0')
-    assert len(entries) == 45
+    assert len(entries) == 44
     assert len(legacy_entries) == 8
-    assert len(sources) == 49
+    assert len(sources) == 48
     runbook = (ROOT / 'import/RUNBOOK.md').read_text()
     assert f'{len(sources)} file records' in runbook
     assert f'{len(pages)} requested page titles' in runbook
@@ -97,30 +97,32 @@ def test_rejects_duplicate_ids_across_batches(tmp_path):
 def test_batch_zero_reseeds_all_checked_in_entry_files_byte_for_byte(tmp_path, with_overlap_audit):
     shutil.copytree(ROOT / 'import', tmp_path / 'import')
     legacy_entries, legacy_sources, _, _ = load_batches(batch='batch-0')
-    source = SOURCE
+    # The checked-in manifest may or may not carry overlap audits; build both shapes.
+    source = tmp_path / 'source'
+    source.mkdir()
+    manifest = json.loads((SOURCE / 'source-manifest.json').read_text())
     if with_overlap_audit:
-        source = tmp_path / 'source'
-        source.mkdir()
-        manifest = json.loads((SOURCE / 'source-manifest.json').read_text())
         manifest['source_wiki'] = 'wiki.opensourceecology.org'
-        (source / 'source-manifest.json').write_text(json.dumps(manifest))
-        geometry = json.loads((SOURCE / 'geometry-manifest.json').read_text())
-        for record in geometry:
-            solids = Counter()
-            for part in record['parts']:
-                solids[part['source_object'].split('/')[0]] += part['solid_count']
-            for part in record['parts']:
-                name = part['source_object'].split('/')[0]
+    (source / 'source-manifest.json').write_text(json.dumps(manifest))
+    geometry = json.loads((SOURCE / 'geometry-manifest.json').read_text())
+    for record in geometry:
+        solids = Counter()
+        for part in record['parts']:
+            solids[part['source_object'].split('/')[0]] += part.get('solid_count', 1)
+        for part in record['parts']:
+            name = part['source_object'].split('/')[0]
+            part.pop('source_object_overlap', None)
+            if with_overlap_audit:
                 part['source_object_overlap'] = {
                     'source_object': name,
                     'solid_count': solids[name],
                     'intersecting_pairs': 0,
                     'max_common_volume_mm3': 0,
                 }
-        (source / 'geometry-manifest.json').write_text(json.dumps(geometry))
-        for name in legacy_sources:
-            if (SOURCE / name).is_file():
-                (source / name).symlink_to(SOURCE / name)
+    (source / 'geometry-manifest.json').write_text(json.dumps(geometry))
+    for name in legacy_sources:
+        if (SOURCE / name).is_file():
+            (source / name).symlink_to(SOURCE / name)
     seed(tmp_path, source, batch='batch-0')
     assert len(list((tmp_path / 'library').glob('*/*'))) == len(legacy_entries) == 8
     for eid, entry in legacy_entries.items():

@@ -7,12 +7,12 @@ version: 0.1.0
 status: wip
 family: D3D Universal
 variant: Rework
-description: The later Mega upload preserves the same measured main-body geometry
-  as the Rework extruder listing.
+description: The D3D Mega v23.05 gallery links this single-solid gearless extruder
+  main body.
 provenance:
   author: Original CAD author unspecified; wiki upload by Alexa
   source: https://wiki.opensourceecology.org/wiki/D3D_Mega_v23.05_3D_CAD
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 291012
   source_timestamp: '2023-12-01T05:22:17Z'
   original_filename: ose-wiki/d3d-universal-gearless-extruder-main.FCStd

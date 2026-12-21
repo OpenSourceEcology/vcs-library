@@ -12,7 +12,7 @@ description: The version page links the coupled engine and pump as an installabl
 provenance:
   author: Original CAD author unspecified; wiki upload by AbeAnderson
   source: https://wiki.opensourceecology.org/wiki/Power_Cube_v17.11
-  source_wiki: nimo-blk-ose:wiki.opensourceecology.org
+  source_wiki: wiki.opensourceecology.org
   source_revision: 175501
   source_timestamp: '2018-07-24T19:23:50Z'
   original_filename: ose-wiki/power-cube-1711-engine-pump.FCStd
