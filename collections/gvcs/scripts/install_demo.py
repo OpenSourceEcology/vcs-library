@@ -1,16 +1,22 @@
 """Install a verified, versioned GVCS bake into an Iconic CAD checkout."""
 import argparse
+from dataclasses import dataclass
 import hashlib
 import json
+import math
 import os
 from pathlib import Path, PurePosixPath
 import shutil
 import tempfile
 
+import yaml
+
 if __package__:
-    from .batch_data import load_batches
+    from .batch_data import LAYERS, OVERLAP_TOLERANCE_IN3, load_batches
+    from .fetch_sources import WIKI
 else:
-    from batch_data import load_batches
+    from batch_data import LAYERS, OVERLAP_TOLERANCE_IN3, load_batches
+    from fetch_sources import WIKI
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,13 +25,56 @@ REQUIRED_DEMO_IDS = {
     'axis_2007_top_holder', 'power_cube_1708', 'ceb_drawer_guide',
 }
 
-def reviewable_overlap_ids(root):
-    entries, _, _, _ = load_batches(root / 'import')
-    return {entry_id for entry_id, entry in entries.items()
-            if entry.get('source_intersections') == 'review'}
+
+@dataclass
+class ReleaseEntry:
+    batch: dict
+    meta: dict
+    source_overlap: dict | None
 
 
-def classify_output_report(entry_id, report, reviewable_ids=()):
+def load_release_entries(root, entry_ids):
+    batches, _, _, _ = load_batches(root / 'import')
+    entries = {}
+    for entry_id in entry_ids:
+        if entry_id not in batches:
+            raise ValueError('Entry missing from import batches: ' + entry_id)
+        batch = batches[entry_id]
+        directory = root / 'library' / LAYERS[batch['layer']] / entry_id
+        meta_path = directory / 'meta.yaml'
+        meta = yaml.safe_load(meta_path.read_text(encoding='utf-8')) if meta_path.is_file() else None
+        if not isinstance(meta, dict) or meta.get('id') != entry_id:
+            raise ValueError('Missing or mismatched entry metadata: ' + entry_id)
+        audit_path = directory / 'source-overlap.json'
+        audit = json.loads(audit_path.read_text(encoding='utf-8')) if audit_path.is_file() else None
+        entries[entry_id] = ReleaseEntry(batch, meta, audit)
+    return entries
+
+
+def internal_overlap_details(entry_id, entry):
+    audit = entry.source_overlap
+    if (not isinstance(audit, dict) or audit.get('source_sha256') != entry.batch['sha256']
+            or not isinstance(audit.get('objects'), list) or not audit['objects']):
+        raise ValueError(f'Missing or stale internal overlap audit for {entry_id}. Rerun extraction and seeding.')
+    details = []
+    for obj in audit['objects']:
+        if not isinstance(obj, dict):
+            raise ValueError('Invalid internal overlap measurements for ' + entry_id)
+        name = obj.get('source_object')
+        solids = obj.get('solid_count')
+        pairs = obj.get('intersecting_pairs')
+        volume = obj.get('max_common_volume_mm3')
+        if (not isinstance(name, str) or not name or type(solids) is not int or solids < 1
+                or type(pairs) is not int or not 0 <= pairs <= solids * (solids - 1) // 2
+                or type(volume) not in (int, float) or not math.isfinite(volume) or volume < 0
+                or bool(pairs) != (volume / 25.4**3 > OVERLAP_TOLERANCE_IN3)):
+            raise ValueError('Invalid internal overlap measurements for ' + entry_id)
+        if pairs:
+            details.append(f'{name} ({solids} solids, {pairs} intersecting pairs, max {volume:.6g} mm³)')
+    return details
+
+
+def classify_output_report(entry_id, report, entry, *, baked_mode=None):
     if not isinstance(report, dict) or not isinstance(report.get('checks'), list):
         raise ValueError('Missing or malformed output validation report: ' + entry_id)
     if report.get('id') != entry_id or report.get('tier') != 'output':
@@ -42,12 +91,21 @@ def classify_output_report(entry_id, report, reviewable_ids=()):
     if blocking:
         names = ', '.join(str(check.get('name')) for check in blocking)
         raise ValueError(f'Blocking output validation for {entry_id}: {names}')
-    if overlap_failed and entry_id not in reviewable_ids:
-        raise ValueError('Unexpected overlap validation failure: ' + entry_id)
-    return 'review_required' if overlap_failed else 'passed'
+    internal = internal_overlap_details(entry_id, entry)
+    if not overlap_failed and not internal:
+        return 'passed'
+    fixed = 'fixed_source_geometry'
+    if (report.get('layer') == entry.batch['layer'] == entry.meta.get('layer') == 'assembly'
+            and entry.batch.get('source_intersections') == 'review'
+            and entry.batch['geometry_mode'] == entry.meta.get('geometry_mode') == fixed
+            and baked_mode in (None, fixed)):
+        return 'review_required'
+    if internal:
+        raise ValueError(f'Blocking internal source intersection for {entry_id}: ' + ', '.join(internal))
+    raise ValueError('Unexpected overlap validation failure: ' + entry_id)
 
 
-def prepare_catalog(catalog, bake_report, reviewable_ids):
+def prepare_catalog(catalog, bake_report, root):
     entries = catalog.get('entries')
     report_entries = bake_report.get('entries') if isinstance(bake_report, dict) else None
     if not isinstance(entries, list) or not isinstance(report_entries, list):
@@ -64,26 +122,29 @@ def prepare_catalog(catalog, bake_report, reviewable_ids):
     if missing:
         raise ValueError('Incomplete demo bake: ' + str(sorted(missing)))
 
+    release_entries = load_release_entries(root, sorted(ids))
+    statuses = {}
     for entry in entries:
         entry_id = entry['id']
+        release_entry = release_entries[entry_id]
         bake_result = reports[entry_id]
         if bake_result.get('geometry') != 'passed':
             raise ValueError('Bake report geometry did not pass: ' + entry_id)
-        assembly = classify_output_report(
-            entry_id, bake_result.get('output_validation'),
-            reviewable_ids if entry.get('geometry_mode') == 'fixed_source_geometry' else (),
+        report = bake_result.get('output_validation')
+        assembly = statuses[entry_id] = classify_output_report(
+            entry_id, report, release_entry, baked_mode=entry.get('geometry_mode') or '',
         )
         validation = entry['validation']
         if validation.get('geometry') != 'passed':
             raise ValueError('Geometry validation did not pass: ' + entry_id)
-        expected_report = 'failed' if assembly == 'review_required' else 'passed'
-        expected_overlap = expected_report
+        expected_report = 'passed' if report['passed'] else 'failed'
         if (validation.get('report') != expected_report
-                or validation.get('overlap') != expected_overlap):
+                or validation.get('overlap') != expected_report):
             raise ValueError('Catalog validation differs from report: ' + entry_id)
         validation['assembly'] = (
             'failed' if assembly == 'review_required' else 'passed'
         )
+        validation['report'] = validation['overlap'] = validation['assembly']
         validation['assembly_review'] = (
             'required' if assembly == 'review_required' else 'not_required'
         )
@@ -93,6 +154,12 @@ def prepare_catalog(catalog, bake_report, reviewable_ids):
         )
         entry['license_review_note'] = entry.get('license_review', 'pending')
         entry['license_review'] = 'pending'
+        meta = release_entry.meta
+        provenance = meta.get('provenance', {})
+        entry['review_notes'] = str(meta.get('review_notes') or '')
+        for key in ('embedded_license', 'site_license'):
+            entry[key] = str(provenance.get(key) or '')
+        entry.setdefault('provenance', {})['source_wiki'] = WIKI
 
     def instance(entry_id, xyz):
         return {'id': entry_id + '-1', 'entry_id': entry_id,
@@ -111,16 +178,15 @@ def prepare_catalog(catalog, bake_report, reviewable_ids):
         'engineering': 'unreviewed',
         'license_review': 'Upstream file metadata and wiki licensing notice remain contradictory and require reconciliation.',
     }
-    return catalog
+    return statuses
 
 
-def install(dist, web, reviewable_ids=None):
-    if reviewable_ids is None:
-        reviewable_ids = reviewable_overlap_ids(ROOT)
-    catalog = prepare_catalog(
-        json.loads((dist / 'catalog.json').read_text()),
+def install(dist, web, root=ROOT):
+    catalog = json.loads((dist / 'catalog.json').read_text())
+    prepare_catalog(
+        catalog,
         json.loads((dist / 'bake-report.json').read_text()),
-        reviewable_ids,
+        root,
     )
     release_id, source_release = _catalog_release(catalog, dist)
     target_parent = web / 'assets/gvcs/releases'

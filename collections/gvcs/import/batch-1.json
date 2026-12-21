@@ -15,7 +15,7 @@
    "why": "Select the latest inspected main cube that shows frame, power and plumbing, with the v18.01 auxiliary and v19.02 tank available as separate modules.",
    "page_quote": "Main [[Power Cube v17.11]]",
    "conflict": "Power Cube Library calls v15.6 current. v19.02 has the newer version page but Open Source Golf Cart calls its file a hydraulic tank and the visible geometry shows no engine or pump group.",
-   "complete": "whole machine present"
+   "complete": "v17.11 master deferred. Frame and engine-pump module included."
   },
   {
    "machine": "CEB Press",
@@ -23,7 +23,7 @@
    "why": "Use the history-bearing model linked from the Press 6 page as the overall layout alongside the existing drawer guide.",
    "page_quote": "The latest documentation for the CEB Press is currently available for the revision 6 or \"CEB Press prototype VI\".",
    "conflict": "CEB Press Part Library calls v17.08 the most recent final assembly, but CEB CAD Assembly Constrained warns against using it before checking and the supplied file has zero visible solids. That page also reports inaccuracies in the Press 6 model. CEB Press v16.09 also links CEBPressJuneGroup.fcstd as version history since June 2014. The exact revision of the saved geometry is uncertain.",
-   "complete": "whole machine present"
+   "complete": "Press 6 layout deferred. The legacy drawer guide remains available."
   },
   {
    "machine": "Universal Axis",
@@ -39,7 +39,7 @@
    "why": "Use the later inspected scaled dual-Z layout for Batch 1, with related modules from the shared Rework gallery available for fit review. Queue the v21.06 base, bed and axes for follow-up.",
    "page_quote": "D3D Universal - scaled to 12\" print bed",
    "conflict": "The v20.07 v2 link exposes base and electronics only, and the v21.06 full link has no visible solids. Both pages point to external full files.",
-   "complete": "whole machine present"
+   "complete": "Partial scaled dual-Z layout. X travel hardware remains unverified."
   },
   {
    "machine": "Soil Mixer",
@@ -123,7 +123,7 @@
    "source_intersections": "review",
    "family": "LifeTrac",
    "variant": "v20.12",
-   "title": "LifeTrac hydraulic motor coupler only",
+   "title": "LifeTrac hydraulic motor coupler assembly",
    "source_file": "Hydmotorcouplerassy.fcstd",
    "sha256": "ef0b953bfdcef41e19f47b670fc85f634379c09d6efe191f0ddfd2101c5aa87c",
    "solids": 4,
@@ -333,7 +333,7 @@
     16.0
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The Mega upload is byte-identical to the pinch listed for the v20.07 designs.",
+   "why": "The D3D Mega v23.05 gallery links this single-solid Universal Axis belt pinch.",
    "risk": "Embedded license says “All rights reserved.”"
   },
   {
@@ -354,7 +354,7 @@
     11.969
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The newer Mega upload is byte-identical to the closure listed on the v20.07 axis page.",
+   "why": "The D3D Mega v23.05 gallery links this two-solid Universal Axis carriage closure.",
    "risk": "Embedded license says “All rights reserved.” The standalone closure spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd spans 76.0 mm. Verify fit before pairing the models."
   },
   {
@@ -362,7 +362,7 @@
    "layer": "part",
    "family": "Universal Axis",
    "variant": "v20.07",
-   "title": "Universal Axis v20.07 motor side",
+   "title": "Universal Axis motor side",
    "source_file": "Universal_Axis_Motor_Side.fcstd",
    "sha256": "c47f0573a247270e7e01ba18fdbcc5442a928160433b2103ebb06b491e5e2f97",
    "solids": 2,
@@ -375,7 +375,7 @@
     11.005
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The newer Mega upload is byte-identical to the motor side listed on the v20.07 axis page.",
+   "why": "The D3D Mega v23.05 gallery links this Universal Axis motor side, saved as one object with two solids.",
    "risk": "Embedded license says “All rights reserved.” The legacy 8 mm source differs only by filename capitalization. Select Universal_Axis_Motor_Side.fcstd by exact case and verify its planned SHA-256."
   },
   {
@@ -440,7 +440,7 @@
     150.062
    ],
    "wiki_page": "D3D Universal with Dual Z-Axis 3D CAD",
-   "why": "The Rework control panel and the v19.04 model have equal summed volumes, with differences of 0.001 mm in two spans after rotation.",
+   "why": "The Dual Z-Axis gallery links this Rework control panel layout with three solids.",
    "risk": "Embedded license says “All rights reserved.” Controlpanel_v1904.fcstd is a probable rotated match pending shape comparison."
   },
   {
@@ -537,7 +537,7 @@
    "source_intersections": "review",
    "family": "D3D Universal",
    "variant": "Dual Z-Axis",
-   "title": "D3D Universal scaled dual-Z printer",
+   "title": "D3D Universal scaled dual-Z partial layout",
    "source_file": "D3du12inchscaled.fcstd",
    "sha256": "05216a5fce7a574871a0d53034a0c0c4363a199ba7d4629590f6289117f2e470",
    "solids": 51,
@@ -550,7 +550,7 @@
     414.125
    ],
    "wiki_page": "D3D Universal with Dual Z-Axis 3D CAD",
-   "why": "The dual-Z page identifies the scaled configuration and the model contains both Z groups, the bed, extruder and control panel.",
+   "why": "The dual-Z page identifies the scaled configuration. The export shows both Z groups, the bed, extruder and control panel. The saved X Axis and Rods are hidden.",
    "risk": "Embedded license says “All rights reserved.” The page says the Z wire loom holder is missing and the bed and base configuration needs review. X Axis and Rods are hidden in the saved model. The exported X travel hardware and its travel are unverified."
   },
   {
@@ -571,7 +571,7 @@
     19.0
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The later Mega upload preserves the same measured main-body geometry as the Rework extruder listing.",
+   "why": "The D3D Mega v23.05 gallery links this single-solid gearless extruder main body.",
    "risk": "Embedded license says “All rights reserved.”"
   },
   {
@@ -592,7 +592,7 @@
     18.0
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
-   "why": "The newer Mega file matches the spring tensioner geometry used in the related printer design.",
+   "why": "The D3D Mega v23.05 gallery links this single-solid gearless extruder tensioner.",
    "risk": "Embedded license says “All rights reserved.”"
   },
   {

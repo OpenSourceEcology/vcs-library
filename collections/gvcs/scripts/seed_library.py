@@ -15,9 +15,11 @@ import hashlib
 import yaml
 
 if __package__:
-    from .batch_data import LAYERS, ROOT, load_batches, local_filename
+    from .batch_data import LAYERS, OVERLAP_TOLERANCE_IN3, ROOT, load_batches, local_filename
+    from .fetch_sources import WIKI, write_atomic
 else:
-    from batch_data import LAYERS, ROOT, load_batches, local_filename
+    from batch_data import LAYERS, OVERLAP_TOLERANCE_IN3, ROOT, load_batches, local_filename
+    from fetch_sources import WIKI, write_atomic
 
 
 def literal_pattern(label):
@@ -38,6 +40,9 @@ def checked_manifest_source(source_root,source,geometry):
 
 def seed(root, source_root, *, batch=None):
     entries, _, _, bundles = load_batches(root / 'import', batch=batch)
+    legacy_entries, _, _, legacy_bundles = load_batches(batch='batch-0')
+    # Preserve the archived provenance in the original contracts after a fresh fetch.
+    legacy_wiki = json.loads((ROOT / 'evidence/bundles/axis.json').read_text())['source_wiki']
     manifest=json.loads((source_root/'source-manifest.json').read_text())
     geometry={r['source_file']:r for r in json.loads((source_root/'geometry-manifest.json').read_text())}
     files={r['local_filename']:r for r in manifest['files']}
@@ -64,7 +69,16 @@ def seed(root, source_root, *, batch=None):
         reconstruct=entry['geometry_mode']=='parametric_reconstruction'
         directory=root/'library'/LAYERS[layer]/eid
         directory.mkdir(parents=True,exist_ok=True)
-        schema={'schema_name':eid,'document_name':eid,'units':'in','source_parts':[{**p,'file':'upstream/ose-wiki/'+p['file']} for p in geo['parts']]}
+        source_parts=[]
+        overlap_by_object={}
+        for part in geo['parts']:
+            source_part=part.copy()
+            overlap=source_part.pop('source_object_overlap',None)
+            if overlap is not None:
+                overlap_by_object[overlap['source_object']]=overlap
+            source_part['file']='upstream/ose-wiki/'+part['file']
+            source_parts.append(source_part)
+        schema={'schema_name':eid,'document_name':eid,'units':'in','source_parts':source_parts}
         if reconstruct:
             with zipfile.ZipFile(source_root/filename) as z:
                 doc=ET.fromstring(z.read('Document.xml'))
@@ -73,12 +87,12 @@ def seed(root, source_root, *, batch=None):
             schema.update(outer_diameter_in=2*radii[1]/25.4,inner_diameter_in=2*radii[0]/25.4,thickness_in=length/25.4)
         info=source['page']['imageinfo'][0]
         meta={'id':eid,'layer':layer,'title':entry['title'],'owner':'OSE machine library maintainers (unassigned)','license':'LicenseRef-OSE-Source-Review','version':'0.1.0','status':'wip','family':entry['family'],'variant':entry['variant'],'description':entry['why'],
-              'provenance':{'author':'Original CAD author unspecified; wiki upload by '+info['user'],'source':'https://wiki.opensourceecology.org/wiki/'+quote(page_title.replace(' ','_'), safe=''),'source_wiki':manifest['source_wiki'],'source_revision':rev['revid'],'source_timestamp':rev['timestamp'],'original_filename':'ose-wiki/'+filename,'source_sha256':source['sha256'],'file_page':source['page']['title'],'file_timestamp':info['timestamp'],'uploader':info['user'],'site_license':manifest['rightsinfo']['query']['rightsinfo']['text'],'embedded_license':geo.get('License'),'license_review':'pending; site notice and embedded file metadata retained without resolving their relationship'},
+              'provenance':{'author':'Original CAD author unspecified; wiki upload by '+info['user'],'source':'https://wiki.opensourceecology.org/wiki/'+quote(page_title.replace(' ','_'), safe=''),'source_wiki':legacy_wiki if eid in legacy_entries else WIKI,'source_revision':rev['revid'],'source_timestamp':rev['timestamp'],'original_filename':'ose-wiki/'+filename,'source_sha256':source['sha256'],'file_page':source['page']['title'],'file_timestamp':info['timestamp'],'uploader':info['user'],'site_license':manifest['rightsinfo']['query']['rightsinfo']['text'],'embedded_license':geo.get('License'),'license_review':'pending; site notice and embedded file metadata retained without resolving their relationship'},
               'geometry_mode':entry['geometry_mode'],'engineering_status':'unreviewed','slots':{'icon':None,'fab_drawing':None,'bom':None,'cheatsheet':None}}
         if entry['risk']:
             meta['review_notes']=entry['risk']
         bounds=geo['bounds_mm']
-        expect={'envelope':{'bbox_in':{axis:[0,b/25.4] for axis,b in zip('xyz',bounds)},'tolerance_in':0.00001},'solids':{'min_count':1 if reconstruct else len(geo['parts'])},'overlap':{'tolerance_in3':0.001},'params':[]}
+        expect={'envelope':{'bbox_in':{axis:[0,b/25.4] for axis,b in zip('xyz',bounds)},'tolerance_in':0.00001},'solids':{'min_count':1 if reconstruct else len(geo['parts'])},'overlap':{'tolerance_in3':OVERLAP_TOLERANCE_IN3},'params':[]}
         if reconstruct:
             expect['solids']['roles']=[{'pattern':'Idler spacer','count':1}]
             # No invented design range. The compiler checks positive finite
@@ -91,9 +105,15 @@ def seed(root, source_root, *, batch=None):
         (directory/'expect.yaml').write_text(yaml.safe_dump(expect,sort_keys=False))
         function='compile_spacer' if reconstruct else 'compile_source'
         (directory/'compiler.py').write_text(f'from gvcs_geometry import {function}\n\ndef compile(schema, doc):\n    return {function}(schema, doc)\n')
+        overlap_path=directory/'source-overlap.json'
+        if geo['parts'] and all('source_object_overlap' in part for part in geo['parts']):
+            audit={'source_sha256':entry['sha256'],'objects':list(overlap_by_object.values())}
+            write_atomic(overlap_path,(json.dumps(audit,indent=2)+'\n').encode())
+        else:
+            overlap_path.unlink(missing_ok=True)
     bundle_dir=root/'evidence/bundles';bundle_dir.mkdir(parents=True,exist_ok=True)
     for name,titles in bundles.items():
-        bundle={'source_wiki':manifest['source_wiki'],'pages':[]}
+        bundle={'source_wiki':legacy_wiki if name in legacy_bundles else WIKI,'pages':[]}
         for title in titles:
             page=pages[title];rev=page['revisions'][0]
             bundle['pages'].append({'title':title,'text':rev['slots']['main']['*'],'revid':rev['revid'],'timestamp':rev['timestamp']})

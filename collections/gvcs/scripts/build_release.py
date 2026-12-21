@@ -10,12 +10,10 @@ import subprocess
 import sys
 import tempfile
 
-import yaml
-
 if __package__:
-    from .install_demo import classify_output_report, install, reviewable_overlap_ids
+    from .install_demo import classify_output_report, install, load_release_entries, prepare_catalog
 else:
-    from install_demo import classify_output_report, install, reviewable_overlap_ids
+    from install_demo import classify_output_report, install, load_release_entries, prepare_catalog
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,12 +46,12 @@ def require_code_reports(report_dir, expected_ids):
     return reports
 
 
-def require_output_reports(report_dir, expected_ids, reviewable_ids=()):
+def require_output_reports(report_dir, expected_ids, entries):
     reports = _load_reports(report_dir, expected_ids)
     assembly = {}
     for entry_id, report in reports.items():
         try:
-            assembly[entry_id] = classify_output_report(entry_id, report, reviewable_ids)
+            assembly[entry_id] = classify_output_report(entry_id, report, entries[entry_id])
         except ValueError as exc:
             raise ReleaseError(str(exc)) from exc
     return reports, assembly
@@ -63,13 +61,6 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
     expected_ids = entry_ids(root)
     if not expected_ids:
         raise ReleaseError('No library entries found')
-    reviewable_ids = set()
-    for entry_id in reviewable_overlap_ids(root).intersection(expected_ids):
-        path = root / 'library/assemblies' / entry_id / 'meta.yaml'
-        if path.is_file():
-            meta = yaml.safe_load(path.read_text(encoding='utf-8'))
-            if meta.get('geometry_mode') == 'fixed_source_geometry' and meta.get('layer') == 'assembly':
-                reviewable_ids.add(entry_id)
     inputs, toolchain = collect_inputs(root, freecadcmd)
     build_id = hashlib.sha256(_canonical_bytes({
         'inputs': inputs,
@@ -90,6 +81,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
     dist.parent.mkdir(parents=True, exist_ok=True)
     staging_root = Path(tempfile.mkdtemp(prefix='.gvcs-release-', dir=dist.parent))
     try:
+        entries = load_release_entries(root, expected_ids)
         env = os.environ.copy()
         env['FREECADCMD'] = freecadcmd
         code_reports = staging_root / 'code-reports'
@@ -105,7 +97,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             '--reports-dir', str(output_reports), '--out-dir', str(staging_root / 'cad'),
             '--all',
         ], env)
-        _, assembly = require_output_reports(output_reports, expected_ids, reviewable_ids)
+        _, assembly = require_output_reports(output_reports, expected_ids, entries)
         receipt['output_validation'] = assembly
 
         baked = staging_root / 'baked'
@@ -118,21 +110,8 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
         bake_report = json.loads((baked / 'bake-report.json').read_text())
         if sorted(entry['id'] for entry in catalog.get('entries', [])) != expected_ids:
             raise ReleaseError('Baked catalog entry set differs from library')
-        report_map = {
-            item['id']: item
-            for item in bake_report.get('entries', [])
-        }
-        if set(report_map) != set(expected_ids):
-            raise ReleaseError('Bake report entry set differs from library')
-        for entry in catalog['entries']:
-            if entry.get('validation', {}).get('geometry') != 'passed':
-                raise ReleaseError('Baked geometry did not pass: ' + entry['id'])
-            baked_result = report_map[entry['id']]
-            if baked_result.get('geometry') != 'passed':
-                raise ReleaseError('Bake report geometry did not pass: ' + entry['id'])
-            classify_output_report(
-                entry['id'], baked_result.get('output_validation'), reviewable_ids
-            )
+        if prepare_catalog(catalog, bake_report, root) != assembly:
+            raise ReleaseError('Bake classifications differ from output validation')
 
         receipt['outputs'] = {
             'catalog_sha256': _file_hash(baked / 'catalog.json'),
@@ -142,7 +121,7 @@ def build_release(root, dist, iconic_web, receipt_path, freecadcmd):
             ),
         }
         _replace_directory(baked, dist)
-        install(dist, iconic_web, reviewable_ids)
+        install(dist, iconic_web, root)
         receipt['phases'].append({'name': 'install', 'passed': True})
         receipt['status'] = 'passed'
         _write_json_atomic(receipt_path, receipt)
@@ -192,12 +171,12 @@ def collect_inputs(root, freecadcmd):
         raise ReleaseError('Could not read FreeCAD version')
     toolchain = {
         'python_version': sys.version.split()[0],
-        'python_executable': str(Path(sys.executable).resolve()),
-        'freecadcmd': str(Path(shutil.which(freecadcmd) or freecadcmd).resolve()),
+        'python_executable': Path(sys.executable).name,
+        'freecadcmd': Path(freecadcmd).name,
         'freecad_version': (version.stdout + version.stderr).strip(),
         'libtools_tree_sha256': _tree_hash(libtools_dir, suffix='.py'),
-        'libtools_git_commit': _git_head(libtools_dir),
-        'library_git_commit': _git_head(root),
+        'libtools_git_commit': _git_head(libtools_dir, 'GVCS_LIBTOOLS_GIT_COMMIT'),
+        'library_git_commit': _git_head(root, 'GVCS_LIBRARY_GIT_COMMIT'),
         'release_script_sha256': _file_hash(Path(__file__)),
         'install_script_sha256': _file_hash(root / 'scripts/install_demo.py'),
         'batch_loader_sha256': _file_hash(root / 'scripts/batch_data.py'),
@@ -297,12 +276,17 @@ def _paths_hash(base, roots, suffix=None):
     return digest.hexdigest()
 
 
-def _git_head(path):
+def _git_head(path, env_var):
     result = subprocess.run(
         ['git', '-C', str(path), 'rev-parse', 'HEAD'],
         capture_output=True, text=True
     )
-    return result.stdout.strip() if result.returncode == 0 else ''
+    if result.returncode == 0:
+        return result.stdout.strip()
+    revision = os.environ.get(env_var, '')
+    if revision and (len(revision) not in (40, 64) or any(c not in '0123456789abcdef' for c in revision)):
+        raise ReleaseError(f'{env_var} must be a full Git commit hash')
+    return revision
 
 
 def main(argv=None):

@@ -8,6 +8,7 @@ ID = re.compile(r'[a-z][a-z0-9]*(?:_[a-z0-9]+)*')
 BUNDLE_ID = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 SHA256 = re.compile(r'[0-9a-f]{64}')
 LAYERS = {'part': 'parts', 'assembly': 'assemblies'}
+OVERLAP_TOLERANCE_IN3 = 0.001
 
 
 def local_filename(item):

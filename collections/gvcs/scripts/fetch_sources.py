@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import shlex
 import subprocess
@@ -11,9 +12,6 @@ import time
 import urllib.parse
 import urllib.request
 
-ROOT = Path(__file__).resolve().parents[1]
-REMOTE_HOST = 'cct@nimo-blk-ose'
-REMOTE_ROOT = '/home/cct/code/work/gvcs-2026-09-06/sources'
 BASE = 'http://127.0.0.1:8088'
 WIKI = 'wiki.opensourceecology.org'
 HEADERS = {'Host': WIKI, 'User-Agent': 'OSE-GVCS-library/0.1'}
@@ -87,7 +85,7 @@ def fetch_file(root, name, spec, *, lookup=query, open_url=OPENER.open):
 def fetch(root, sources, titles):
     root.mkdir(parents=True, exist_ok=True)
     manifest = {
-        'source_wiki': 'nimo-blk-ose:' + WIKI,
+        'source_wiki': WIKI,
         'fetched_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
         'rightsinfo': query(action='query', meta='siteinfo', siprop='rightsinfo'),
         'files': [],
@@ -103,10 +101,11 @@ def fetch(root, sources, titles):
 
 def main():
     if sys.argv[1:] == ['--mirror-worker']:
-        sources, pages = json.load(sys.stdin)
-        manifest = fetch(Path(REMOTE_ROOT), sources, pages)
+        remote_dir, sources, pages = json.load(sys.stdin)
+        manifest = fetch(Path(remote_dir), sources, pages)
         print(json.dumps(manifest))
         return
+    target = Path(__file__).resolve().parents[1] / 'upstream/ose-wiki'
     if __package__:
         from .batch_data import load_batches
     else:
@@ -115,23 +114,28 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--on-mirror', action='store_true', help='Use the mirror on this host')
     args = parser.parse_args()
+    if not args.on_mirror:
+        remote_host = os.environ.get('GVCS_MIRROR_SSH')
+        remote_dir = os.environ.get('GVCS_MIRROR_DIR')
+        if not remote_host or not remote_dir:
+            parser.error('Set GVCS_MIRROR_SSH and GVCS_MIRROR_DIR, or use --on-mirror.')
     _, sources, pages, _ = load_batches()
-    target = ROOT / 'upstream/ose-wiki'
     if args.on_mirror:
         manifest = fetch(target, sources, pages)
     else:
         worker = 'python3 -c ' + shlex.quote(Path(__file__).read_text()) + ' --mirror-worker'
         result = subprocess.run(
-            ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=12', REMOTE_HOST, worker],
-            input=json.dumps([sources, pages]), text=True, stdout=subprocess.PIPE,
+            ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=12', '--', remote_host, worker],
+            input=json.dumps([remote_dir, sources, pages]), text=True, stdout=subprocess.PIPE,
             timeout=360, check=True,
         )
         manifest = json.loads(result.stdout)
         # Transfer only names derived locally from the batch IDs.
         names = [name for name, spec in sources.items() if spec.get('expected_missing') is not True]
+        target.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=target) as staging:
             subprocess.run(
-                ['rsync', '-a', '--files-from=-', REMOTE_HOST + ':' + REMOTE_ROOT + '/', staging + '/'],
+                ['rsync', '-as', '--files-from=-', '--', remote_host + ':' + remote_dir + '/', staging + '/'],
                 input='\n'.join(names) + '\n', text=True, check=True,
             )
             for name in names:

@@ -5,7 +5,7 @@ import pytest
 from scripts.install_demo import install
 
 
-def test_changed_bake_does_not_claim_source_parity(tmp_path):
+def test_changed_bake_does_not_claim_source_parity(tmp_path, release_root):
     ids = ['axis_idler_spacer', 'axis_2007_carriage', 'axis_2007_idler',
            'axis_2007_top_holder', 'power_cube_1708', 'ceb_drawer_guide']
     dist = tmp_path / 'dist'
@@ -24,5 +24,5 @@ def test_changed_bake_does_not_claim_source_parity(tmp_path):
     ]}))
     web = tmp_path / 'web'
     with pytest.raises(ValueError, match='Blocking output validation'):
-        install(dist, web)
+        install(dist, web, release_root)
     assert not (web / 'data/gvcs-machines.json').exists()

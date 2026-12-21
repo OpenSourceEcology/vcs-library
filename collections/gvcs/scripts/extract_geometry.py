@@ -5,6 +5,7 @@ documents. Imported shapes remain fixed geometry, not new parametric designs.
 """
 from collections import Counter
 import hashlib
+from itertools import combinations
 import json
 import os
 from pathlib import Path
@@ -14,12 +15,40 @@ import math
 import sys
 import tempfile
 
-import FreeCAD as App
+if __package__:
+    from .batch_data import OVERLAP_TOLERANCE_IN3, ROOT, load_batches
+    from .fetch_sources import write_atomic
+else:
+    # FreeCAD's embedded interpreter needs an explicit sibling import path.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from batch_data import OVERLAP_TOLERANCE_IN3, ROOT, load_batches
+    from fetch_sources import write_atomic
 
-# FreeCAD's embedded interpreter needs an explicit sibling import path.
-sys.path.insert(0,str(Path(__file__).resolve().parent))
-from batch_data import ROOT, load_batches
-from fetch_sources import write_atomic
+
+def source_object_overlap(shape, name):
+    solids = [(solid, solid.BoundBox) for solid in shape.Solids]
+    intersecting_pairs = 0
+    max_common_volume = 0.0
+    for (left, left_box), (right, right_box) in combinations(solids, 2):
+        if not all(
+            min(getattr(left_box, axis + 'Max'), getattr(right_box, axis + 'Max'))
+            > max(getattr(left_box, axis + 'Min'), getattr(right_box, axis + 'Min'))
+            for axis in 'XYZ'
+        ):
+            continue
+        volume = left.common(right).Volume
+        if not math.isfinite(volume) or volume < 0:
+            raise ValueError('Invalid common volume in ' + name)
+        max_common_volume = max(max_common_volume, volume)
+        if volume / 25.4**3 > OVERLAP_TOLERANCE_IN3:
+            intersecting_pairs += 1
+    return {
+        'source_object': name,
+        'solid_count': len(solids),
+        'intersecting_pairs': intersecting_pairs,
+        'max_common_volume_mm3': max_common_volume,
+    }
+
 
 def shape_equivalent(left,right):
     if len(left.Solids)!=len(right.Solids): return False
@@ -66,6 +95,8 @@ def reviewed_objects(directory):
 
 
 def extract(root, sources, staging, reviewed):
+    import FreeCAD as App
+
     inspection={row['filename']:row for row in json.loads((root/'geometry-inspection.json').read_text())}
     records=[]
     for filename,spec in sorted(sources.items()):
@@ -86,6 +117,7 @@ def extract(root, sources, staging, reviewed):
                     node=xml.find("./Properties/Property[@name='%s']/String" % prop)
                     record[prop]=node.attrib.get('value') if node is not None else None
             shapes=[]
+            overlaps={}
             selected=set()
             reviewed_names=reviewed.get(source_sha256) if selection=='visible_top' else None
             for saved in inspected['objects']:
@@ -99,6 +131,7 @@ def extract(root, sources, staging, reviewed):
                 selected.add(saved['name'])
                 obj=doc.getObject(saved['name'])
                 shape=obj.Shape
+                overlaps[obj.Name]=source_object_overlap(shape,obj.Name)
                 # A visible source compound's direct child shapes carry its full
                 # placement. Link labels are accepted only after geometric matching.
                 links=getattr(obj,'Links',[])
@@ -130,6 +163,7 @@ def extract(root, sources, staging, reviewed):
                 file=folder/(name+'.brp')
                 shape.exportBrep(str(file))
                 part={'id':name,'label':label,'source_object':source_object,'source_object_attribution':attribution,'file':file.relative_to(staging).as_posix(),'sha256':hashlib.sha256(file.read_bytes()).hexdigest(),'volume_mm3':shape.Volume,'solid_count':len(shape.Solids)}
+                part['source_object_overlap']=overlaps[source_object.split('/',1)[0]]
                 # The overlap validator keys live shapes by label.
                 if labels[label]>1 or not label:
                     unique=f'{label} ({name})'.strip()

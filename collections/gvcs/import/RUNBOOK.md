@@ -28,10 +28,18 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    .venv/bin/python collections/gvcs/scripts/fetch_sources.py --on-mirror
    ```
 
-   When running on a separate host, use the same command without
-   `--on-mirror` to use SSH and rsync through `cct@nimo-blk-ose`.
+   To fetch from a separate host, use SSH and rsync. Substitute the SSH
+   destination and the absolute staging directory on the mirror. Use rsync
+   with secluded-argument support (`-s`) on both hosts.
 
-   The source manifest has 49 file records and covers 14 requested page titles.
+   ```sh
+   export GVCS_MIRROR_SSH='<ssh-destination>'
+   export GVCS_MIRROR_DIR='<absolute-remote-staging-directory>'
+   .venv/bin/python collections/gvcs/scripts/fetch_sources.py
+   ```
+
+   The off-mirror command exits with instructions if either setting is missing.
+   The source manifest has 49 file records and covers 12 requested page titles.
    There are 48 pinned downloads, and `power-cube-1710.FCStd` remains marked missing.
    A missing required file, the wrong SHA-256, or a file over 40 MB stops
    the fetch. For `axis_2007_motor_side`, the upload request must use
@@ -58,6 +66,11 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    evidence bundles`. The extra geometry row is the archived Power Cube
    Library source. Batch 1 uses the visible top-level objects in the reviewed
    inspection for each exact file hash and checks the extracted solid count.
+   Each manifest part row includes the selected source object's solid count,
+   number of pairs intersecting above 0.001 in³, and largest common volume
+   in mm³. Rows split from one compound share its source-object measurements.
+   Seeding writes these measurements to `source-overlap.json` in each entry
+   directory. The gate and standalone installer require these audits.
    If extraction stops, resolve the reported file and object before seeding.
 
 5. Run the release gate and check the receipt and installed catalog.
@@ -87,5 +100,31 @@ able to import PyYAML for libtools. Have a compatible Iconic CAD checkout at
    All phases pass and installation reports 45 entries and four demos.
    The gate records flagged fixed-source assembly intersections as
    `review_required`. Other overlaps, code, compile, completeness, fit, and
-   bake geometry failures block installation. Check stderr and the build
-   receipt for the failed phase.
+   bake geometry failures block installation. For an internal intersection in
+   a part, stderr and the failed receipt show `Blocking internal source intersection`
+   with the entry ID, object name, solid count, intersecting-pair count and largest
+   common volume in mm³. Check the entry's `source-overlap.json` for the measurements.
+   The installed catalog includes the review notes and both source licence fields.
+   Iconic CAD needs a separate change to display those strings.
+
+   For a build from an exported checkout, set `GVCS_LIBRARY_GIT_COMMIT` and, if
+   libtools is also exported, `GVCS_LIBTOOLS_GIT_COMMIT` to their full commit hashes.
+
+6. Verify the installed release in the browser. With Playwright and Chromium
+   installed, serve the Iconic CAD web directory in one terminal.
+
+   ```sh
+   .venv/bin/python -m http.server 18765 --bind 127.0.0.1 --directory ../iconic-cad/web
+   ```
+
+   Run the check from the library checkout in another terminal.
+
+   ```sh
+   GVCS_BROWSER_OUTPUT='<browser-check-output-directory>' \
+     node collections/gvcs/scripts/verify_browser.mjs
+   ```
+
+   Set `PLAYWRIGHT_MODULE` if Playwright is outside Node's module search path,
+   `CHROMIUM_PATH` for a separate Chromium executable, and `GVCS_BUILD_RECEIPT`
+   if the gate wrote its receipt to a custom path. The browser checks report
+   `passed: true` with the receipt's build ID, four demos, and both new previews.

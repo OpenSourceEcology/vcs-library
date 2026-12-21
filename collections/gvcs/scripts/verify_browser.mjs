@@ -1,6 +1,12 @@
-// Install Playwright separately; pass its module path when not on Node's search path.
-const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
+// Install Playwright separately and set PLAYWRIGHT_MODULE to override its module path.
+import assert from 'node:assert/strict';
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
+const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const receiptPath = process.env.GVCS_BUILD_RECEIPT || new URL('../reports/build-receipt.json', import.meta.url);
+const receipt = JSON.parse(await readFile(receiptPath, 'utf8'));
+assert.equal(receipt.status, 'passed', 'Expected a passing GVCS build receipt');
+assert.match(receipt.build_id, /^[0-9a-f]{16}$/);
+const releasePath = `assets/gvcs/releases/${receipt.build_id}/`;
 const output=process.env.GVCS_BROWSER_OUTPUT || new URL('../reports/browser', import.meta.url).pathname;
 const base=process.env.GVCS_PREVIEW_URL || 'http://127.0.0.1:18765';
 const hostname=new URL(base).hostname;
@@ -15,10 +21,50 @@ try {
 const catalogResponse = page.waitForResponse(`${base}/data/gvcs-machines.json`);
 await page.goto(`${base}/machines.html`);
 const catalog = await (await catalogResponse).json();
+assert.deepEqual(catalog.entries.map(entry => entry.id).sort(), [...receipt.entries].sort(),
+  'Served entries differ from the build receipt');
+for (const entry of catalog.entries) {
+  assert.ok(entry.parts.length, `${entry.id} has no assets`);
+  for (const part of entry.parts) {
+    for (const asset of [part.mesh, part.brep]) {
+      const url = new URL(asset, base);
+      assert.equal(url.origin, new URL(base).origin, `Unexpected asset origin for ${entry.id}`);
+      assert.ok(url.pathname.startsWith(`/${releasePath}`), `Wrong asset release for ${entry.id}`);
+    }
+  }
+  assert.equal(entry.validation.assembly_review,
+    receipt.output_validation[entry.id] === 'review_required' ? 'required' : 'not_required',
+    `Served review status differs from the receipt for ${entry.id}`);
+}
 await page.waitForFunction(
   count => document.querySelector('#catalog-status').textContent.startsWith(`${count} source entries`),
-  catalog.entries.length,
+  receipt.entries.length,
 );
+const checkedEntries = [];
+const largeEntry = 'soil_mixer_hammer_mill';
+const reviewEntry = receipt.entries.find(id =>
+  ![largeEntry, 'power_cube_1708', 'ceb_drawer_guide'].includes(id) &&
+  receipt.output_validation[id] === 'review_required');
+assert.ok(reviewEntry, 'The receipt must include a new entry marked for review');
+for (const id of [largeEntry, reviewEntry]) {
+  const entry = catalog.entries.find(item => item.id === id);
+  assert.ok(entry, `Missing browser test entry ${id}`);
+  await page.locator('#new-workspace').click();
+  await page.locator('#catalog-filter').fill(id);
+  const card = page.locator('#catalog-list button').filter({
+    has: page.getByText(`Place ${entry.title}`, { exact: true }),
+  });
+  if (receipt.output_validation[id] === 'review_required') {
+    await card.getByText('Source intersections need review', { exact: true }).waitFor();
+  }
+  await card.click();
+  await page.waitForFunction(count => document.querySelectorAll('#component-list .component-row').length === count,
+    entry.parts.length);
+  await page.locator('#viewport[data-preview-state="ready"][data-rendered-instances="1"]').waitFor({ timeout: 60000 });
+  assert.equal(await page.locator('#empty-state').isVisible(), false);
+  checkedEntries.push({ id, component_rows: entry.parts.length, review: entry.validation.assembly_review });
+}
+await page.locator('#catalog-filter').fill('');
 const checks=[];
 for(const [name,stem,count] of [['Universal Axis parts','axis',4],['Power Cube v17.08','power-cube',22],['CEB Press drawer guide','ceb',70],['Parametric idler spacer','spacer',1]]){
   await page.locator('#demo-list button').filter({has:page.locator('.card-title',{hasText:name})}).click();
@@ -53,7 +99,7 @@ downloaded=page.waitForEvent('download');await page.locator('#export-fcstd').cli
 await page.setViewportSize({width:390,height:844});await page.screenshot({path:`${output}/mobile.png`,fullPage:true});
 const external=requests.filter(x=>new URL(x).hostname!==hostname);
 const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
-const report={passed:errors.length===0&&external.length===0&&!overflow,preview_url:base,browser_version:browser.version(),checked_at:new Date().toISOString(),checks,errors,external_requests:external,canvas_fills_viewport:true,all_demos_rendered:true,loaded_demos_hide_empty_state:true,save_load_transform:true,invalid_load_preserves_workspace:true,undo_redo:true,xyz_rotation:true,exports:['JSON','component CSV','FreeCAD'],mobile_horizontal_overflow:overflow};
+const report={passed:errors.length===0&&external.length===0&&!overflow,build_id:receipt.build_id,preview_url:base,browser_version:browser.version(),checked_at:new Date().toISOString(),checks,checked_entries:checkedEntries,errors,external_requests:external,canvas_fills_viewport:true,all_demos_rendered:true,loaded_demos_hide_empty_state:true,save_load_transform:true,invalid_load_preserves_workspace:true,undo_redo:true,xyz_rotation:true,exports:['JSON','component CSV','FreeCAD'],mobile_horizontal_overflow:overflow};
 await writeFile(`${output}/browser-checks.json`,JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));
 if(!report.passed||report.mobile_horizontal_overflow)process.exitCode=1;
