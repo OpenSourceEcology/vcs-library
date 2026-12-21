@@ -28,7 +28,7 @@
   {
    "machine": "Universal Axis",
    "chosen_version": "v20.07",
-   "why": "Extend the existing v20.07 set with its carriage-and-closure assembly, motor side and mounting parts. The one-inch and two-inch designs are separate size configurations.",
+   "why": "Extend the existing v20.07 set with its carriage-and-closure assembly and mounting parts. The one-inch and two-inch designs are separate size configurations.",
    "page_quote": "See [[Universal Axis v20.07 3D CAD]]",
    "conflict": "Universal CNC Axis describes an earlier 8 mm example and links newer design work, while the two-inch page links a half-axis assembly with no visible solids.",
    "complete": "main assemblies present"
@@ -319,7 +319,7 @@
    "id": "axis_2007_belt_pinch",
    "layer": "part",
    "family": "Universal Axis",
-   "variant": "v20.07",
+   "variant": "D3D Mega v23.05 upload",
    "title": "Universal Axis belt pinch",
    "source_file": "Universal_Axis_Belt_Pinch.fcstd",
    "sha256": "e0e9de36454c1984aed1c8c27ad1dac9a3aeab08793742bde48403ab211582b9",
@@ -334,13 +334,13 @@
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
    "why": "The D3D Mega v23.05 gallery links this single-solid Universal Axis belt pinch.",
-   "risk": "Embedded license says “All rights reserved.”"
+   "risk": "Embedded license says “All rights reserved.” The file is linked from the D3D Mega v23.05 page; that it belongs to the Universal Axis v20.07 set is by name and has not been compared."
   },
   {
    "id": "axis_2007_carriage_closure",
    "layer": "part",
    "family": "Universal Axis",
-   "variant": "v20.07",
+   "variant": "D3D Mega v23.05 upload",
    "title": "Universal Axis carriage closure",
    "source_file": "Universal_Axis_Carriage_Closure.fcstd",
    "sha256": "8ad3c1ffbc6a29b09c6e9a2832c75c80e2817a14953938f2fc08f8c9131b127a",
@@ -355,7 +355,7 @@
    ],
    "wiki_page": "D3D Mega v23.05 3D CAD",
    "why": "The D3D Mega v23.05 gallery links this two-solid Universal Axis carriage closure.",
-   "risk": "Embedded license says “All rights reserved.” The standalone closure spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd spans 76.0 mm. Verify fit before pairing the models."
+   "risk": "Embedded license says “All rights reserved.” The standalone closure spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd spans 76.0 mm. Verify fit before pairing the models. The file is linked from the D3D Mega v23.05 page; that it belongs to the Universal Axis v20.07 set is by name and has not been compared."
   },
   {
    "id": "axis_2007_bottom_z_holder",

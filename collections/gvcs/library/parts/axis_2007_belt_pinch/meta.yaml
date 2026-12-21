@@ -6,7 +6,7 @@ license: LicenseRef-OSE-Source-Review
 version: 0.1.0
 status: wip
 family: Universal Axis
-variant: v20.07
+variant: D3D Mega v23.05 upload
 description: The D3D Mega v23.05 gallery links this single-solid Universal Axis belt
   pinch.
 provenance:
@@ -31,4 +31,6 @@ slots:
   fab_drawing: null
   bom: null
   cheatsheet: null
-review_notes: Embedded license says “All rights reserved.”
+review_notes: Embedded license says “All rights reserved.” The file is linked from
+  the D3D Mega v23.05 page; that it belongs to the Universal Axis v20.07 set is by
+  name and has not been compared.

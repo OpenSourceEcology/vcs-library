@@ -6,7 +6,7 @@ license: LicenseRef-OSE-Source-Review
 version: 0.1.0
 status: wip
 family: Universal Axis
-variant: v20.07
+variant: D3D Mega v23.05 upload
 description: The D3D Mega v23.05 gallery links this two-solid Universal Axis carriage
   closure.
 provenance:
@@ -33,4 +33,6 @@ slots:
   cheatsheet: null
 review_notes: Embedded license says “All rights reserved.” The standalone closure
   spans 55.732 mm in Y, while each apparent closure piece in Carriage+closure.fcstd
-  spans 76.0 mm. Verify fit before pairing the models.
+  spans 76.0 mm. Verify fit before pairing the models. The file is linked from the
+  D3D Mega v23.05 page; that it belongs to the Universal Axis v20.07 set is by name
+  and has not been compared.

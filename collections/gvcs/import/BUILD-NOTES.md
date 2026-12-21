@@ -4,7 +4,7 @@
 
 - Batch 0 captured eight legacy entries, 12 file requests and seven page titles.
   Batch 1 started with 40 candidates. The [operator receipt](../reports/build-receipt.json)
-  covers 37 additions, with three [deferrals](deferred.json), including the Power
+  covers 36 additions, with four [deferrals](deferred.json), including the Power
   Cube v17.11 master and the CEB Press 6 layout.
 - Fetch kept the legacy names and verified size, SHA-1 and SHA-256 before writing.
   All 40 candidate pins matched the inspection. Power Cube v17.10 remained expected missing.
@@ -31,7 +31,7 @@
 - The installed catalog carries review notes and both licence fields as strings.
   Displaying them requires a separate Iconic CAD change.
 - Batch descriptions now describe the pinned uploads. Titles qualify the motor side,
-  coupler and partial dual-Z layout. All 37 IDs, files and SHA-256 pins are unchanged.
+  coupler and partial dual-Z layout. No ID, file or SHA-256 pin changed.
 - Licence review remains pending. Distribution clearance needs a maintainer decision.
 - Browser verification uses the receipt's IDs and asset release path. It loads the
   129-solid mill and a review entry alongside the four original demos.
@@ -44,3 +44,14 @@
 - Offline suite passed all 63 tests, including all 32 legacy contracts with and
   without the new audits. Browser script syntax passed. Live SSH, FreeCAD extraction,
   the release gate and the expanded browser and parity runs await the operator.
+
+## Open after the second review
+
+- `install_demo.py` checks only the audit objects it is given: an audit with a source object removed can turn
+  `review_required` into `passed`. Check object coverage against the geometry manifest before classifying.
+- Standalone installation accepts a baked entry whose `provenance.source_sha256` differs from the batch pin and
+  attaches this checkout's audit, notes and licence fields to it. Require the hashes to match.
+- The receipt's two commit fields are empty when the build runs from an exported tree.
+- Showing `review_notes` and the two licence fields on the machines page is a change in Iconic CAD.
+- 34 of the 36 new source files carry "All rights reserved" in FreeCAD's licence field beside the wiki's
+  CC BY-SA notice. Entries keep both and stay `license_review: pending` until OSE says which applies.
